@@ -19,6 +19,11 @@ def load_validator(name: str, filename: str):
     spec.loader.exec_module(module)
     return module
 
+def markdown_files(root: Path = ROOT) -> list[Path]:
+    """Preserve the historical helper exposed by the repository validator."""
+    module = load_validator("abphi_frontmatter_compat", "validate-frontmatter.py")
+    return module.markdown_files(root)
+
 def parse_frontmatter(path: Path) -> dict | None:
     source = path.read_text(encoding="utf-8")
     if not source.startswith("---\n"):
