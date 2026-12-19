@@ -75,6 +75,10 @@ def validate_manifest(root: Path, source_ids: dict[str, Path]) -> list[str]:
             errors.append(f"{label} duplicate path: {doc_path}")
         indexed_paths.add(doc_path)
 
+        if "_templates" in Path(doc_path).parts:
+            errors.append(f"{label} points to a template, which is not a manifest document: {doc_path}")
+            continue
+
         target = (root / doc_path).resolve()
         try:
             target.relative_to(root.resolve())
@@ -92,14 +96,18 @@ def validate_manifest(root: Path, source_ids: dict[str, Path]) -> list[str]:
         if not source or str(source.get("id", "")) != doc_id:
             errors.append(f"{label} id does not match frontmatter at {doc_path}")
 
-    source_ids_set = set(source_ids)
+    canonical_source_ids = {
+        doc_id: path for doc_id, path in source_ids.items()
+        if "_templates" not in path.parts
+    }
+    source_ids_set = set(canonical_source_ids)
     manifest_ids_set = set(indexed)
     for missing in sorted(source_ids_set - manifest_ids_set):
         errors.append(f"_meta/manifest.yaml: missing frontmatter document id: {missing}")
     for extra in sorted(manifest_ids_set - source_ids_set):
-        errors.append(f"_meta/manifest.yaml: id has no frontmatter source: {extra}")
+        errors.append(f"_meta/manifest.yaml: id has no canonical source: {extra}")
 
-    for doc_id, source_path in source_ids.items():
+    for doc_id, source_path in canonical_source_ids.items():
         try:
             source = parse_frontmatter(root / source_path)
         except Exception:
