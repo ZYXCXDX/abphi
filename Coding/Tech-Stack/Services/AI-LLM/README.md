@@ -4,4 +4,4 @@ This catalog is for provider and model technology decisions. Current model names
 
 Record provider API, endpoint, model ID, tool-call format, structured output support, streaming, usage fields, rate-limit headers, caching behavior, region, retention, and account-tier restrictions.
 
-Do not infer a subscription quota from API rate limits or assume a UI subscription exposes the same telemetry as an API account. See [Agents/Telemetry-and-Governance](../../../Agents/Telemetry-and-Governance/README.md) for normalization and fallback policy.
+Do not infer a subscription quota from API rate limits or assume a UI subscription exposes the same telemetry as an API account. See [Agents/Telemetry-and-Governance](../../../../Agents/Telemetry-and-Governance/README.md) for normalization and fallback policy.

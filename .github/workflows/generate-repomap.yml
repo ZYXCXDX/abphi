@@ -13,9 +13,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7.0.1
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7.1.0
         with:
           python-version: "3.12"
       - name: Generate manifest and map
@@ -24,7 +24,7 @@ jobs:
           python scripts/generate-index.py
           python scripts/generate-repomap.py
       - name: Commit generated files
-        uses: stefanzweifel/git-auto-commit-action@v5
+        uses: stefanzweifel/git-auto-commit-action@v7.3.1
         with:
           commit_message: "chore: refresh generated repository indexes"
           file_pattern: "_meta/manifest.yaml docs/RepoMap.html"
