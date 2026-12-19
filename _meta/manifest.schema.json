@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://example.invalid/abphi/manifest.schema.json",
+  "$id": "https://raw.githubusercontent.com/ZYXCXDX/abphi/main/_meta/manifest.schema.json",
   "title": "ABPHI document manifest",
   "type": "object",
   "required": [
