@@ -1,18 +1,13 @@
-# fixtures
+# Test fixtures
 
-This index is the entry point for the fixtures subdomain. Select only references needed for the active task; adjacent categories are optional and should be loaded only when the task crosses their boundaries.
+Fixtures support validator and orchestration tests. The intentionally invalid metadata is constructed inside the unit test's temporary directory so the repository's normal Markdown scan remains valid.
 
 ## Contents
 
-- [frontmatter-invalid.md](frontmatter-invalid.md)
-- [frontmatter-valid.md](frontmatter-valid.md)
-- [ledger.example.jsonl](ledger.example.jsonl)
-- [task-dag.example.yml](task-dag.example.yml)
+- [Valid frontmatter fixture](frontmatter-valid.md)
+- [Example ledger event stream](ledger.example.jsonl)
+- [Example task DAG](task-dag.example.yml)
 
-## How to use this category
+## Usage
 
-1. Match the requested outcome to the closest file or subcategory above.
-2. Read its purpose, inputs, workflow, output contract, and verification gates.
-3. Follow the parent domain's `SELECTION-RULES.md` where present.
-4. Preserve project constraints and verify time-sensitive details against authoritative sources.
-5. Add a canonical page only for a distinct reusable task; update this index and run repository validation.
+Do not treat these files as canonical knowledge documents. They are test inputs and may intentionally demonstrate incomplete, interrupted, or edge-case states.
