@@ -1,0 +1,29 @@
+{
+  "event_id": "evt_unique",
+  "sequence": 1,
+  "run_id": "run_id",
+  "task_id": "task_id",
+  "event": "task_started",
+  "timestamp": "2026-01-01T00:00:00Z",
+  "actor": {
+    "role": "implementer",
+    "worker_id": "worker-id",
+    "topology": "single-agent",
+    "provider": null,
+    "model": null
+  },
+  "lease": {
+    "generation": 1,
+    "owner": "worker-id"
+  },
+  "attempt": 1,
+  "task_fingerprint": "sha256:...",
+  "inputs": [],
+  "outputs": [],
+  "usage": {
+    "input_tokens": null,
+    "output_tokens": null,
+    "source": "unavailable"
+  },
+  "summary": "Short factual event summary"
+}

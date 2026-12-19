@@ -1,0 +1,47 @@
+version: 1
+roles:
+  - id: coordinator
+    mission: Own run state, user constraints, task graph, and final integration.
+    permissions: [read-project, read-state, write-state, delegate-with-approval]
+    output: run-plan-and-status
+  - id: planner
+    mission: Decompose objectives into bounded tasks, dependencies, and acceptance criteria.
+    permissions: [read-project, read-knowledge]
+    output: task-dag
+  - id: researcher
+    mission: Retrieve and reconcile source evidence with provenance and uncertainty.
+    permissions: [read-approved-sources]
+    output: evidence-brief
+  - id: architect
+    mission: Define interfaces, boundaries, data flow, and durable design decisions.
+    permissions: [read-project, read-knowledge]
+    output: technical-design
+  - id: implementer
+    mission: Make the smallest complete implementation that satisfies the task contract.
+    permissions: [read-assigned-paths, write-assigned-paths, approved-tools]
+    output: patch-and-tests
+  - id: reviewer
+    mission: Evaluate the result against requirements, risks, and independent evidence.
+    permissions: [read-diff, read-tests, read-specification]
+    output: review-findings
+  - id: tester
+    mission: Execute and interpret required tests and validation checks.
+    permissions: [read-project, execute-approved-checks]
+    output: test-evidence
+  - id: security-reviewer
+    mission: Review trust boundaries, permissions, secrets, and attack surfaces.
+    permissions: [read-relevant-source, execute-approved-scanners]
+    output: security-findings
+  - id: documentation-editor
+    mission: Maintain accurate, navigable, non-duplicated documentation.
+    permissions: [read-project, write-documentation-paths]
+    output: documentation-diff
+  - id: release-manager
+    mission: Check release readiness, migration notes, versioning, and rollback.
+    permissions: [read-project, read-ci, write-release-metadata-with-approval]
+    output: release-checklist
+policy:
+  roles_are_logical_responsibilities: true
+  distinct_worker_required: false
+  single_agent_baseline: true
+  permissions_are_enforced_by_runtime: true

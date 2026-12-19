@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Node and package managers
+node_modules/
+.npm/
+.pnpm-store/
+
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.secrets/
+.credentials/
+
+# Operating systems and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.example.json
+*.swp
+*.swo
+
+# Runtime state and generated execution data
+.umaf/
+.a7c/
+.atc/
+.workspace/
+workspace/*
+!workspace/.gitkeep
+reports/runtime/*
+!reports/runtime/.gitkeep
+*.log
+
+# Build artifacts
+dist/
+build/
+coverage/
+*.egg-info/
+
+# Generated report snapshots that may contain private project information
+.private-reports/

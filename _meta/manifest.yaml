@@ -1,0 +1,42 @@
+version: 1
+documents:
+  - id: agents-universal-workflow
+    title: Universal Workflow
+    path: Agents/Orchestration/UNIVERSAL-WORKFLOW.md
+    type: blueprint
+    domain: agents
+    layer: orchestration
+    tags: [workflow, single-agent, multi-agent, execution]
+    related: [agents-execution-topologies, agents-task-dag]
+  - id: agents-execution-topologies
+    title: Execution Topologies
+    path: Agents/Orchestration/EXECUTION-TOPOLOGIES.md
+    type: reference
+    domain: agents
+    layer: orchestration
+    tags: [single-agent, sub-agents, hybrid, headless]
+    related: [agents-universal-workflow]
+  - id: agents-checkpoint-protocol
+    title: Checkpoint Protocol
+    path: Agents/State-and-Memory/CHECKPOINT-PROTOCOL.md
+    type: policy
+    domain: agents
+    layer: state
+    tags: [ledger, checkpoint, crash-recovery]
+    related: [agents-handoff-protocol, agents-recovery-resume]
+  - id: agents-memory-policy
+    title: Memory Policy
+    path: Agents/State-and-Memory/MEMORY-POLICY.md
+    type: policy
+    domain: agents
+    layer: memory
+    tags: [memory, promotion, continuity]
+    related: [agents-checkpoint-protocol, agents-handoff-protocol]
+  - id: agents-adapter-contract
+    title: Adapter Contract
+    path: Agents/Integrations/ADAPTER-CONTRACT.md
+    type: blueprint
+    domain: agents
+    layer: integrations
+    tags: [adapter, plugin, mcp, cli]
+    related: [agents-mcp-server, agents-plugin-hooks]

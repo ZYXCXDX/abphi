@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ABPHI repository map and navigation.">
+<title>ABPHI · Repository Map</title>
+<style>
+:root{color-scheme:light dark;font:16px/1.55 system-ui,sans-serif}body{max-width:1050px;margin:0 auto;padding:2rem}h1{line-height:1.1}p{max-width:72ch;opacity:.8}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}.card{border:1px solid GrayText;border-radius:.7rem;padding:1rem}.card h2{font-size:1.05rem;margin-top:0}.card ul{padding-left:1.2rem}.card li{margin:.35rem 0}a{color:LinkText;text-underline-offset:.15em}.note{border-left:3px solid GrayText;padding:.5rem 1rem}.search{width:100%;box-sizing:border-box;padding:.8rem;border:1px solid GrayText;border-radius:.5rem;background:Canvas;color:CanvasText}@media(max-width:600px){body{padding:1rem}}
+</style>
+</head>
+<body>
+<h1>ABPHI repository map</h1>
+<p>Browse the canonical domains and operating layers. This initial map is a navigation snapshot; regenerate it with <code>python scripts/generate-repomap.py</code> after structural changes.</p>
+<label for="q">Filter sections and links</label><input class="search" id="q" type="search" placeholder="Search repository map">
+<div class="grid" id="map">
+<section class="card"><h2>Entry and governance</h2><ul><li><a href="../README.md">README</a></li><li><a href="../START-HERE.md">START-HERE</a></li><li><a href="../AGENTS.md">AGENTS</a></li><li><a href="ARCHITECTURE.md">Architecture</a></li><li><a href="TAXONOMY.md">Taxonomy</a></li><li><a href="CONVENTIONS.md">Conventions</a></li><li><a href="ROUTING.md">Cross-domain routing</a></li><li><a href="STATUS.md">Implementation status</a></li></ul></section>
+<section class="card"><h2>Agent framework</h2><ul><li><a href="../Agents/Orchestration/UNIVERSAL-WORKFLOW.md">Universal workflow</a></li><li><a href="../Agents/Orchestration/EXECUTION-TOPOLOGIES.md">Execution topologies</a></li><li><a href="../Agents/Orchestration/TASK-DAG.md">Task DAG</a></li><li><a href="../Agents/State-and-Memory/CHECKPOINT-PROTOCOL.md">Checkpoint</a></li><li><a href="../Agents/State-and-Memory/HANDOFF-PROTOCOL.md">Handoff</a></li><li><a href="../Agents/State-and-Memory/MEMORY-POLICY.md">Adaptive memory</a></li><li><a href="../Agents/Telemetry-and-Governance/USAGE-TELEMETRY.md">Telemetry</a></li><li><a href="../Agents/Integrations/MCP-SERVER.md">MCP</a></li></ul></section>
+<section class="card"><h2>Shared and text</h2><ul><li><a href="../Shared/Prompt-Patterns/README.md">Prompt patterns</a></li><li><a href="../Shared/Output-Contracts/README.md">Output contracts</a></li><li><a href="../Shared/Quality-Assurance/README.md">Quality assurance</a></li><li><a href="../Shared/Safety-and-Compliance/README.md">Safety</a></li><li><a href="../Text/README.md">Text</a></li></ul></section>
+<section class="card"><h2>Coding</h2><ul><li><a href="../Coding/README.md">Coding overview</a></li><li><a href="../Coding/Languages/README.md">Languages</a></li><li><a href="../Coding/Frameworks/README.md">Frameworks</a></li><li><a href="../Coding/Planning-Specs/README.md">Planning specs</a></li><li><a href="../Coding/Tech-Stack/README.md">Tech stack</a></li><li><a href="../Coding/Applications/README.md">Applications</a></li></ul></section>
+<section class="card"><h2>Data and reasoning</h2><ul><li><a href="../Data/README.md">Data</a></li><li><a href="../Reasoning/README.md">Reasoning</a></li></ul></section>
+<section class="card"><h2>Documents and media</h2><ul><li><a href="../Documents/README.md">Documents</a></li><li><a href="../Diagrams/README.md">Diagrams</a></li><li><a href="../Image/README.md">Image</a></li><li><a href="../Audio/README.md">Audio</a></li><li><a href="../Video/README.md">Video</a></li></ul></section>
+<section class="card"><h2>External references</h2><ul><li><a href="../Alt-Refs/README.md">Alt-Refs</a></li><li><a href="../Alt-Refs/MANIFEST.yml">External reference manifest</a></li><li><a href="../vendor/README.md">Vendor dependencies</a></li></ul></section>
+<section class="card"><h2>Metadata and templates</h2><ul><li><a href="../_meta/README.md">Metadata</a></li><li><a href="../_meta/manifest.yaml">Manifest</a></li><li><a href="../_templates/README.md">Templates</a></li><li><a href="../scripts/validate-repository.py">Validator</a></li><li><a href="../scripts/generate-repomap.py">Map generator</a></li></ul></section>
+</div>
+<p class="note">The full current file list can be generated from the repository tree. This page is a human-oriented entry map, not a substitute for the manifest or file search.</p>
+<script>
+const q=document.getElementById('q');q.addEventListener('input',()=>{const term=q.value.toLowerCase();document.querySelectorAll('.card').forEach(card=>{const match=card.textContent.toLowerCase().includes(term);card.hidden=!match})});
+</script>
+</body></html>

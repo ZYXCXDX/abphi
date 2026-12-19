@@ -1,0 +1,122 @@
+version: 1
+entries:
+  - id: ponytail
+    repository: https://github.com/dietrichgebert/ponytail
+    category: agent-engineering
+    license: MIT
+    integration: reference-and-optional-skill-plugin
+    relevant_capabilities: [coding-discipline, concise-diffs, multi-agent-instruction-adapters]
+    review_scope: readme-install-skill-hooks-and-portability
+    reviewed_on: "2026-12-20"
+    status: reference-only
+    notes: "Adopt the principle of the smallest complete change; do not copy upstream skill files."
+  - id: rtk
+    repository: https://github.com/rtk-ai/rtk
+    category: agent-engineering
+    license: "Apache-2.0 and BUSL-1.1 components; verify edition and path"
+    integration: optional-cli-and-platform-hooks
+    relevant_capabilities: [terminal-output-compression, tool-output-savings]
+    review_scope: readme-and-hook-documentation
+    reviewed_on: "2026-12-20"
+    status: reference-only
+    notes: "rtk gain measures command-output savings, not provider account quota."
+  - id: graphify
+    repository: https://github.com/Graphify-Labs/graphify
+    category: agent-engineering
+    license: "Apache-2.0 with an additional LICENSE-MIT file; inspect exact file-level terms"
+    integration: optional-context-graph-and-mcp
+    relevant_capabilities: [knowledge-graph, incremental-index, context-query, mcp]
+    review_scope: readme-skill-install-and-mcp-ingest
+    reviewed_on: "2026-12-20"
+    status: reference-only
+    notes: "Do not run semantic extraction over every file by default; it can consume model usage."
+  - id: cli-anything
+    repository: https://github.com/HKUDS/CLI-Anything
+    category: agent-engineering
+    license: Apache-2.0
+    integration: pinned-vendor-submodule-and-optional-cli-hub
+    relevant_capabilities: [agent-native-cli, json-output, preflight, scoped-install]
+    review_scope: readme-meta-skill-and-mcp-backend
+    reviewed_on: "2026-12-20"
+    status: source-pinned-not-adapter-tested
+    notes: "Only the upstream submodule is vendored; generated CLIs and their dependencies are task-specific."
+  - id: impeccable
+    repository: https://github.com/pbakaus/impeccable
+    category: ui-quality
+    license: Apache-2.0
+    integration: optional-ui-quality-skill-and-hooks
+    relevant_capabilities: [design-review, deterministic-ui-detection, hook-consent]
+    review_scope: readme-and-hook-reference
+    reviewed_on: "2026-12-20"
+    status: reference-only
+    notes: "Hooks can execute outside normal model approval; require explicit opt-in."
+  - id: anti-slop
+    repository: https://github.com/miqdadbadjuber/anti-slop
+    category: ui-quality
+    license: MIT
+    integration: optional-domain-quality-skills
+    relevant_capabilities: [ui-quality-gates, code-comment-hygiene, copy-quality]
+    review_scope: readme-and-code-comment-skill
+    reviewed_on: "2026-12-20"
+    status: reference-only
+    notes: "Use scope boundaries and evidence-based PASS/FAIL gates; do not copy skills."
+  - id: unslop
+    repository: https://github.com/heydamir/unslop
+    category: ui-quality
+    license: CC-BY-4.0
+    integration: reference-only
+    relevant_capabilities: [ui-audit, iterative-redesign, visual-review]
+    review_scope: readme-and-skill
+    reviewed_on: "2026-12-20"
+    status: reference-only
+    notes: "Attribution is required for adaptations; keep as upstream reference."
+  - id: hallmark
+    repository: https://github.com/nutlope/hallmark
+    category: ui-quality
+    license: MIT
+    integration: optional-ui-review-reference
+    relevant_capabilities: [tiered-quality-gates, fresh-context-review, visual-lint]
+    review_scope: readme-skill-and-install-hook
+    reviewed_on: "2026-12-20"
+    status: reference-only
+    notes: "Use Floor/Reflex/Finish gate concepts; verify upstream licensing before redistribution."
+  - id: humanizer
+    repository: https://github.com/blader/humanizer
+    category: writing-quality
+    license: MIT
+    integration: optional-prose-quality-reference
+    relevant_capabilities: [voice-preservation, prose-editing, factual-guardrails]
+    review_scope: readme-and-skill
+    reviewed_on: "2026-12-20"
+    status: reference-only
+    notes: "Factual editing must preserve claims, quotes, dates, numbers, and attribution."
+  - id: astryx
+    repository: https://github.com/meta/astryx
+    category: ui-ecosystem
+    license: MIT
+    integration: reference-only
+    relevant_capabilities: [react-design-system, cli-bootstrap, agent-guidance]
+    review_scope: readme
+    reviewed_on: "2026-12-20"
+    status: reference-only
+    notes: "Use as a design-system ecosystem reference, not as a universal UI default."
+  - id: twenty-first
+    repository: https://github.com/serafimcloud/21st
+    category: ui-ecosystem
+    license: "See upstream LICENSE"
+    integration: reference-only
+    relevant_capabilities: [component-registry, component-publishing]
+    review_scope: readme
+    reviewed_on: "2026-12-20"
+    status: reference-only
+    notes: "Component quality and license must be verified per installed component."
+  - id: hairline
+    repository: https://github.com/lucasmarkes/hairline
+    category: ui-ecosystem
+    license: MIT
+    integration: reference-only
+    relevant_capabilities: [interactive-visual-components, svg-to-component-workflow]
+    review_scope: readme-and-adopt-skill
+    reviewed_on: "2026-12-20"
+    status: reference-only
+    notes: "Optional specialized visual library; not part of orchestration core."

@@ -1,0 +1,62 @@
+version: 1
+references:
+  - id: ponytail
+    path: Agent-Engineering/ponytail.md
+    repository: https://github.com/dietrichgebert/ponytail
+    license: MIT
+    status: reference-only
+  - id: rtk
+    path: Agent-Engineering/rtk.md
+    repository: https://github.com/rtk-ai/rtk
+    license: "Apache-2.0 and BUSL-1.1 components"
+    status: reference-only
+  - id: graphify
+    path: Agent-Engineering/graphify.md
+    repository: https://github.com/Graphify-Labs/graphify
+    license: "Inspect exact upstream license files"
+    status: reference-only
+  - id: cli-anything
+    path: Agent-Engineering/cli-anything.md
+    repository: https://github.com/HKUDS/CLI-Anything
+    license: Apache-2.0
+    status: pinned-submodule
+  - id: impeccable
+    path: UI-Quality/impeccable.md
+    repository: https://github.com/pbakaus/impeccable
+    license: Apache-2.0
+    status: reference-only
+  - id: anti-slop
+    path: UI-Quality/anti-slop.md
+    repository: https://github.com/miqdadbadjuber/anti-slop
+    license: MIT
+    status: reference-only
+  - id: unslop
+    path: UI-Quality/unslop.md
+    repository: https://github.com/heydamir/unslop
+    license: CC-BY-4.0
+    status: reference-only
+  - id: hallmark
+    path: UI-Quality/hallmark.md
+    repository: https://github.com/nutlope/hallmark
+    license: MIT
+    status: reference-only
+  - id: humanizer
+    path: Writing-Quality/humanizer.md
+    repository: https://github.com/blader/humanizer
+    license: MIT
+    status: reference-only
+  - id: astryx
+    path: UI-Ecosystem/astryx.md
+    repository: https://github.com/meta/astryx
+    license: MIT
+    status: reference-only
+  - id: twenty-first
+    path: UI-Ecosystem/21st.md
+    repository: https://github.com/serafimcloud/21st
+    license: verify-upstream
+    status: reference-only
+  - id: hairline
+    path: UI-Ecosystem/hairline.md
+    repository: https://github.com/lucasmarkes/hairline
+    license: MIT
+    status: reference-only

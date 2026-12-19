@@ -1,0 +1,4 @@
+[submodule "vendor/CLI-Anything"]
+	path = vendor/CLI-Anything
+	url = https://github.com/HKUDS/CLI-Anything.git
+	branch = main

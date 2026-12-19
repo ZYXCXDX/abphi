@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "abphi-repository-tools"
+version = "0.1.0"
+description = "Validation and generation tools for the ABPHI knowledge repository"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0 OR MIT" }
+dependencies = ["PyYAML>=6.0"]
+
+[tool.setuptools]
+py-modules = []
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
