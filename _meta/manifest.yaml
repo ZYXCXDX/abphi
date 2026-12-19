@@ -1,42 +1,265 @@
 version: 1
 documents:
-  - id: agents-universal-workflow
-    title: Universal Workflow
-    path: Agents/Orchestration/UNIVERSAL-WORKFLOW.md
-    type: blueprint
-    domain: agents
-    layer: orchestration
-    tags: [workflow, single-agent, multi-agent, execution]
-    related: [agents-execution-topologies, agents-task-dag]
-  - id: agents-execution-topologies
-    title: Execution Topologies
-    path: Agents/Orchestration/EXECUTION-TOPOLOGIES.md
-    type: reference
-    domain: agents
-    layer: orchestration
-    tags: [single-agent, sub-agents, hybrid, headless]
-    related: [agents-universal-workflow]
-  - id: agents-checkpoint-protocol
-    title: Checkpoint Protocol
-    path: Agents/State-and-Memory/CHECKPOINT-PROTOCOL.md
-    type: policy
-    domain: agents
-    layer: state
-    tags: [ledger, checkpoint, crash-recovery]
-    related: [agents-handoff-protocol, agents-recovery-resume]
-  - id: agents-memory-policy
-    title: Memory Policy
-    path: Agents/State-and-Memory/MEMORY-POLICY.md
-    type: policy
-    domain: agents
-    layer: memory
-    tags: [memory, promotion, continuity]
-    related: [agents-checkpoint-protocol, agents-handoff-protocol]
-  - id: agents-adapter-contract
-    title: Adapter Contract
-    path: Agents/Integrations/ADAPTER-CONTRACT.md
-    type: blueprint
-    domain: agents
-    layer: integrations
-    tags: [adapter, plugin, mcp, cli]
-    related: [agents-mcp-server, agents-plugin-hooks]
+- id: agents-adapter-contract
+  title: Adapter Contract
+  path: Agents/Integrations/ADAPTER-CONTRACT.md
+  type: blueprint
+  domain: agents
+  layer: integrations
+  tags:
+  - adapter
+  - plugin
+  - mcp
+  - cli
+  related:
+  - agents-mcp-server
+  - agents-plugin-hooks
+- id: agents-mcp-server
+  title: MCP Server
+  path: Agents/Integrations/MCP-SERVER.md
+  type: blueprint
+  domain: agents
+  layer: integrations
+  tags:
+  - mcp
+  - tools
+  - resources
+  - connector
+  related:
+  - agents-adapter-contract
+  - agents-plugin-hooks
+- id: agents-plugin-hooks
+  title: Plugins and Hooks
+  path: Agents/Integrations/PLUGIN-AND-HOOKS.md
+  type: reference
+  domain: agents
+  layer: integrations
+  tags:
+  - plugins
+  - hooks
+  - installation
+  - permissions
+  related:
+  - agents-adapter-contract
+  - agents-mcp-server
+- id: agents-execution-topologies
+  title: Execution Topologies
+  path: Agents/Orchestration/EXECUTION-TOPOLOGIES.md
+  type: reference
+  domain: agents
+  layer: orchestration
+  tags:
+  - single-agent
+  - sub-agents
+  - hybrid
+  - headless
+  related:
+  - agents-universal-workflow
+  - agents-role-capability-model
+- id: agents-role-capability-model
+  title: Role and Capability Model
+  path: Agents/Orchestration/ROLE-AND-CAPABILITY-MODEL.md
+  type: reference
+  domain: agents
+  layer: orchestration
+  tags:
+  - roles
+  - capabilities
+  - permissions
+  related:
+  - agents-execution-topologies
+  - agents-routing-scheduling
+- id: agents-routing-scheduling
+  title: Routing and Scheduling
+  path: Agents/Orchestration/ROUTING-AND-SCHEDULING.md
+  type: reference
+  domain: agents
+  layer: orchestration
+  tags:
+  - routing
+  - scheduling
+  - concurrency
+  - retry
+  related:
+  - agents-task-dag
+  - agents-role-capability-model
+- id: agents-task-dag
+  title: Task DAG
+  path: Agents/Orchestration/TASK-DAG.md
+  type: reference
+  domain: agents
+  layer: orchestration
+  tags:
+  - task-planning
+  - dependencies
+  - concurrency
+  related:
+  - agents-universal-workflow
+  - agents-routing-scheduling
+- id: agents-universal-workflow
+  title: Universal Workflow
+  path: Agents/Orchestration/UNIVERSAL-WORKFLOW.md
+  type: blueprint
+  domain: agents
+  layer: orchestration
+  tags:
+  - workflow
+  - single-agent
+  - multi-agent
+  - execution
+  related:
+  - agents-execution-topologies
+  - agents-task-dag
+  - agents-checkpoint-protocol
+- id: agents-checkpoint-protocol
+  title: Checkpoint Protocol
+  path: Agents/State-and-Memory/CHECKPOINT-PROTOCOL.md
+  type: policy
+  domain: agents
+  layer: state
+  tags:
+  - ledger
+  - checkpoint
+  - crash-recovery
+  related:
+  - agents-handoff-protocol
+  - agents-recovery-resume
+- id: agents-handoff-protocol
+  title: Handoff Protocol
+  path: Agents/State-and-Memory/HANDOFF-PROTOCOL.md
+  type: policy
+  domain: agents
+  layer: state
+  tags:
+  - handoff
+  - recovery
+  - continuity
+  related:
+  - agents-checkpoint-protocol
+  - agents-recovery-resume
+- id: agents-memory-policy
+  title: Adaptive Memory Policy
+  path: Agents/State-and-Memory/MEMORY-POLICY.md
+  type: policy
+  domain: agents
+  layer: memory
+  tags:
+  - memory
+  - promotion
+  - continuity
+  related:
+  - agents-checkpoint-protocol
+  - agents-handoff-protocol
+- id: agents-recovery-resume
+  title: Recovery and Resume
+  path: Agents/State-and-Memory/RECOVERY-AND-RESUME.md
+  type: workflow
+  domain: agents
+  layer: state
+  tags:
+  - recovery
+  - resume
+  - rate-limit
+  - crash
+  related:
+  - agents-checkpoint-protocol
+  - agents-handoff-protocol
+- id: adr-id
+  title: Architecture decision record
+  path: _templates/ADR-TEMPLATE.md
+  type: adr
+  domain: coding
+  layer: ''
+  tags:
+  - architecture
+  - decision
+  related: []
+- id: external-project-id
+  title: External project name
+  path: _templates/ALT-REF-TEMPLATE.md
+  type: reference
+  domain: external-references
+  layer: ''
+  tags: []
+  related: []
+- id: blueprint-id
+  title: Blueprint title
+  path: _templates/BLUEPRINT-TEMPLATE.md
+  type: blueprint
+  domain: domain-name
+  layer: ''
+  tags: []
+  related: []
+- id: catalog-id
+  title: Catalog title
+  path: _templates/CATALOG-TEMPLATE.md
+  type: catalog
+  domain: domain-name
+  layer: ''
+  tags: []
+  related: []
+- id: integration-adapter-id
+  title: Integration adapter
+  path: _templates/INTEGRATION-ADAPTER-TEMPLATE.md
+  type: blueprint
+  domain: agents
+  layer: ''
+  tags:
+  - integration
+  - adapter
+  related: []
+- id: prd-id
+  title: Product requirements document
+  path: _templates/PRD-TEMPLATE.md
+  type: prd
+  domain: coding
+  layer: ''
+  tags:
+  - product
+  - requirements
+  related: []
+- id: provider-adapter-id
+  title: Provider adapter
+  path: _templates/PROVIDER-ADAPTER-TEMPLATE.md
+  type: blueprint
+  domain: agents
+  layer: ''
+  tags:
+  - provider
+  - telemetry
+  - routing
+  related: []
+- id: reference-id
+  title: Reference title
+  path: _templates/REFERENCE-TEMPLATE.md
+  type: reference
+  domain: domain-name
+  layer: ''
+  tags: []
+  related: []
+- id: role-id
+  title: Role title
+  path: _templates/ROLE-TEMPLATE.md
+  type: reference
+  domain: agents
+  layer: ''
+  tags:
+  - role
+  related: []
+- id: skill-id
+  title: Skill title
+  path: _templates/SKILL-TEMPLATE.md
+  type: skill
+  domain: domain-name
+  layer: ''
+  tags: []
+  related: []
+- id: workflow-id
+  title: Workflow title
+  path: _templates/WORKFLOW-TEMPLATE.md
+  type: workflow
+  domain: agents
+  layer: ''
+  tags:
+  - workflow
+  related: []
