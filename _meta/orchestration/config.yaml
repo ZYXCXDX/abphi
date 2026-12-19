@@ -1,0 +1,32 @@
+version: 1
+framework: ABPHI
+workflow:
+  phases: [sense, plan, route, schedule, execute, verify, checkpoint]
+  cycle_scope: task-or-wave
+  single_agent_baseline: required
+  role_instances_are_separate_workers: false
+execution:
+  supported_topologies: [single-agent, native-multi-agent, hybrid, headless]
+  selection: capability-and-policy-driven
+  deterministic_work_priority: preferred-when-verifiable
+planning:
+  task_graph: directed-acyclic-graph
+  workload_preview:
+    metrics: [task-count, dependency-depth, wave-count, llm-call-indicators, context-size, tool-requirements, conflict-risk]
+    token_or_money_estimate: prohibited-unless-measured-by-integrated-meter
+state:
+  event_log: JSONL-single-writer-or-transactional-store
+  handoff: generated-from-durable-state-when-runtime-exists
+  memory: adaptive-promotion-policy
+  lease:
+    requires_heartbeat: true
+    requires_fencing_generation: true
+    ttl: configurable
+  artifact_publish: atomic-after-verification
+governance:
+  unknown_capability: unavailable-until-verified
+  hook_installation: explicit-consent
+  credential_rotation: user-authorized-only
+  provider_limit_evasion: prohibited
+  external_side_effects: approval-gated
+status_semantics: [proposed, specified, implemented, tested, platform-verified, deprecated]

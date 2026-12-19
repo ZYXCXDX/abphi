@@ -1,5 +1,18 @@
-# Automation and agent applications
+# Automation
 
-Define triggers, permissions, task boundaries, idempotency, approval gates, retries, durable state, audit history, and safe termination.
+This index is the entry point for the automation subdomain. Select only references needed for the active task; adjacent categories are optional and should be loaded only when the task crosses their boundaries.
 
-Prefer explicit state machines for long-running workflows. Never let a natural-language plan bypass the runtime's permission and validation boundaries.
+## Contents
+
+- [Bots.md](Bots.md)
+- [Browser-Automation.md](Browser-Automation.md)
+- [Scrapers.md](Scrapers.md)
+- [Scripts.md](Scripts.md)
+
+## How to use this category
+
+1. Match the requested outcome to the closest file or subcategory above.
+2. Read its purpose, inputs, workflow, output contract, and verification gates.
+3. Follow the parent domain's `SELECTION-RULES.md` where present.
+4. Preserve project constraints and verify time-sensitive details against authoritative sources.
+5. Add a canonical page only for a distinct reusable task; update this index and run repository validation.

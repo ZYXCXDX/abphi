@@ -1,0 +1,38 @@
+version: 1
+default_policy:
+  preserve_existing_stack: true
+  explicit_user_constraints_override_defaults: true
+  match_all_applicable_routes: true
+  ask_when_material_ambiguity_remains: true
+routes:
+  deterministic:
+    triggers: [format, lint, parse, search, test, build, deterministic-transform]
+    preferred_executor: local-tool-or-cli
+    fallback: approved-agent-tool
+  research:
+    triggers: [current-facts, external-reference, evidence-review, source-comparison]
+    preferred_role: researcher
+    required_output: evidence-brief-with-provenance
+  planning:
+    triggers: [new-project, product-scope, multi-step-change, architecture-decision]
+    preferred_role: planner
+    required_output: task-dag-with-acceptance-criteria
+  implementation:
+    triggers: [code-change, feature, bug-fix, integration]
+    preferred_role: implementer
+    required_output: minimal-complete-diff-and-tests
+  verification:
+    triggers: [review, test, security-check, release-readiness]
+    preferred_role: reviewer-or-tester
+    required_output: findings-and-verification-evidence
+  recovery:
+    triggers: [interruption, rate-limit, worker-loss, session-change]
+    preferred_role: coordinator
+    required_inputs: [ledger, handoff, current-artifacts]
+    required_action: reconcile-before-resume
+  ui-quality:
+    triggers: [interface-design, visual-review, accessibility]
+    optional_refs: [Alt-Refs/UI-Quality]
+  writing-quality:
+    triggers: [prose-editing, natural-voice-review]
+    optional_refs: [Alt-Refs/Writing-Quality]

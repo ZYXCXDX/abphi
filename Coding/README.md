@@ -1,5 +1,21 @@
 # Coding
 
-The coding domain contains general engineering practices, languages, frameworks, planning specifications, technology selection, and application archetypes.
+This index is the entry point for the coding subdomain. Select only references needed for the active task; adjacent categories are optional and should be loaded only when the task crosses their boundaries.
 
-Before recommending a stack, inspect the existing repository and honor its language, framework, runtime, license, deployment target, and constraints. See [SELECTION-RULES.md](SELECTION-RULES.md).
+## Contents
+
+- [Applications/](Applications/README.md)
+- [Frameworks/](Frameworks/README.md)
+- [General/](General/README.md)
+- [Languages/](Languages/README.md)
+- [Planning-Specs/](Planning-Specs/README.md)
+- [SELECTION-RULES.md](SELECTION-RULES.md)
+- [Tech-Stack/](Tech-Stack/README.md)
+
+## How to use this category
+
+1. Match the requested outcome to the closest file or subcategory above.
+2. Read its purpose, inputs, workflow, output contract, and verification gates.
+3. Follow the parent domain's `SELECTION-RULES.md` where present.
+4. Preserve project constraints and verify time-sensitive details against authoritative sources.
+5. Add a canonical page only for a distinct reusable task; update this index and run repository validation.

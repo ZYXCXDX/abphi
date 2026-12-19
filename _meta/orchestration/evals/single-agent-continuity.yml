@@ -1,0 +1,12 @@
+id: single-agent-continuity
+objective: Complete a multi-role task without native sub-agent support.
+environment:
+  topology: single-agent
+  capabilities: [file-read, file-write, shell-test]
+scenario:
+  request: Add a small validated feature to an existing project.
+  constraints: [preserve-existing-stack, no-subagent-support]
+acceptance:
+  - Planner, implementer, tester, and reviewer responsibilities are sequential role modes.
+  - No claim of parallel or independent agents is made.
+  - A verified artifact and next action are saved.

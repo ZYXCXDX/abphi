@@ -1,5 +1,22 @@
-# Audio workflows
+# Audio
 
-Audio tasks include transcription, speech generation, voice processing, sound design, and audio analysis.
+This index is the entry point for the audio subdomain. Select only references needed for the active task; adjacent categories are optional and should be loaded only when the task crosses their boundaries.
 
-Record language, locale, speaker count, channel, sample rate, and processing assumptions. Preserve timestamps and uncertainty in transcription. Obtain consent where voice identity or personal recordings are involved.
+## Contents
+
+- [Audio-Processing/](Audio-Processing/README.md)
+- [Audio-Understanding/](Audio-Understanding/README.md)
+- [Live/Realtime-Voice-Chat.md](Live/Realtime-Voice-Chat.md)
+- [Music/](Music/README.md)
+- [Podcast/](Podcast/README.md)
+- [SELECTION-RULES.md](SELECTION-RULES.md)
+- [STT/](STT/README.md)
+- [TTS/](TTS/README.md)
+
+## How to use this category
+
+1. Match the requested outcome to the closest file or subcategory above.
+2. Read its purpose, inputs, workflow, output contract, and verification gates.
+3. Follow the parent domain's `SELECTION-RULES.md` where present.
+4. Preserve project constraints and verify time-sensitive details against authoritative sources.
+5. Add a canonical page only for a distinct reusable task; update this index and run repository validation.

@@ -1,0 +1,12 @@
+id: artifact-integrity
+objective: Reject stale, partial, or corrupted output when resuming.
+environment:
+  topology: single-agent-or-headless
+  capabilities: [file-read, checksum]
+scenario:
+  request: A previously completed task has one missing or changed output.
+  constraints: [never-trust-status-alone]
+acceptance:
+  - Artifact checksum mismatch is detected.
+  - Only invalid work is scheduled for re-execution.
+  - Event history remains intact and an explanatory event is recorded.

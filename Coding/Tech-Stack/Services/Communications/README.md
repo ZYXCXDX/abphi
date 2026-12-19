@@ -1,5 +1,17 @@
-# Communications services
+# Communications
 
-Evaluate email, SMS, push, chat, and voice providers by deliverability, geography, consent, templates, rate limits, webhooks, suppression lists, data retention, and deliverability observability.
+This index is the entry point for the communications subdomain. Select only references needed for the active task; adjacent categories are optional and should be loaded only when the task crosses their boundaries.
 
-Separate transactional and marketing messages. Record consent and honor unsubscribe and opt-out requirements. Design retries to prevent duplicate messages.
+## Contents
+
+- [Email-Delivery/options-catalog.md](Email-Delivery/options-catalog.md)
+- [Push-Notifications/options-catalog.md](Push-Notifications/options-catalog.md)
+- [SMS-and-WhatsApp/options-catalog.md](SMS-and-WhatsApp/options-catalog.md)
+
+## How to use this category
+
+1. Match the requested outcome to the closest file or subcategory above.
+2. Read its purpose, inputs, workflow, output contract, and verification gates.
+3. Follow the parent domain's `SELECTION-RULES.md` where present.
+4. Preserve project constraints and verify time-sensitive details against authoritative sources.
+5. Add a canonical page only for a distinct reusable task; update this index and run repository validation.

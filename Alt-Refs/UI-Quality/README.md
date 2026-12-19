@@ -1,8 +1,18 @@
-# UI quality references
+# UI Quality
 
-- [Impeccable](impeccable.md): design language, design critique, deterministic detector, and hook consent.
-- [Anti-Slop](anti-slop.md): UI, copy, and code-comment quality rules with scoped gates.
-- [Unslop](unslop.md): audit-first, iterative UI redesign process.
-- [Hallmark](hallmark.md): design direction, layered gates, rendering checks, and fresh-context review.
+This index is the entry point for the ui quality subdomain. Select only references needed for the active task; adjacent categories are optional and should be loaded only when the task crosses their boundaries.
 
-These are conditional UI workflows. Do not load them for backend-only or text-only tasks.
+## Contents
+
+- [Anti-Slop.md](Anti-Slop.md)
+- [Hallmark.md](Hallmark.md)
+- [Impeccable.md](Impeccable.md)
+- [Unslop.md](Unslop.md)
+
+## How to use this category
+
+1. Match the requested outcome to the closest file or subcategory above.
+2. Read its purpose, inputs, workflow, output contract, and verification gates.
+3. Follow the parent domain's `SELECTION-RULES.md` where present.
+4. Preserve project constraints and verify time-sensitive details against authoritative sources.
+5. Add a canonical page only for a distinct reusable task; update this index and run repository validation.

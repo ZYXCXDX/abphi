@@ -1,13 +1,21 @@
 # Integrations
 
-Integrations connect ABPHI's contracts to agent platforms and external tools.
+This index is the entry point for the integrations subdomain. Select only references needed for the active task; adjacent categories are optional and should be loaded only when the task crosses their boundaries.
 
-- [Registry](registry.yml): external projects and platform integration metadata.
-- [Adapter contract](ADAPTER-CONTRACT.md): shared adapter behavior.
-- [Skill distribution](SKILL-DISTRIBUTION.md): portable skill packaging.
-- [Plugin and hooks](PLUGIN-AND-HOOKS.md): platform lifecycle integrations.
-- [MCP server](MCP-SERVER.md): standardized tool and resource access.
-- [CLI and headless](CLI-AND-HEADLESS.md): deterministic tools and runner execution.
-- [Installer security](INSTALLER-SECURITY.md): safe setup, upgrade, and removal.
+## Contents
 
-An integration is optional until detected and verified. The registry is metadata, not an installer or a claim of support.
+- [ADAPTER-CONTRACT.md](ADAPTER-CONTRACT.md)
+- [CLI-AND-HEADLESS.md](CLI-AND-HEADLESS.md)
+- [INSTALLER-SECURITY.md](INSTALLER-SECURITY.md)
+- [MCP-SERVER.md](MCP-SERVER.md)
+- [PLUGIN-AND-HOOKS.md](PLUGIN-AND-HOOKS.md)
+- [SKILL-DISTRIBUTION.md](SKILL-DISTRIBUTION.md)
+- [registry.yml](registry.yml)
+
+## How to use this category
+
+1. Match the requested outcome to the closest file or subcategory above.
+2. Read its purpose, inputs, workflow, output contract, and verification gates.
+3. Follow the parent domain's `SELECTION-RULES.md` where present.
+4. Preserve project constraints and verify time-sensitive details against authoritative sources.
+5. Add a canonical page only for a distinct reusable task; update this index and run repository validation.

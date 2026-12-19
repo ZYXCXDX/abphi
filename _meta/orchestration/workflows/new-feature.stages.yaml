@@ -1,0 +1,53 @@
+version: 1
+workflow: new-feature
+objective: Add a bounded feature while preserving existing project behavior.
+stages:
+  - id: inspect
+    role: researcher
+    depends_on: []
+    objective: Inspect current behavior, conventions, callers, tests, and affected boundaries.
+    reads: [project-source/, project-tests/]
+    writes: [artifacts/impact-analysis.md]
+    acceptance: [Affected paths and compatibility risks identified]
+  - id: specify
+    role: requirements-analyst
+    depends_on: [inspect]
+    objective: Define feature behavior and acceptance criteria.
+    reads: [artifacts/impact-analysis.md, user-request]
+    writes: [artifacts/feature-spec.md]
+    acceptance: [Positive, negative, boundary, and permission cases defined]
+  - id: plan
+    role: planner
+    depends_on: [specify]
+    objective: Break the feature into minimal verifiable tasks.
+    reads: [artifacts/feature-spec.md]
+    writes: [artifacts/task-plan.yml]
+    acceptance: [Dependencies and write conflicts represented]
+  - id: implement
+    role: implementer
+    depends_on: [plan]
+    objective: Implement the smallest complete feature diff.
+    reads: [artifacts/feature-spec.md, artifacts/task-plan.yml]
+    writes: [assigned-source-paths]
+    acceptance: [Existing conventions preserved, no unrelated refactor introduced]
+  - id: test
+    role: tester
+    depends_on: [implement]
+    objective: Run focused and regression tests.
+    reads: [assigned-source-paths, project-tests/]
+    writes: [artifacts/test-report.md]
+    acceptance: [Acceptance criteria verified, regression impact known]
+  - id: review
+    role: reviewer
+    depends_on: [test]
+    objective: Check correctness, security, maintainability, and scope.
+    reads: [diff, artifacts/feature-spec.md, artifacts/test-report.md]
+    writes: [artifacts/review-report.md]
+    acceptance: [Blockers resolved or explicitly reported]
+  - id: checkpoint
+    role: coordinator
+    depends_on: [review]
+    objective: Persist results and next action.
+    reads: [artifacts/test-report.md, artifacts/review-report.md]
+    writes: [artifacts/HANDOFF.md]
+    acceptance: [Only verified outputs marked complete]

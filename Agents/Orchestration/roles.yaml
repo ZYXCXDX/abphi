@@ -8,6 +8,10 @@ roles:
     mission: Decompose objectives into bounded tasks, dependencies, and acceptance criteria.
     permissions: [read-project, read-knowledge]
     output: task-dag
+  - id: requirements-analyst
+    mission: Convert user and system needs into observable functional and non-functional requirements.
+    permissions: [read-requirements, read-knowledge]
+    output: requirements-baseline
   - id: researcher
     mission: Retrieve and reconcile source evidence with provenance and uncertainty.
     permissions: [read-approved-sources]

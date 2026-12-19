@@ -1,7 +1,15 @@
-# AI and LLM providers
+# AI LLM
 
-This catalog is for provider and model technology decisions. Current model names, context sizes, prices, quotas, and feature flags are volatile and must be checked against official documentation before use.
+This index is the entry point for the ai llm subdomain. Select only references needed for the active task; adjacent categories are optional and should be loaded only when the task crosses their boundaries.
 
-Record provider API, endpoint, model ID, tool-call format, structured output support, streaming, usage fields, rate-limit headers, caching behavior, region, retention, and account-tier restrictions.
+## Contents
 
-Do not infer a subscription quota from API rate limits or assume a UI subscription exposes the same telemetry as an API account. See [Agents/Telemetry-and-Governance](../../../../Agents/Telemetry-and-Governance/README.md) for normalization and fallback policy.
+
+
+## How to use this category
+
+1. Match the requested outcome to the closest file or subcategory above.
+2. Read its purpose, inputs, workflow, output contract, and verification gates.
+3. Follow the parent domain's `SELECTION-RULES.md` where present.
+4. Preserve project constraints and verify time-sensitive details against authoritative sources.
+5. Add a canonical page only for a distinct reusable task; update this index and run repository validation.

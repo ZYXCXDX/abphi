@@ -1,5 +1,17 @@
 # Summarization
 
-Choose summary depth based on the user's purpose. Preserve conclusions, dissent, uncertainty, dates, causal distinctions, and quantitative context.
+This index is the entry point for the summarization subdomain. Select only references needed for the active task; adjacent categories are optional and should be loaded only when the task crosses their boundaries.
 
-For long sources, map the structure first, then summarize contiguous sections and reconcile them. Cite or identify source locations when traceability matters. Never present omitted detail as evidence that it did not exist.
+## Contents
+
+- [Document-Summary.md](Document-Summary.md)
+- [Key-Points-Extraction.md](Key-Points-Extraction.md)
+- [Multi-Source-Synthesis.md](Multi-Source-Synthesis.md)
+
+## How to use this category
+
+1. Match the requested outcome to the closest file or subcategory above.
+2. Read its purpose, inputs, workflow, output contract, and verification gates.
+3. Follow the parent domain's `SELECTION-RULES.md` where present.
+4. Preserve project constraints and verify time-sensitive details against authoritative sources.
+5. Add a canonical page only for a distinct reusable task; update this index and run repository validation.

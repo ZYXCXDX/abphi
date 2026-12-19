@@ -1,3 +1,21 @@
 # Writing
 
-Writing workflows should begin with audience, purpose, genre, channel, tone, and required content. Preserve the writer's intended stance and degree of certainty. Select the relevant subdomain: [Creative](Creative.md), [Formal](Formal.md), or [Marketing](Marketing.md).
+This index is the entry point for the writing subdomain. Select only references needed for the active task; adjacent categories are optional and should be loaded only when the task crosses their boundaries.
+
+## Contents
+
+- [Creative.md](Creative.md)
+- [Creative/](Creative/README.md)
+- [Formal.md](Formal.md)
+- [Formal/](Formal/README.md)
+- [Marketing.md](Marketing.md)
+- [Marketing/](Marketing/README.md)
+- [SELECTION-RULES.md](SELECTION-RULES.md)
+
+## How to use this category
+
+1. Match the requested outcome to the closest file or subcategory above.
+2. Read its purpose, inputs, workflow, output contract, and verification gates.
+3. Follow the parent domain's `SELECTION-RULES.md` where present.
+4. Preserve project constraints and verify time-sensitive details against authoritative sources.
+5. Add a canonical page only for a distinct reusable task; update this index and run repository validation.

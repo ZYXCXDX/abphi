@@ -1,0 +1,21 @@
+version: 1
+run_id: example-run
+tasks:
+  - id: inspect
+    role: researcher
+    depends_on: []
+    reads: [README.md]
+    writes: [reports/inspection.md]
+    acceptance: [Source inspected, Evidence recorded]
+  - id: implement
+    role: implementer
+    depends_on: [inspect]
+    reads: [reports/inspection.md]
+    writes: [src/example.py]
+    acceptance: [Implementation matches contract, Focused tests pass]
+  - id: verify
+    role: tester
+    depends_on: [implement]
+    reads: [src/example.py]
+    writes: [reports/verification.md]
+    acceptance: [Checks have recorded outcomes]

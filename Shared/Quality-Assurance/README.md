@@ -1,20 +1,17 @@
-# Quality assurance
+# Quality Assurance
 
-Quality checks should be proportional to impact and risk, ordered from inexpensive deterministic checks to expensive judgment-based review.
+This index is the entry point for the quality assurance subdomain. Select only references needed for the active task; adjacent categories are optional and should be loaded only when the task crosses their boundaries.
 
-## Gate tiers
+## Contents
 
-- **Floor:** non-negotiable safety, correctness, security, data integrity, accessibility, and explicit requirements.
-- **Reflex:** common failure patterns that should block by default but may be waived with an explicit reason when the rule is contextual.
-- **Finish:** polish and craft improvements; non-blocking unless required by the user or product contract.
+- [Evaluation-Rubrics.md](Evaluation-Rubrics.md)
+- [Self-Verification.md](Self-Verification.md)
+- [Source-Validation.md](Source-Validation.md)
 
-## Verification order
+## How to use this category
 
-1. File and schema integrity.
-2. Static checks, format, lint, and type checks.
-3. Unit and integration tests.
-4. Security and dependency checks.
-5. Runtime or visual verification.
-6. Independent review for high-impact changes.
-
-Record failed checks and waivers. A waived gate is not a passed gate.
+1. Match the requested outcome to the closest file or subcategory above.
+2. Read its purpose, inputs, workflow, output contract, and verification gates.
+3. Follow the parent domain's `SELECTION-RULES.md` where present.
+4. Preserve project constraints and verify time-sensitive details against authoritative sources.
+5. Add a canonical page only for a distinct reusable task; update this index and run repository validation.

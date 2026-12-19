@@ -1,5 +1,19 @@
-# Image workflows
+# Image
 
-Image tasks include generation, editing, visual analysis, asset preparation, and quality review.
+This index is the entry point for the image subdomain. Select only references needed for the active task; adjacent categories are optional and should be loaded only when the task crosses their boundaries.
 
-Preserve subject identity when requested, respect rights and attribution, and do not infer sensitive attributes from appearance. Distinguish generated assets from factual reference images. Check dimensions, transparency, crop, readability, and licensing before delivery.
+## Contents
+
+- [Editing-Manipulation/](Editing-Manipulation/README.md)
+- [Image-Understanding/](Image-Understanding/README.md)
+- [SELECTION-RULES.md](SELECTION-RULES.md)
+- [Text-to-Image/](Text-to-Image/README.md)
+- [UI-UX-Design/](UI-UX-Design/README.md)
+
+## How to use this category
+
+1. Match the requested outcome to the closest file or subcategory above.
+2. Read its purpose, inputs, workflow, output contract, and verification gates.
+3. Follow the parent domain's `SELECTION-RULES.md` where present.
+4. Preserve project constraints and verify time-sensitive details against authoritative sources.
+5. Add a canonical page only for a distinct reusable task; update this index and run repository validation.

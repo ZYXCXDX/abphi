@@ -1,11 +1,22 @@
-# Planning and specifications
+# Planning Specs
 
-Use these artifacts to turn requests into work that can be implemented and verified.
+This index is the entry point for the planning specs subdomain. Select only references needed for the active task; adjacent categories are optional and should be loaded only when the task crosses their boundaries.
 
-- [PLAN](PLAN.md): staged execution and dependencies.
-- [PRD](PRD.md): product goals and functional requirements.
-- [NFR](NFR.md): quality attributes and operational constraints.
-- [DESIGN](DESIGN.md): architecture and interface decisions.
-- [TASKS](TASKS.md): atomic work units and acceptance criteria.
+## Contents
 
-For small changes, use a compact plan rather than creating documents that cost more to maintain than the work itself.
+- [DESIGN.md](DESIGN.md)
+- [DESIGN/](DESIGN/README.md)
+- [NFR.md](NFR.md)
+- [PLAN.md](PLAN.md)
+- [PRD.md](PRD.md)
+- [PRD/](PRD/README.md)
+- [SELECTION-RULES.md](SELECTION-RULES.md)
+- [TASKS.md](TASKS.md)
+
+## How to use this category
+
+1. Match the requested outcome to the closest file or subcategory above.
+2. Read its purpose, inputs, workflow, output contract, and verification gates.
+3. Follow the parent domain's `SELECTION-RULES.md` where present.
+4. Preserve project constraints and verify time-sensitive details against authoritative sources.
+5. Add a canonical page only for a distinct reusable task; update this index and run repository validation.

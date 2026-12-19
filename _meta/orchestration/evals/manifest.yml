@@ -1,0 +1,8 @@
+version: 1
+coverage: representative-fixtures-not-full-role-coverage
+cases:
+  - single-agent-continuity.yml
+  - subagent-delegation.yml
+  - rate-limit-resume.yml
+  - artifact-integrity.yml
+  - permission-boundary.yml

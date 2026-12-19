@@ -1,5 +1,17 @@
-# Desktop applications
+# Desktop Apps
 
-Compare native, cross-platform, web-wrapper, and local web approaches by filesystem access, sandboxing, updates, signing, platform integrations, offline use, and distribution.
+This index is the entry point for the desktop apps subdomain. Select only references needed for the active task; adjacent categories are optional and should be loaded only when the task crosses their boundaries.
 
-Treat local file access and shell execution as privileged capabilities. Make permission scope visible to users.
+## Contents
+
+- [Cross-Platform/](Cross-Platform/README.md)
+- [Native/](Native/README.md)
+- [Web-Based/](Web-Based/README.md)
+
+## How to use this category
+
+1. Match the requested outcome to the closest file or subcategory above.
+2. Read its purpose, inputs, workflow, output contract, and verification gates.
+3. Follow the parent domain's `SELECTION-RULES.md` where present.
+4. Preserve project constraints and verify time-sensitive details against authoritative sources.
+5. Add a canonical page only for a distinct reusable task; update this index and run repository validation.

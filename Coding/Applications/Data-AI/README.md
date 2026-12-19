@@ -1,5 +1,19 @@
-# Data and AI applications
+# Data AI
 
-Specify data provenance, ingestion, transformation, model lifecycle, evaluation, privacy, human review, latency, and cost constraints.
+This index is the entry point for the data ai subdomain. Select only references needed for the active task; adjacent categories are optional and should be loaded only when the task crosses their boundaries.
 
-Use deterministic preprocessing when possible. Evaluate model outputs against task-specific datasets and monitor drift after release.
+## Contents
+
+- [Analysis-Scripts.md](Analysis-Scripts.md)
+- [Data-Pipelines.md](Data-Pipelines.md)
+- [Deep-Learning.md](Deep-Learning.md)
+- [Machine-Learning.md](Machine-Learning.md)
+- [Notebooks.md](Notebooks.md)
+
+## How to use this category
+
+1. Match the requested outcome to the closest file or subcategory above.
+2. Read its purpose, inputs, workflow, output contract, and verification gates.
+3. Follow the parent domain's `SELECTION-RULES.md` where present.
+4. Preserve project constraints and verify time-sensitive details against authoritative sources.
+5. Add a canonical page only for a distinct reusable task; update this index and run repository validation.

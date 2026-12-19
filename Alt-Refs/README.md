@@ -1,14 +1,19 @@
-# Alternative references
+# Alt Refs
 
-This directory catalogs external projects whose ideas or capabilities may complement ABPHI. Entries are references, not bundled source or automatic endorsements.
+This index is the entry point for the alt refs subdomain. Select only references needed for the active task; adjacent categories are optional and should be loaded only when the task crosses their boundaries.
 
-## Categories
-- [Agent engineering](Agent-Engineering/README.md): orchestration-adjacent tools, code discipline, context retrieval, deterministic CLI.
-- [UI quality](UI-Quality/README.md): interface quality gates, redesign and visual review.
-- [UI ecosystem](UI-Ecosystem/README.md): design systems, component registries, and interaction libraries.
-- [Writing quality](Writing-Quality/README.md): prose editing and voice preservation.
+## Contents
 
-## Rules
-Use an integration only when it solves a concrete task. Inspect upstream source, license, install scripts, hooks, permissions, supported clients, and maintenance before activation. Record review scope and date. Never copy skills or code without a license and attribution review.
+- [Agent-Engineering/](Agent-Engineering/README.md)
+- [MANIFEST.yml](MANIFEST.yml)
+- [UI-Ecosystem/](UI-Ecosystem/README.md)
+- [UI-Quality/](UI-Quality/README.md)
+- [Writing-Quality/](Writing-Quality/README.md)
 
-See [MANIFEST.yml](MANIFEST.yml) for the machine-readable registry.
+## How to use this category
+
+1. Match the requested outcome to the closest file or subcategory above.
+2. Read its purpose, inputs, workflow, output contract, and verification gates.
+3. Follow the parent domain's `SELECTION-RULES.md` where present.
+4. Preserve project constraints and verify time-sensitive details against authoritative sources.
+5. Add a canonical page only for a distinct reusable task; update this index and run repository validation.

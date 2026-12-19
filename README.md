@@ -1,5 +1,7 @@
 # ░A░B░Phi░ “𝛂βφ”
 
+[![Repository Map](https://img.shields.io/badge/Repository_Map-Open_Interactive_Map-2563eb?style=for-the-badge&logo=github)](https://htmlpreview.github.io/?https://raw.githubusercontent.com/ZYXCXDX/abphi/main/docs/RepoMap.html)
+
 **A universal, modular knowledge base and agent-workflow framework for building, operating, and improving AI-assisted work.**
 
 ABPHI brings together practical knowledge, reusable skills, technical decision references, agent roles, execution workflows, quality controls, and integration guidance in one navigable repository. It is designed to work with a single capable agent, native sub-agents, hybrid execution, or an external headless runner.

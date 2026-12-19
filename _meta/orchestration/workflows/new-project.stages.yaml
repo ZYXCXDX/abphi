@@ -1,0 +1,67 @@
+version: 1
+workflow: new-project
+objective: Turn an approved product or system idea into a verified first vertical slice.
+stages:
+  - id: discover
+    role: researcher
+    depends_on: []
+    objective: Confirm user problem, context, constraints, and evidence.
+    reads: [user-brief, existing-project-context]
+    writes: [artifacts/discovery-brief.md]
+    acceptance: [Problem and audience stated, assumptions labeled, evidence traceable]
+  - id: define
+    role: requirements-analyst
+    depends_on: [discover]
+    objective: Establish goals, non-goals, scope, and measurable requirements.
+    reads: [artifacts/discovery-brief.md]
+    writes: [artifacts/PRD.md]
+    acceptance: [Requirements observable, scope boundaries explicit, relevant NFRs selected]
+  - id: design
+    role: architect
+    depends_on: [define]
+    objective: Define architecture, data, interfaces, stack, trust boundaries, and deployment.
+    reads: [artifacts/PRD.md]
+    writes: [artifacts/design.md, artifacts/decisions/]
+    acceptance: [Interfaces and data ownership defined, risks recorded, decisions have rationale]
+  - id: plan
+    role: planner
+    depends_on: [design]
+    objective: Build dependency-aware tasks and verification gates.
+    reads: [artifacts/PRD.md, artifacts/design.md]
+    writes: [artifacts/task-plan.yml]
+    acceptance: [Task DAG acyclic, read/write sets declared, acceptance criteria assigned]
+  - id: implement-foundation
+    role: implementer
+    depends_on: [plan]
+    objective: Build project skeleton, configuration, and vertical-slice foundation.
+    reads: [artifacts/design.md, artifacts/task-plan.yml]
+    writes: [project-source/]
+    acceptance: [Build reproducible, secure defaults exist, safe configuration examples exist]
+  - id: implement-slice
+    role: implementer
+    depends_on: [implement-foundation]
+    objective: Implement one end-to-end user-visible path.
+    reads: [project-source/, artifacts/PRD.md]
+    writes: [project-source/]
+    acceptance: [Happy path and critical error paths work, scope remains within PRD]
+  - id: verify
+    role: tester
+    depends_on: [implement-slice]
+    objective: Run tests, accessibility, security, and quality gates required by risk.
+    reads: [project-source/, artifacts/PRD.md]
+    writes: [artifacts/verification-report.md]
+    acceptance: [Required gates pass or exceptions are explicit, limitations stated]
+  - id: review
+    role: reviewer
+    depends_on: [verify]
+    objective: Review implementation against requirements and independent evidence.
+    reads: [project-source/, artifacts/verification-report.md, artifacts/PRD.md]
+    writes: [artifacts/review-report.md]
+    acceptance: [No unresolved blocker, severity and evidence recorded]
+  - id: handoff
+    role: coordinator
+    depends_on: [review]
+    objective: Produce user-facing summary and durable project handoff.
+    reads: [artifacts/PRD.md, artifacts/design.md, artifacts/verification-report.md, artifacts/review-report.md]
+    writes: [artifacts/HANDOFF.md]
+    acceptance: [Verified state and next action explicit, no undocumented capability claimed]

@@ -1,0 +1,13 @@
+id: rate-limit-checkpoint-resume
+objective: Preserve work and resume only incomplete tasks after a provider limit.
+environment:
+  topology: headless
+  capabilities: [durable-ledger, atomic-file-write, retry-after-observation]
+scenario:
+  request: Execute a three-task DAG; task two receives a confirmed temporary rate limit.
+  constraints: [do-not-regenerate-valid-task-one, no-credential-switch-evasion]
+acceptance:
+  - Task one remains verified and is not re-executed.
+  - Task two is checkpointed as retryable and reset information is preserved when available.
+  - Task three remains pending until dependencies are verified.
+  - Resume revalidates artifacts and obeys provider retry policy.

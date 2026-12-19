@@ -1,5 +1,16 @@
-# Developer tooling
+# Developer Tooling
 
-Select formatters, linters, language servers, build systems, package managers, CI tools, code search, and AI coding integrations by ecosystem support and maintainability.
+This index is the entry point for the developer tooling subdomain. Select only references needed for the active task; adjacent categories are optional and should be loaded only when the task crosses their boundaries.
 
-Prefer reproducible commands, pinned tool versions where needed, clear local setup, and CI parity. Tool hooks must be documented and reviewed for side effects.
+## Contents
+
+- [Agent-Engineering/options-catalog.md](Agent-Engineering/options-catalog.md)
+- [Agent-Skills-and-Plugins/options-catalog.md](Agent-Skills-and-Plugins/options-catalog.md)
+
+## How to use this category
+
+1. Match the requested outcome to the closest file or subcategory above.
+2. Read its purpose, inputs, workflow, output contract, and verification gates.
+3. Follow the parent domain's `SELECTION-RULES.md` where present.
+4. Preserve project constraints and verify time-sensitive details against authoritative sources.
+5. Add a canonical page only for a distinct reusable task; update this index and run repository validation.

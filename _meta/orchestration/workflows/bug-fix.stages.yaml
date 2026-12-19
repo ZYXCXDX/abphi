@@ -1,0 +1,46 @@
+version: 1
+workflow: bug-fix
+objective: Reproduce, diagnose, fix, and prevent a confirmed defect.
+stages:
+  - id: reproduce
+    role: tester
+    depends_on: []
+    objective: Capture a reliable failing case and environment.
+    reads: [bug-report, project-source/, project-tests/]
+    writes: [artifacts/reproduction.md]
+    acceptance: [Failure reproducible or uncertainty explicitly documented]
+  - id: diagnose
+    role: researcher
+    depends_on: [reproduce]
+    objective: Trace root cause and identify affected callers and boundaries.
+    reads: [artifacts/reproduction.md, project-source/]
+    writes: [artifacts/root-cause.md]
+    acceptance: [Root cause supported by evidence and alternatives considered]
+  - id: plan
+    role: planner
+    depends_on: [diagnose]
+    objective: Define smallest safe correction and regression coverage.
+    reads: [artifacts/root-cause.md]
+    writes: [artifacts/fix-plan.yml]
+    acceptance: [Fix scope, risks, rollback, and regression test declared]
+  - id: fix
+    role: implementer
+    depends_on: [plan]
+    objective: Apply minimal correction without masking the underlying failure.
+    reads: [artifacts/fix-plan.yml]
+    writes: [assigned-source-paths]
+    acceptance: [Failure cause corrected and unrelated behavior unchanged]
+  - id: verify
+    role: tester
+    depends_on: [fix]
+    objective: Run reproduction, regression, and relevant broader tests.
+    reads: [assigned-source-paths, artifacts/reproduction.md]
+    writes: [artifacts/verification.md]
+    acceptance: [Original failure resolved and regression evidence recorded]
+  - id: close
+    role: coordinator
+    depends_on: [verify]
+    objective: Update handoff and summarize cause, correction, and remaining risks.
+    reads: [artifacts/root-cause.md, artifacts/verification.md]
+    writes: [artifacts/HANDOFF.md]
+    acceptance: [Completion status reflects actual verification]

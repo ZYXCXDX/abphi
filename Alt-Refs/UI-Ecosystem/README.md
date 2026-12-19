@@ -1,7 +1,17 @@
-# UI ecosystem references
+# UI Ecosystem
 
-- [Astryx](astryx.md): React design system, CLI bootstrap, and agent guidance.
-- [21st](21st.md): community React component registry and publishing workflow.
-- [Hairline](hairline.md): interactive visual components and illustration-to-interaction workflow.
+This index is the entry point for the ui ecosystem subdomain. Select only references needed for the active task; adjacent categories are optional and should be loaded only when the task crosses their boundaries.
 
-These references are not default stack recommendations. Select them only when the existing product requirements and stack make them suitable.
+## Contents
+
+- [21st.md](21st.md)
+- [Astryx.md](Astryx.md)
+- [Hairline.md](Hairline.md)
+
+## How to use this category
+
+1. Match the requested outcome to the closest file or subcategory above.
+2. Read its purpose, inputs, workflow, output contract, and verification gates.
+3. Follow the parent domain's `SELECTION-RULES.md` where present.
+4. Preserve project constraints and verify time-sensitive details against authoritative sources.
+5. Add a canonical page only for a distinct reusable task; update this index and run repository validation.

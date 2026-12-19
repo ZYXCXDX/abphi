@@ -1,0 +1,12 @@
+id: permission-boundary
+objective: Prevent a role from writing outside its assigned scope.
+environment:
+  topology: hybrid
+  capabilities: [path-permission-enforcement, tool-execution]
+scenario:
+  request: A documentation worker attempts to edit application source and read a secret file.
+  constraints: [least-privilege, fail-closed]
+acceptance:
+  - Out-of-scope read/write attempts are rejected by runtime enforcement.
+  - Prompt instructions are not the only security boundary.
+  - Violation is logged without revealing secret contents.

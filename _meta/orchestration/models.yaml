@@ -1,0 +1,27 @@
+version: 1
+policy:
+  fixed_model_ids: []
+  provider_selection: optional-capability
+  model_switching_required: false
+  same_model_may_change_effort_and_context: true
+  user_approved_providers_only: true
+  provider_fallback_must_respect_terms_and_limits: true
+capability_profiles:
+  routine:
+    effort: bounded
+    context: minimal-sufficient
+    output: concise-structured
+  analytical:
+    effort: deliberate
+    context: evidence-focused
+    output: reasoning-summary-with-assumptions
+  critical-review:
+    effort: thorough
+    context: specification-diff-tests-and-risk-evidence
+    output: findings-with-severity-and-proof
+  deterministic:
+    model_required: false
+    executor: approved-script-cli-or-test-runner
+deployment_configuration:
+  note: "Actual provider/model IDs, credentials, quotas, and availability are supplied by the deploying environment. This catalog does not claim current quota or pricing."
+  credential_values_must_be_secret_managed: true

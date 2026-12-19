@@ -4,10 +4,9 @@ on:
   push:
     branches: [main]
     paths:
-      - "**.md"
-      - "**/*.md"
-      - "scripts/generate-index.py"
-      - "scripts/generate-repomap.py"
+      - "**"
+      - "!docs/RepoMap.html"
+      - "!_meta/manifest.yaml"
   workflow_dispatch:
   schedule:
     - cron: "17 4 * * 1"
@@ -31,7 +30,7 @@ jobs:
           python scripts/generate-index.py
           python scripts/generate-repomap.py
       - name: Commit generated files
-        uses: stefanzweifel/git-auto-commit-action@v7.3.1
+        uses: stefanzweifel/git-auto-commit-action@v7.2.1
         with:
           commit_message: "chore: refresh generated repository indexes"
           file_pattern: "_meta/manifest.yaml docs/RepoMap.html"

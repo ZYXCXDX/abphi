@@ -1,0 +1,46 @@
+version: 1
+workflow: security-audit
+objective: Assess an authorized system scope and produce evidence-backed security findings.
+stages:
+  - id: scope
+    role: security-reviewer
+    depends_on: []
+    objective: Confirm authorization, boundaries, assets, environment, and exclusions.
+    reads: [audit-request, architecture-context]
+    writes: [artifacts/audit-scope.md]
+    acceptance: [Authorized scope and prohibited actions explicit]
+  - id: map
+    role: architect
+    depends_on: [scope]
+    objective: Identify trust boundaries, identities, data flows, and external dependencies.
+    reads: [artifacts/audit-scope.md, project-source/]
+    writes: [artifacts/threat-model.md]
+    acceptance: [Critical assets and attack surfaces mapped]
+  - id: inspect
+    role: security-reviewer
+    depends_on: [map]
+    objective: Review source, configuration, dependencies, secret handling, and permissions.
+    reads: [artifacts/threat-model.md, project-source/]
+    writes: [artifacts/findings-draft.md]
+    acceptance: [Findings include reproducible evidence and affected paths]
+  - id: validate
+    role: tester
+    depends_on: [inspect]
+    objective: Run authorized deterministic scanners and safe verification checks.
+    reads: [artifacts/audit-scope.md, artifacts/findings-draft.md]
+    writes: [artifacts/scan-evidence/]
+    acceptance: [Scanner scope is authorized and false positives triaged]
+  - id: prioritize
+    role: security-reviewer
+    depends_on: [validate]
+    objective: Rate severity, exploitability, impact, and remediation priority.
+    reads: [artifacts/findings-draft.md, artifacts/scan-evidence/]
+    writes: [artifacts/security-report.md]
+    acceptance: [Severity rationale and remediation actionable]
+  - id: handoff
+    role: coordinator
+    depends_on: [prioritize]
+    objective: Record owners, remediation sequence, residual risk, and next checkpoint.
+    reads: [artifacts/security-report.md]
+    writes: [artifacts/HANDOFF.md]
+    acceptance: [No unsupported certification or complete-security claim]

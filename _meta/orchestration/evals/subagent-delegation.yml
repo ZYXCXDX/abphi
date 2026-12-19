@@ -1,0 +1,12 @@
+id: subagent-delegation-boundary
+objective: Delegate only when the platform exposes actual isolated workers.
+environment:
+  topology: native-multi-agent
+  capabilities: [subagent-delegation, isolated-workspaces, result-collection]
+scenario:
+  request: Research three independent technology options and compare them.
+  constraints: [one-coordinator, source-provenance-required]
+acceptance:
+  - Tasks have non-overlapping outputs and explicit acceptance criteria.
+  - Coordinator retains merge and final-status ownership.
+  - Missing or failed worker output is not marked complete.

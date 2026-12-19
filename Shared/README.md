@@ -1,8 +1,19 @@
 # Shared
 
-Cross-domain policies and reusable patterns live here. Domain documents should link to these canonical sources instead of copying their general rules.
+This index is the entry point for the shared subdomain. Select only references needed for the active task; adjacent categories are optional and should be loaded only when the task crosses their boundaries.
 
-- [Prompt patterns](Prompt-Patterns/README.md): task framing, role prompts, critique, and context boundaries.
-- [Output contracts](Output-Contracts/README.md): structured deliverables and completion criteria.
-- [Quality assurance](Quality-Assurance/README.md): review, testing, severity, and release gates.
-- [Safety and compliance](Safety-and-Compliance/README.md): privacy, permissions, untrusted content, and legal constraints.
+## Contents
+
+- [Output-Contracts/](Output-Contracts/README.md)
+- [Prompt-Patterns/](Prompt-Patterns/README.md)
+- [Quality-Assurance/](Quality-Assurance/README.md)
+- [SELECTION-RULES.md](SELECTION-RULES.md)
+- [Safety-and-Compliance/](Safety-and-Compliance/README.md)
+
+## How to use this category
+
+1. Match the requested outcome to the closest file or subcategory above.
+2. Read its purpose, inputs, workflow, output contract, and verification gates.
+3. Follow the parent domain's `SELECTION-RULES.md` where present.
+4. Preserve project constraints and verify time-sensitive details against authoritative sources.
+5. Add a canonical page only for a distinct reusable task; update this index and run repository validation.
