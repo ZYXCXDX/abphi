@@ -18,7 +18,7 @@ def strip_code_blocks(source: str) -> str:
     fence: str | None = None
     for line in source.splitlines():
         marker = line.lstrip()[:3]
-        if marker in {"\`\`\`", "~~~"}:
+        if marker in {"```", "~~~"}:
             if fence is None:
                 fence = marker
             elif marker == fence:

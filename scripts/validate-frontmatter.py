@@ -12,7 +12,7 @@ TYPES = {"skill", "reference", "catalog", "blueprint", "prd", "adr", "guide", "p
 ID_PATTERN = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 
 def markdown_files(root: Path = ROOT) -> list[Path]:
-    skipped = {".git", ".venv", "node_modules", "__pycache__", "vendor"}
+    skipped = {".git", ".github", ".venv", "node_modules", "__pycache__", "vendor"}
     return sorted(p for p in root.rglob("*.md") if not any(x in skipped for x in p.relative_to(root).parts))
 
 def parse_frontmatter(path: Path) -> dict | None:
