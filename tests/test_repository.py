@@ -17,7 +17,7 @@ SPEC.loader.exec_module(validate_repository)
 class RepositoryValidationTests(unittest.TestCase):
     def test_current_repository_has_no_validation_errors(self):
         errors = validate_repository.validate(ROOT)
-        self.assertEqual(errors, [], "\\n".join(errors))
+        self.assertEqual(errors, [], chr(10).join(errors))
 
     def test_markdown_file_discovery_is_nonempty(self):
         self.assertGreater(len(validate_repository.markdown_files(ROOT)), 10)
@@ -25,7 +25,8 @@ class RepositoryValidationTests(unittest.TestCase):
     def test_frontmatter_parser_rejects_non_mapping(self):
         with tempfile.TemporaryDirectory() as temp:
             path = Path(temp) / "bad.md"
-            path.write_text("---\\n- item\\n---\\n", encoding="utf-8")
+            invalid_frontmatter = chr(10).join(["---", "- item", "---", ""])
+            path.write_text(invalid_frontmatter, encoding="utf-8")
             with self.assertRaises(ValueError):
                 validate_repository.parse_frontmatter(path)
 
