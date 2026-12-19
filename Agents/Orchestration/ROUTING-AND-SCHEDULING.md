@@ -1,3 +1,13 @@
+---
+id: agents-routing-scheduling
+title: Routing and Scheduling
+type: reference
+domain: agents
+layer: orchestration
+tags: [routing, scheduling, concurrency, retry]
+related: [agents-task-dag, agents-role-capability-model]
+---
+
 # Routing and scheduling
 
 ## Routing inputs

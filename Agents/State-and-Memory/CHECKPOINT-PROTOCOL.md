@@ -1,3 +1,13 @@
+---
+id: agents-checkpoint-protocol
+title: Checkpoint Protocol
+type: policy
+domain: agents
+layer: state
+tags: [ledger, checkpoint, crash-recovery]
+related: [agents-handoff-protocol, agents-recovery-resume]
+---
+
 # Checkpoint protocol
 
 ## Purpose

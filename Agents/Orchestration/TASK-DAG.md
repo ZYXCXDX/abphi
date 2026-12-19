@@ -1,3 +1,13 @@
+---
+id: agents-task-dag
+title: Task DAG
+type: reference
+domain: agents
+layer: orchestration
+tags: [task-planning, dependencies, concurrency]
+related: [agents-universal-workflow, agents-routing-scheduling]
+---
+
 # Task DAG
 
 Represent meaningful dependencies as a directed acyclic graph.

@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
-"""Validate ABPHI frontmatter, local Markdown links, and metadata IDs."""
+"""Validate ABPHI frontmatter, local Markdown links, and generated manifest consistency."""
 
 from __future__ import annotations
 
 import re
-import sys
 from pathlib import Path
 
 try:
@@ -41,6 +40,80 @@ def parse_frontmatter(path: Path) -> dict | None:
     return data
 
 
+def validate_manifest(root: Path, source_ids: dict[str, Path]) -> list[str]:
+    errors: list[str] = []
+    manifest_path = root / "_meta" / "manifest.yaml"
+    try:
+        manifest = yaml.safe_load(manifest_path.read_text(encoding="utf-8"))
+    except Exception as exc:
+        return [f"_meta/manifest.yaml: cannot parse manifest: {exc}"]
+
+    if not isinstance(manifest, dict) or manifest.get("version") != 1:
+        return ["_meta/manifest.yaml: expected a mapping with version: 1"]
+    documents = manifest.get("documents")
+    if not isinstance(documents, list):
+        return ["_meta/manifest.yaml: documents must be a list"]
+
+    indexed: dict[str, dict] = {}
+    indexed_paths: set[str] = set()
+    for index, item in enumerate(documents):
+        label = f"_meta/manifest.yaml: documents[{index}]"
+        if not isinstance(item, dict):
+            errors.append(f"{label} must be a mapping")
+            continue
+        missing = (REQUIRED | {"path"}) - item.keys()
+        if missing:
+            errors.append(f"{label} missing fields: {', '.join(sorted(missing))}")
+            continue
+
+        doc_id = str(item["id"])
+        doc_path = str(item["path"])
+        if doc_id in indexed:
+            errors.append(f"{label} duplicate id: {doc_id}")
+        indexed[doc_id] = item
+        if doc_path in indexed_paths:
+            errors.append(f"{label} duplicate path: {doc_path}")
+        indexed_paths.add(doc_path)
+
+        target = (root / doc_path).resolve()
+        try:
+            target.relative_to(root.resolve())
+        except ValueError:
+            errors.append(f"{label} path escapes repository: {doc_path}")
+            continue
+        if not target.is_file():
+            errors.append(f"{label} path does not exist: {doc_path}")
+            continue
+        try:
+            source = parse_frontmatter(target)
+        except Exception as exc:
+            errors.append(f"{label} target has invalid frontmatter: {exc}")
+            continue
+        if not source or str(source.get("id", "")) != doc_id:
+            errors.append(f"{label} id does not match frontmatter at {doc_path}")
+
+    source_ids_set = set(source_ids)
+    manifest_ids_set = set(indexed)
+    for missing in sorted(source_ids_set - manifest_ids_set):
+        errors.append(f"_meta/manifest.yaml: missing frontmatter document id: {missing}")
+    for extra in sorted(manifest_ids_set - source_ids_set):
+        errors.append(f"_meta/manifest.yaml: id has no frontmatter source: {extra}")
+
+    for doc_id, source_path in source_ids.items():
+        try:
+            source = parse_frontmatter(root / source_path)
+        except Exception:
+            continue
+        related = source.get("related", []) if isinstance(source, dict) else []
+        if not isinstance(related, list):
+            continue
+        for related_id in related:
+            if str(related_id) not in indexed:
+                errors.append(f"{source_path}: related id does not exist in manifest: {related_id}")
+
+    return errors
+
+
 def validate(root: Path = ROOT) -> list[str]:
     errors: list[str] = []
     seen: dict[str, Path] = {}
@@ -57,14 +130,14 @@ def validate(root: Path = ROOT) -> list[str]:
             missing = REQUIRED - data.keys()
             if missing:
                 errors.append(f"{rel}: missing frontmatter fields: {', '.join(sorted(missing))}")
-            doc_id = data.get("id")
+            doc_id = str(data.get("id", ""))
             if doc_id:
-                if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", str(doc_id)):
+                if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", doc_id):
                     errors.append(f"{rel}: invalid id format: {doc_id!r}")
                 if doc_id in seen:
                     errors.append(f"{rel}: duplicate id {doc_id!r} also used by {seen[doc_id]}")
                 else:
-                    seen[str(doc_id)] = rel
+                    seen[doc_id] = rel
             doc_type = data.get("type")
             if doc_type and doc_type not in ALLOWED_TYPES:
                 errors.append(f"{rel}: unsupported type {doc_type!r}")
@@ -87,6 +160,7 @@ def validate(root: Path = ROOT) -> list[str]:
             if not resolved.exists():
                 errors.append(f"{rel}: broken local link: {target}")
 
+    errors.extend(validate_manifest(root, seen))
     return errors
 
 

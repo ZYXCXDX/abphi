@@ -1,3 +1,13 @@
+---
+id: agents-handoff-protocol
+title: Handoff Protocol
+type: policy
+domain: agents
+layer: state
+tags: [handoff, recovery, continuity]
+related: [agents-checkpoint-protocol, agents-recovery-resume]
+---
+
 # Handoff protocol
 
 HANDOFF is the concise operational guide for the next session or worker.

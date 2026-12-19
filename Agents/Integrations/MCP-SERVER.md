@@ -1,16 +1,26 @@
+---
+id: agents-mcp-server
+title: MCP Server
+type: blueprint
+domain: agents
+layer: integrations
+tags: [mcp, tools, resources, connector]
+related: [agents-adapter-contract, agents-plugin-hooks]
+---
+
 # MCP server
 
 MCP provides a standard protocol for exposing tools and resources to supported clients. It is an adapter, not the orchestration engine itself.
 
 ## Proposed ABPHI tool surface
-- `umaf.plan`: create or validate a task plan.
-- `umaf.status`: read run and task status.
-- `umaf.next`: identify the next eligible task.
-- `umaf.run_task`: execute an approved task.
-- `umaf.verify`: run required verification.
-- `umaf.resume`: reconcile and resume durable state.
-- `umaf.handoff`: read or refresh handoff information.
-- `umaf.artifact_read`: read an artifact within authorized scope.
+- `abphi.plan`: create or validate a task plan.
+- `abphi.status`: read run and task status.
+- `abphi.next`: identify the next eligible task.
+- `abphi.run_task`: execute an approved task.
+- `abphi.verify`: run required verification.
+- `abphi.resume`: reconcile and resume durable state.
+- `abphi.handoff`: read or refresh handoff information.
+- `abphi.artifact_read`: read an artifact within authorized scope.
 
 These names are proposed contracts, not evidence of a running server.
 

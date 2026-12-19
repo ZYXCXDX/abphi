@@ -1,3 +1,13 @@
+---
+id: agents-plugin-hooks
+title: Plugins and Hooks
+type: reference
+domain: agents
+layer: integrations
+tags: [plugins, hooks, installation, permissions]
+related: [agents-adapter-contract, agents-mcp-server]
+---
+
 # Plugins and hooks
 
 Plugins add host-specific commands, menus, settings, or lifecycle integration. Hooks execute code at defined events and therefore require special scrutiny.

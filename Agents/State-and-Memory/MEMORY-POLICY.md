@@ -1,3 +1,13 @@
+---
+id: agents-memory-policy
+title: Adaptive Memory Policy
+type: policy
+domain: agents
+layer: memory
+tags: [memory, promotion, continuity]
+related: [agents-checkpoint-protocol, agents-handoff-protocol]
+---
+
 # Adaptive memory policy
 
 ## Purpose

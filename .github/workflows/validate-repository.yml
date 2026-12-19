@@ -27,8 +27,17 @@ jobs:
       - name: Install validation dependency
         run: python -m pip install --disable-pip-version-check PyYAML
 
-      - name: Validate frontmatter and local links
+      - name: Regenerate derived indexes
+        run: |
+          python scripts/generate-index.py
+          python scripts/generate-repomap.py
+
+      - name: Validate frontmatter, manifest, and local links
         run: python scripts/validate-repository.py
+
+      - name: Require committed generated files on pull requests
+        if: github.event_name == 'pull_request'
+        run: git diff --exit-code -- _meta/manifest.yaml docs/RepoMap.html
 
       - name: Run tests
         run: python -m unittest discover -s tests -v

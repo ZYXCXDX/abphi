@@ -1,3 +1,13 @@
+---
+id: agents-recovery-resume
+title: Recovery and Resume
+type: workflow
+domain: agents
+layer: state
+tags: [recovery, resume, rate-limit, crash]
+related: [agents-checkpoint-protocol, agents-handoff-protocol]
+---
+
 # Recovery and resume
 
 ## Resume sequence
