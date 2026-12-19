@@ -1,5 +1,105 @@
 version: 1
 documents:
+- id: abphi-agents-agent-architecture-agent-design
+  title: Agent Design
+  path: Agents/Agent-Architecture/Agent-Design.md
+  type: blueprint
+  domain: agents
+  layer: agent-architecture
+  tags:
+  - agent-design
+  - agent-architecture
+  related: []
+- id: abphi-agents-agent-architecture-human-in-the-loop
+  title: Human In The Loop
+  path: Agents/Agent-Architecture/Human-in-the-Loop.md
+  type: blueprint
+  domain: agents
+  layer: agent-architecture
+  tags:
+  - human-in-the-loop
+  - agent-architecture
+  related: []
+- id: abphi-agents-agent-architecture-memory-context
+  title: Memory Context
+  path: Agents/Agent-Architecture/Memory-Context.md
+  type: blueprint
+  domain: agents
+  layer: agent-architecture
+  tags:
+  - memory-context
+  - agent-architecture
+  related: []
+- id: abphi-agents-agent-architecture-multi-agent-orchestration
+  title: Multi Agent Orchestration
+  path: Agents/Agent-Architecture/Multi-Agent-Orchestration.md
+  type: blueprint
+  domain: agents
+  layer: agent-architecture
+  tags:
+  - multi-agent-orchestration
+  - agent-architecture
+  related: []
+- id: abphi-agents-agent-architecture-planning-execution
+  title: Planning Execution
+  path: Agents/Agent-Architecture/Planning-Execution.md
+  type: blueprint
+  domain: agents
+  layer: agent-architecture
+  tags:
+  - planning-execution
+  - agent-architecture
+  related: []
+- id: abphi-agents-agent-architecture-tool-use
+  title: Tool Use
+  path: Agents/Agent-Architecture/Tool-Use.md
+  type: blueprint
+  domain: agents
+  layer: agent-architecture
+  tags:
+  - tool-use
+  - agent-architecture
+  related: []
+- id: abphi-agents-evaluation-and-observability-agent-evaluation
+  title: Agent Evaluation
+  path: Agents/Evaluation-and-Observability/Agent-Evaluation.md
+  type: workflow
+  domain: agents
+  layer: evaluation-and-observability
+  tags:
+  - agent-evaluation
+  - evaluation-and-observability
+  related: []
+- id: abphi-agents-evaluation-and-observability-regression-testing
+  title: Regression Testing
+  path: Agents/Evaluation-and-Observability/Regression-Testing.md
+  type: workflow
+  domain: agents
+  layer: evaluation-and-observability
+  tags:
+  - regression-testing
+  - evaluation-and-observability
+  related: []
+- id: abphi-agents-evaluation-and-observability-tool-execution-evaluation
+  title: Tool Execution Evaluation
+  path: Agents/Evaluation-and-Observability/Tool-Execution-Evaluation.md
+  type: workflow
+  domain: agents
+  layer: evaluation-and-observability
+  tags:
+  - tool-execution-evaluation
+  - evaluation-and-observability
+  related: []
+- id: abphi-agents-evaluation-and-observability-tracing-and-monitoring
+  title: Tracing And Monitoring
+  path: Agents/Evaluation-and-Observability/Tracing-and-Monitoring.md
+  type: workflow
+  domain: agents
+  layer: evaluation-and-observability
+  tags:
+  - tracing-and-monitoring
+  - evaluation-and-observability
+  related: []
 - id: agents-adapter-contract
   title: Adapter Contract
   path: Agents/Integrations/ADAPTER-CONTRACT.md
@@ -42,6 +142,46 @@ documents:
   related:
   - agents-adapter-contract
   - agents-mcp-server
+- id: abphi-agents-knowledge-and-retrieval-context-grounding
+  title: Context Grounding
+  path: Agents/Knowledge-and-Retrieval/Context-Grounding.md
+  type: workflow
+  domain: agents
+  layer: knowledge-and-retrieval
+  tags:
+  - context-grounding
+  - knowledge-and-retrieval
+  related: []
+- id: abphi-agents-knowledge-and-retrieval-knowledge-base-construction
+  title: Knowledge Base Construction
+  path: Agents/Knowledge-and-Retrieval/Knowledge-Base-Construction.md
+  type: workflow
+  domain: agents
+  layer: knowledge-and-retrieval
+  tags:
+  - knowledge-base-construction
+  - knowledge-and-retrieval
+  related: []
+- id: abphi-agents-knowledge-and-retrieval-rag-pipelines
+  title: RAG Pipelines
+  path: Agents/Knowledge-and-Retrieval/RAG-Pipelines.md
+  type: workflow
+  domain: agents
+  layer: knowledge-and-retrieval
+  tags:
+  - rag-pipelines
+  - knowledge-and-retrieval
+  related: []
+- id: abphi-agents-knowledge-and-retrieval-retrieval-and-reranking
+  title: Retrieval And Reranking
+  path: Agents/Knowledge-and-Retrieval/Retrieval-and-Reranking.md
+  type: workflow
+  domain: agents
+  layer: knowledge-and-retrieval
+  tags:
+  - retrieval-and-reranking
+  - knowledge-and-retrieval
+  related: []
 - id: agents-execution-topologies
   title: Execution Topologies
   path: Agents/Orchestration/EXECUTION-TOPOLOGIES.md
@@ -111,6 +251,139 @@ documents:
   - agents-execution-topologies
   - agents-task-dag
   - agents-checkpoint-protocol
+- id: abphi-agents-orchestration-and-workflows-retry-and-recovery
+  title: Retry And Recovery
+  path: Agents/Orchestration-and-Workflows/Retry-and-Recovery.md
+  type: workflow
+  domain: agents
+  layer: orchestration-and-workflows
+  tags:
+  - retry-and-recovery
+  - orchestration-and-workflows
+  related: []
+- id: abphi-agents-orchestration-and-workflows-routing-and-delegation
+  title: Routing And Delegation
+  path: Agents/Orchestration-and-Workflows/Routing-and-Delegation.md
+  type: workflow
+  domain: agents
+  layer: orchestration-and-workflows
+  tags:
+  - routing-and-delegation
+  - orchestration-and-workflows
+  related: []
+- id: abphi-agents-orchestration-and-workflows-sequential-and-parallel-execution
+  title: Sequential And Parallel Execution
+  path: Agents/Orchestration-and-Workflows/Sequential-and-Parallel-Execution.md
+  type: workflow
+  domain: agents
+  layer: orchestration-and-workflows
+  tags:
+  - sequential-and-parallel-execution
+  - orchestration-and-workflows
+  related: []
+- id: abphi-agents-orchestration-and-workflows-workflow-automation
+  title: Workflow Automation
+  path: Agents/Orchestration-and-Workflows/Workflow-Automation.md
+  type: workflow
+  domain: agents
+  layer: orchestration-and-workflows
+  tags:
+  - workflow-automation
+  - orchestration-and-workflows
+  related: []
+- id: abphi-agents-protocols-and-integrations-api-tool-integration
+  title: API Tool Integration
+  path: Agents/Protocols-and-Integrations/API-Tool-Integration.md
+  type: workflow
+  domain: agents
+  layer: protocols-and-integrations
+  tags:
+  - api-tool-integration
+  - protocols-and-integrations
+  related: []
+- id: abphi-agents-protocols-and-integrations-function-calling
+  title: Function Calling
+  path: Agents/Protocols-and-Integrations/Function-Calling.md
+  type: workflow
+  domain: agents
+  layer: protocols-and-integrations
+  tags:
+  - function-calling
+  - protocols-and-integrations
+  related: []
+- id: abphi-agents-protocols-and-integrations-mcp-mcp-client-integration
+  title: MCP Client Integration
+  path: Agents/Protocols-and-Integrations/MCP/MCP-Client-Integration.md
+  type: workflow
+  domain: agents
+  layer: mcp
+  tags:
+  - mcp-client-integration
+  - protocols-and-integrations
+  - mcp
+  related: []
+- id: abphi-agents-protocols-and-integrations-mcp-mcp-overview
+  title: MCP Overview
+  path: Agents/Protocols-and-Integrations/MCP/MCP-Overview.md
+  type: workflow
+  domain: agents
+  layer: mcp
+  tags:
+  - mcp-overview
+  - protocols-and-integrations
+  - mcp
+  related: []
+- id: abphi-agents-protocols-and-integrations-mcp-mcp-server-design
+  title: MCP Server Design
+  path: Agents/Protocols-and-Integrations/MCP/MCP-Server-Design.md
+  type: workflow
+  domain: agents
+  layer: mcp
+  tags:
+  - mcp-server-design
+  - protocols-and-integrations
+  - mcp
+  related: []
+- id: abphi-agents-safety-and-guardrails-agent-guardrails
+  title: Agent Guardrails
+  path: Agents/Safety-and-Guardrails/Agent-Guardrails.md
+  type: policy
+  domain: agents
+  layer: safety-and-guardrails
+  tags:
+  - agent-guardrails
+  - safety-and-guardrails
+  related: []
+- id: abphi-agents-safety-and-guardrails-permission-boundaries
+  title: Permission Boundaries
+  path: Agents/Safety-and-Guardrails/Permission-Boundaries.md
+  type: policy
+  domain: agents
+  layer: safety-and-guardrails
+  tags:
+  - permission-boundaries
+  - safety-and-guardrails
+  related: []
+- id: abphi-agents-safety-and-guardrails-prompt-injection-defense
+  title: Prompt Injection Defense
+  path: Agents/Safety-and-Guardrails/Prompt-Injection-Defense.md
+  type: policy
+  domain: agents
+  layer: safety-and-guardrails
+  tags:
+  - prompt-injection-defense
+  - safety-and-guardrails
+  related: []
+- id: abphi-agents-safety-and-guardrails-sensitive-action-approval
+  title: Sensitive Action Approval
+  path: Agents/Safety-and-Guardrails/Sensitive-Action-Approval.md
+  type: policy
+  domain: agents
+  layer: safety-and-guardrails
+  tags:
+  - sensitive-action-approval
+  - safety-and-guardrails
+  related: []
 - id: agents-checkpoint-protocol
   title: Checkpoint Protocol
   path: Agents/State-and-Memory/CHECKPOINT-PROTOCOL.md
@@ -164,3 +437,5244 @@ documents:
   related:
   - agents-checkpoint-protocol
   - agents-handoff-protocol
+- id: abphi-alt-refs-agent-engineering-cli-anything
+  title: CLI Anything
+  path: Alt-Refs/Agent-Engineering/CLI-Anything.md
+  type: reference
+  domain: alt-refs
+  layer: agent-engineering
+  tags:
+  - cli-anything
+  - agent-engineering
+  related: []
+- id: abphi-alt-refs-agent-engineering-graphify
+  title: Graphify
+  path: Alt-Refs/Agent-Engineering/Graphify.md
+  type: reference
+  domain: alt-refs
+  layer: agent-engineering
+  tags:
+  - graphify
+  - agent-engineering
+  related: []
+- id: abphi-alt-refs-agent-engineering-ponytail
+  title: Ponytail
+  path: Alt-Refs/Agent-Engineering/Ponytail.md
+  type: reference
+  domain: alt-refs
+  layer: agent-engineering
+  tags:
+  - ponytail
+  - agent-engineering
+  related: []
+- id: abphi-alt-refs-agent-engineering-rtk
+  title: RTK
+  path: Alt-Refs/Agent-Engineering/RTK.md
+  type: reference
+  domain: alt-refs
+  layer: agent-engineering
+  tags:
+  - rtk
+  - agent-engineering
+  related: []
+- id: abphi-alt-refs-ui-ecosystem-astryx
+  title: Astryx
+  path: Alt-Refs/UI-Ecosystem/Astryx.md
+  type: reference
+  domain: alt-refs
+  layer: ui-ecosystem
+  tags:
+  - astryx
+  - ui-ecosystem
+  related: []
+- id: abphi-alt-refs-ui-ecosystem-hairline
+  title: Hairline
+  path: Alt-Refs/UI-Ecosystem/Hairline.md
+  type: reference
+  domain: alt-refs
+  layer: ui-ecosystem
+  tags:
+  - hairline
+  - ui-ecosystem
+  related: []
+- id: abphi-alt-refs-ui-quality-anti-slop
+  title: Anti Slop
+  path: Alt-Refs/UI-Quality/Anti-Slop.md
+  type: reference
+  domain: alt-refs
+  layer: ui-quality
+  tags:
+  - anti-slop
+  - ui-quality
+  related: []
+- id: abphi-alt-refs-ui-quality-hallmark
+  title: Hallmark
+  path: Alt-Refs/UI-Quality/Hallmark.md
+  type: reference
+  domain: alt-refs
+  layer: ui-quality
+  tags:
+  - hallmark
+  - ui-quality
+  related: []
+- id: abphi-alt-refs-ui-quality-impeccable
+  title: Impeccable
+  path: Alt-Refs/UI-Quality/Impeccable.md
+  type: reference
+  domain: alt-refs
+  layer: ui-quality
+  tags:
+  - impeccable
+  - ui-quality
+  related: []
+- id: abphi-alt-refs-ui-quality-unslop
+  title: Unslop
+  path: Alt-Refs/UI-Quality/Unslop.md
+  type: reference
+  domain: alt-refs
+  layer: ui-quality
+  tags:
+  - unslop
+  - ui-quality
+  related: []
+- id: abphi-alt-refs-writing-quality-humanizer
+  title: Humanizer
+  path: Alt-Refs/Writing-Quality/Humanizer.md
+  type: reference
+  domain: alt-refs
+  layer: writing-quality
+  tags:
+  - humanizer
+  - writing-quality
+  related: []
+- id: abphi-audio-audio-processing-audio-mixing-mastering
+  title: Audio Mixing Mastering
+  path: Audio/Audio-Processing/Audio-Mixing-Mastering.md
+  type: skill
+  domain: audio
+  layer: audio-processing
+  tags:
+  - audio-mixing-mastering
+  - audio-processing
+  related: []
+- id: abphi-audio-audio-processing-noise-removal
+  title: Noise Removal
+  path: Audio/Audio-Processing/Noise-Removal.md
+  type: skill
+  domain: audio
+  layer: audio-processing
+  tags:
+  - noise-removal
+  - audio-processing
+  related: []
+- id: abphi-audio-audio-processing-source-separation
+  title: Source Separation
+  path: Audio/Audio-Processing/Source-Separation.md
+  type: skill
+  domain: audio
+  layer: audio-processing
+  tags:
+  - source-separation
+  - audio-processing
+  related: []
+- id: abphi-audio-audio-processing-voice-enhancement
+  title: Voice Enhancement
+  path: Audio/Audio-Processing/Voice-Enhancement.md
+  type: skill
+  domain: audio
+  layer: audio-processing
+  tags:
+  - voice-enhancement
+  - audio-processing
+  related: []
+- id: abphi-audio-audio-understanding-audio-classification
+  title: Audio Classification
+  path: Audio/Audio-Understanding/Audio-Classification.md
+  type: skill
+  domain: audio
+  layer: audio-understanding
+  tags:
+  - audio-classification
+  - audio-understanding
+  related: []
+- id: abphi-audio-audio-understanding-audio-qna
+  title: Audio QnA
+  path: Audio/Audio-Understanding/Audio-QnA.md
+  type: skill
+  domain: audio
+  layer: audio-understanding
+  tags:
+  - audio-qna
+  - audio-understanding
+  related: []
+- id: abphi-audio-audio-understanding-sound-event-detection
+  title: Sound Event Detection
+  path: Audio/Audio-Understanding/Sound-Event-Detection.md
+  type: skill
+  domain: audio
+  layer: audio-understanding
+  tags:
+  - sound-event-detection
+  - audio-understanding
+  related: []
+- id: abphi-audio-live-realtime-voice-chat
+  title: Realtime Voice Chat
+  path: Audio/Live/Realtime-Voice-Chat.md
+  type: skill
+  domain: audio
+  layer: live
+  tags:
+  - realtime-voice-chat
+  - live
+  related: []
+- id: abphi-audio-music-music-composition
+  title: Music Composition
+  path: Audio/Music/Music-Composition.md
+  type: skill
+  domain: audio
+  layer: music
+  tags:
+  - music-composition
+  - music
+  related: []
+- id: abphi-audio-music-music-generation
+  title: Music Generation
+  path: Audio/Music/Music-Generation.md
+  type: skill
+  domain: audio
+  layer: music
+  tags:
+  - music-generation
+  - music
+  related: []
+- id: abphi-audio-music-sound-effects
+  title: Sound Effects
+  path: Audio/Music/Sound-Effects.md
+  type: skill
+  domain: audio
+  layer: music
+  tags:
+  - sound-effects
+  - music
+  related: []
+- id: abphi-audio-podcast-audio-editing
+  title: Audio Editing
+  path: Audio/Podcast/Audio-Editing.md
+  type: skill
+  domain: audio
+  layer: podcast
+  tags:
+  - audio-editing
+  - podcast
+  related: []
+- id: abphi-audio-podcast-audio-overview
+  title: Audio Overview
+  path: Audio/Podcast/Audio-Overview.md
+  type: skill
+  domain: audio
+  layer: podcast
+  tags:
+  - audio-overview
+  - podcast
+  related: []
+- id: abphi-audio-podcast-podcast-generation
+  title: Podcast Generation
+  path: Audio/Podcast/Podcast-Generation.md
+  type: skill
+  domain: audio
+  layer: podcast
+  tags:
+  - podcast-generation
+  - podcast
+  related: []
+- id: abphi-audio-selection-rules
+  title: 'Selection rules: Audio workflow selection'
+  path: Audio/SELECTION-RULES.md
+  type: workflow
+  domain: audio
+  layer: routing
+  tags:
+  - selection
+  - routing
+  related: []
+- id: abphi-audio-stt-audio-transcription
+  title: Audio Transcription
+  path: Audio/STT/Audio-Transcription.md
+  type: skill
+  domain: audio
+  layer: stt
+  tags:
+  - audio-transcription
+  - stt
+  related: []
+- id: abphi-audio-stt-speaker-diarization
+  title: Speaker Diarization
+  path: Audio/STT/Speaker-Diarization.md
+  type: skill
+  domain: audio
+  layer: stt
+  tags:
+  - speaker-diarization
+  - stt
+  related: []
+- id: abphi-audio-stt-subtitles-generation
+  title: Subtitles Generation
+  path: Audio/STT/Subtitles-Generation.md
+  type: skill
+  domain: audio
+  layer: stt
+  tags:
+  - subtitles-generation
+  - stt
+  related: []
+- id: abphi-audio-tts-speech-style-control
+  title: Speech Style Control
+  path: Audio/TTS/Speech-Style-Control.md
+  type: skill
+  domain: audio
+  layer: tts
+  tags:
+  - speech-style-control
+  - tts
+  related: []
+- id: abphi-audio-tts-voice-cloning
+  title: Voice Cloning
+  path: Audio/TTS/Voice-Cloning.md
+  type: skill
+  domain: audio
+  layer: tts
+  tags:
+  - voice-cloning
+  - tts
+  related: []
+- id: abphi-audio-tts-voice-synthesis
+  title: Voice Synthesis
+  path: Audio/TTS/Voice-Synthesis.md
+  type: skill
+  domain: audio
+  layer: tts
+  tags:
+  - voice-synthesis
+  - tts
+  related: []
+- id: abphi-coding-applications-api-backend-architecture-event-driven
+  title: Event Driven
+  path: Coding/Applications/API-Backend/Architecture/Event-Driven.md
+  type: blueprint
+  domain: coding
+  layer: architecture
+  tags:
+  - event-driven
+  - api-backend
+  - architecture
+  related: []
+- id: abphi-coding-applications-api-backend-architecture-graphql
+  title: GraphQL
+  path: Coding/Applications/API-Backend/Architecture/GraphQL.md
+  type: blueprint
+  domain: coding
+  layer: architecture
+  tags:
+  - graphql
+  - api-backend
+  - architecture
+  related: []
+- id: abphi-coding-applications-api-backend-architecture-microservices
+  title: Microservices
+  path: Coding/Applications/API-Backend/Architecture/Microservices.md
+  type: blueprint
+  domain: coding
+  layer: architecture
+  tags:
+  - microservices
+  - api-backend
+  - architecture
+  related: []
+- id: abphi-coding-applications-api-backend-architecture-modular-monolith
+  title: Modular Monolith
+  path: Coding/Applications/API-Backend/Architecture/Modular-Monolith.md
+  type: blueprint
+  domain: coding
+  layer: architecture
+  tags:
+  - modular-monolith
+  - api-backend
+  - architecture
+  related: []
+- id: abphi-coding-applications-api-backend-architecture-rest
+  title: REST
+  path: Coding/Applications/API-Backend/Architecture/REST.md
+  type: blueprint
+  domain: coding
+  layer: architecture
+  tags:
+  - rest
+  - api-backend
+  - architecture
+  related: []
+- id: abphi-coding-applications-api-backend-architecture-serverless
+  title: Serverless
+  path: Coding/Applications/API-Backend/Architecture/Serverless.md
+  type: blueprint
+  domain: coding
+  layer: architecture
+  tags:
+  - serverless
+  - api-backend
+  - architecture
+  related: []
+- id: abphi-coding-applications-api-backend-authentication-auth0
+  title: Auth0
+  path: Coding/Applications/API-Backend/Authentication/Auth0.md
+  type: blueprint
+  domain: coding
+  layer: authentication
+  tags:
+  - auth0
+  - api-backend
+  - authentication
+  related: []
+- id: abphi-coding-applications-api-backend-authentication-authjs
+  title: Authjs
+  path: Coding/Applications/API-Backend/Authentication/Authjs.md
+  type: blueprint
+  domain: coding
+  layer: authentication
+  tags:
+  - authjs
+  - api-backend
+  - authentication
+  related: []
+- id: abphi-coding-applications-api-backend-authentication-clerk-auth
+  title: Clerk Auth
+  path: Coding/Applications/API-Backend/Authentication/Clerk-Auth.md
+  type: blueprint
+  domain: coding
+  layer: authentication
+  tags:
+  - clerk-auth
+  - api-backend
+  - authentication
+  related: []
+- id: abphi-coding-applications-api-backend-authentication-firebase-auth
+  title: Firebase Auth
+  path: Coding/Applications/API-Backend/Authentication/Firebase-Auth.md
+  type: blueprint
+  domain: coding
+  layer: authentication
+  tags:
+  - firebase-auth
+  - api-backend
+  - authentication
+  related: []
+- id: abphi-coding-applications-api-backend-authentication-google-oauth
+  title: Google OAuth
+  path: Coding/Applications/API-Backend/Authentication/Google-OAuth.md
+  type: blueprint
+  domain: coding
+  layer: authentication
+  tags:
+  - google-oauth
+  - api-backend
+  - authentication
+  related: []
+- id: abphi-coding-applications-api-backend-authentication-supabase-auth
+  title: Supabase Auth
+  path: Coding/Applications/API-Backend/Authentication/Supabase-Auth.md
+  type: blueprint
+  domain: coding
+  layer: authentication
+  tags:
+  - supabase-auth
+  - api-backend
+  - authentication
+  related: []
+- id: abphi-coding-applications-api-backend-database-integration-firebase-firestore
+  title: Firebase Firestore
+  path: Coding/Applications/API-Backend/Database-Integration/Firebase-Firestore.md
+  type: blueprint
+  domain: coding
+  layer: database-integration
+  tags:
+  - firebase-firestore
+  - api-backend
+  - database-integration
+  related: []
+- id: abphi-coding-applications-api-backend-database-integration-mongodb-atlas
+  title: MongoDB Atlas
+  path: Coding/Applications/API-Backend/Database-Integration/MongoDB-Atlas.md
+  type: blueprint
+  domain: coding
+  layer: database-integration
+  tags:
+  - mongodb-atlas
+  - api-backend
+  - database-integration
+  related: []
+- id: abphi-coding-applications-api-backend-database-integration-postgresql
+  title: PostgreSQL
+  path: Coding/Applications/API-Backend/Database-Integration/PostgreSQL.md
+  type: blueprint
+  domain: coding
+  layer: database-integration
+  tags:
+  - postgresql
+  - api-backend
+  - database-integration
+  related: []
+- id: abphi-coding-applications-api-backend-database-integration-redis
+  title: Redis
+  path: Coding/Applications/API-Backend/Database-Integration/Redis.md
+  type: blueprint
+  domain: coding
+  layer: database-integration
+  tags:
+  - redis
+  - api-backend
+  - database-integration
+  related: []
+- id: abphi-coding-applications-api-backend-database-integration-sqlite
+  title: SQLite
+  path: Coding/Applications/API-Backend/Database-Integration/SQLite.md
+  type: blueprint
+  domain: coding
+  layer: database-integration
+  tags:
+  - sqlite
+  - api-backend
+  - database-integration
+  related: []
+- id: abphi-coding-applications-api-backend-database-integration-supabase-db
+  title: Supabase DB
+  path: Coding/Applications/API-Backend/Database-Integration/Supabase-DB.md
+  type: blueprint
+  domain: coding
+  layer: database-integration
+  tags:
+  - supabase-db
+  - api-backend
+  - database-integration
+  related: []
+- id: abphi-coding-applications-api-backend-external-integrations-ai-llm-providers
+  title: AI LLM Providers
+  path: Coding/Applications/API-Backend/External-Integrations/AI-LLM-Providers.md
+  type: blueprint
+  domain: coding
+  layer: external-integrations
+  tags:
+  - ai-llm-providers
+  - api-backend
+  - external-integrations
+  related: []
+- id: abphi-coding-applications-api-backend-external-integrations-analytics
+  title: Analytics
+  path: Coding/Applications/API-Backend/External-Integrations/Analytics.md
+  type: blueprint
+  domain: coding
+  layer: external-integrations
+  tags:
+  - analytics
+  - api-backend
+  - external-integrations
+  related: []
+- id: abphi-coding-applications-api-backend-external-integrations-file-storage
+  title: File Storage
+  path: Coding/Applications/API-Backend/External-Integrations/File-Storage.md
+  type: blueprint
+  domain: coding
+  layer: external-integrations
+  tags:
+  - file-storage
+  - api-backend
+  - external-integrations
+  related: []
+- id: abphi-coding-applications-api-backend-external-integrations-headless-cms
+  title: Headless CMS
+  path: Coding/Applications/API-Backend/External-Integrations/Headless-CMS.md
+  type: blueprint
+  domain: coding
+  layer: external-integrations
+  tags:
+  - headless-cms
+  - api-backend
+  - external-integrations
+  related: []
+- id: abphi-coding-applications-api-backend-external-integrations-maps-geolocation
+  title: Maps Geolocation
+  path: Coding/Applications/API-Backend/External-Integrations/Maps-Geolocation.md
+  type: blueprint
+  domain: coding
+  layer: external-integrations
+  tags:
+  - maps-geolocation
+  - api-backend
+  - external-integrations
+  related: []
+- id: abphi-coding-applications-api-backend-external-integrations-webhooks
+  title: Webhooks
+  path: Coding/Applications/API-Backend/External-Integrations/Webhooks.md
+  type: blueprint
+  domain: coding
+  layer: external-integrations
+  tags:
+  - webhooks
+  - api-backend
+  - external-integrations
+  related: []
+- id: abphi-coding-applications-api-backend-notifications-and-messaging-email-integration
+  title: Email Integration
+  path: Coding/Applications/API-Backend/Notifications-and-Messaging/Email-Integration.md
+  type: blueprint
+  domain: coding
+  layer: notifications-and-messaging
+  tags:
+  - email-integration
+  - api-backend
+  - notifications-and-messaging
+  related: []
+- id: abphi-coding-applications-api-backend-notifications-and-messaging-push-notifications
+  title: Push Notifications
+  path: Coding/Applications/API-Backend/Notifications-and-Messaging/Push-Notifications.md
+  type: blueprint
+  domain: coding
+  layer: notifications-and-messaging
+  tags:
+  - push-notifications
+  - api-backend
+  - notifications-and-messaging
+  related: []
+- id: abphi-coding-applications-api-backend-notifications-and-messaging-sms-whatsapp-integration
+  title: SMS WhatsApp Integration
+  path: Coding/Applications/API-Backend/Notifications-and-Messaging/SMS-WhatsApp-Integration.md
+  type: blueprint
+  domain: coding
+  layer: notifications-and-messaging
+  tags:
+  - sms-whatsapp-integration
+  - api-backend
+  - notifications-and-messaging
+  related: []
+- id: abphi-coding-applications-api-backend-payments-merchant-of-record
+  title: Merchant Of Record
+  path: Coding/Applications/API-Backend/Payments/Merchant-of-Record.md
+  type: blueprint
+  domain: coding
+  layer: payments
+  tags:
+  - merchant-of-record
+  - api-backend
+  - payments
+  related: []
+- id: abphi-coding-applications-api-backend-payments-midtrans
+  title: Midtrans
+  path: Coding/Applications/API-Backend/Payments/Midtrans.md
+  type: blueprint
+  domain: coding
+  layer: payments
+  tags:
+  - midtrans
+  - api-backend
+  - payments
+  related: []
+- id: abphi-coding-applications-api-backend-payments-paypal
+  title: PayPal
+  path: Coding/Applications/API-Backend/Payments/PayPal.md
+  type: blueprint
+  domain: coding
+  layer: payments
+  tags:
+  - paypal
+  - api-backend
+  - payments
+  related: []
+- id: abphi-coding-applications-api-backend-payments-payment-flow
+  title: Payment Flow
+  path: Coding/Applications/API-Backend/Payments/Payment-Flow.md
+  type: blueprint
+  domain: coding
+  layer: payments
+  tags:
+  - payment-flow
+  - api-backend
+  - payments
+  related: []
+- id: abphi-coding-applications-api-backend-payments-refunds-disputes
+  title: Refunds Disputes
+  path: Coding/Applications/API-Backend/Payments/Refunds-Disputes.md
+  type: blueprint
+  domain: coding
+  layer: payments
+  tags:
+  - refunds-disputes
+  - api-backend
+  - payments
+  related: []
+- id: abphi-coding-applications-api-backend-payments-stripe
+  title: Stripe
+  path: Coding/Applications/API-Backend/Payments/Stripe.md
+  type: blueprint
+  domain: coding
+  layer: payments
+  tags:
+  - stripe
+  - api-backend
+  - payments
+  related: []
+- id: abphi-coding-applications-api-backend-payments-subscription-billing
+  title: Subscription Billing
+  path: Coding/Applications/API-Backend/Payments/Subscription-Billing.md
+  type: blueprint
+  domain: coding
+  layer: payments
+  tags:
+  - subscription-billing
+  - api-backend
+  - payments
+  related: []
+- id: abphi-coding-applications-api-backend-payments-webhooks-and-idempotency
+  title: Webhooks And Idempotency
+  path: Coding/Applications/API-Backend/Payments/Webhooks-and-Idempotency.md
+  type: blueprint
+  domain: coding
+  layer: payments
+  tags:
+  - webhooks-and-idempotency
+  - api-backend
+  - payments
+  related: []
+- id: abphi-coding-applications-api-backend-payments-xendit
+  title: Xendit
+  path: Coding/Applications/API-Backend/Payments/Xendit.md
+  type: blueprint
+  domain: coding
+  layer: payments
+  tags:
+  - xendit
+  - api-backend
+  - payments
+  related: []
+- id: abphi-coding-applications-automation-bots
+  title: Bots
+  path: Coding/Applications/Automation/Bots.md
+  type: blueprint
+  domain: coding
+  layer: automation
+  tags:
+  - bots
+  - applications
+  - automation
+  related: []
+- id: abphi-coding-applications-automation-browser-automation
+  title: Browser Automation
+  path: Coding/Applications/Automation/Browser-Automation.md
+  type: blueprint
+  domain: coding
+  layer: automation
+  tags:
+  - browser-automation
+  - applications
+  - automation
+  related: []
+- id: abphi-coding-applications-automation-scrapers
+  title: Scrapers
+  path: Coding/Applications/Automation/Scrapers.md
+  type: blueprint
+  domain: coding
+  layer: automation
+  tags:
+  - scrapers
+  - applications
+  - automation
+  related: []
+- id: abphi-coding-applications-automation-scripts
+  title: Scripts
+  path: Coding/Applications/Automation/Scripts.md
+  type: blueprint
+  domain: coding
+  layer: automation
+  tags:
+  - scripts
+  - applications
+  - automation
+  related: []
+- id: abphi-coding-applications-data-ai-analysis-scripts
+  title: Analysis Scripts
+  path: Coding/Applications/Data-AI/Analysis-Scripts.md
+  type: blueprint
+  domain: coding
+  layer: data-ai
+  tags:
+  - analysis-scripts
+  - applications
+  - data-ai
+  related: []
+- id: abphi-coding-applications-data-ai-data-pipelines
+  title: Data Pipelines
+  path: Coding/Applications/Data-AI/Data-Pipelines.md
+  type: blueprint
+  domain: coding
+  layer: data-ai
+  tags:
+  - data-pipelines
+  - applications
+  - data-ai
+  related: []
+- id: abphi-coding-applications-data-ai-deep-learning
+  title: Deep Learning
+  path: Coding/Applications/Data-AI/Deep-Learning.md
+  type: blueprint
+  domain: coding
+  layer: data-ai
+  tags:
+  - deep-learning
+  - applications
+  - data-ai
+  related: []
+- id: abphi-coding-applications-data-ai-machine-learning
+  title: Machine Learning
+  path: Coding/Applications/Data-AI/Machine-Learning.md
+  type: blueprint
+  domain: coding
+  layer: data-ai
+  tags:
+  - machine-learning
+  - applications
+  - data-ai
+  related: []
+- id: abphi-coding-applications-data-ai-notebooks
+  title: Notebooks
+  path: Coding/Applications/Data-AI/Notebooks.md
+  type: blueprint
+  domain: coding
+  layer: data-ai
+  tags:
+  - notebooks
+  - applications
+  - data-ai
+  related: []
+- id: abphi-coding-applications-desktop-apps-cross-platform-flutter-desktop
+  title: Flutter Desktop
+  path: Coding/Applications/Desktop-Apps/Cross-Platform/Flutter-Desktop.md
+  type: blueprint
+  domain: coding
+  layer: cross-platform
+  tags:
+  - flutter-desktop
+  - desktop-apps
+  - cross-platform
+  related: []
+- id: abphi-coding-applications-desktop-apps-cross-platform-javafx
+  title: JavaFX
+  path: Coding/Applications/Desktop-Apps/Cross-Platform/JavaFX.md
+  type: blueprint
+  domain: coding
+  layer: cross-platform
+  tags:
+  - javafx
+  - desktop-apps
+  - cross-platform
+  related: []
+- id: abphi-coding-applications-desktop-apps-native-gtk
+  title: GTK
+  path: Coding/Applications/Desktop-Apps/Native/GTK.md
+  type: blueprint
+  domain: coding
+  layer: native
+  tags:
+  - gtk
+  - desktop-apps
+  - native
+  related: []
+- id: abphi-coding-applications-desktop-apps-native-qt
+  title: Qt
+  path: Coding/Applications/Desktop-Apps/Native/Qt.md
+  type: blueprint
+  domain: coding
+  layer: native
+  tags:
+  - qt
+  - desktop-apps
+  - native
+  related: []
+- id: abphi-coding-applications-desktop-apps-native-wpf
+  title: WPF
+  path: Coding/Applications/Desktop-Apps/Native/WPF.md
+  type: blueprint
+  domain: coding
+  layer: native
+  tags:
+  - wpf
+  - desktop-apps
+  - native
+  related: []
+- id: abphi-coding-applications-desktop-apps-native-winforms
+  title: WinForms
+  path: Coding/Applications/Desktop-Apps/Native/WinForms.md
+  type: blueprint
+  domain: coding
+  layer: native
+  tags:
+  - winforms
+  - desktop-apps
+  - native
+  related: []
+- id: abphi-coding-applications-desktop-apps-web-based-electron
+  title: Electron
+  path: Coding/Applications/Desktop-Apps/Web-Based/Electron.md
+  type: blueprint
+  domain: coding
+  layer: web-based
+  tags:
+  - electron
+  - desktop-apps
+  - web-based
+  related: []
+- id: abphi-coding-applications-desktop-apps-web-based-tauri
+  title: Tauri
+  path: Coding/Applications/Desktop-Apps/Web-Based/Tauri.md
+  type: blueprint
+  domain: coding
+  layer: web-based
+  tags:
+  - tauri
+  - desktop-apps
+  - web-based
+  related: []
+- id: abphi-coding-applications-developer-tools-browser-extensions
+  title: Browser Extensions
+  path: Coding/Applications/Developer-Tools/Browser-Extensions.md
+  type: blueprint
+  domain: coding
+  layer: developer-tools
+  tags:
+  - browser-extensions
+  - applications
+  - developer-tools
+  related: []
+- id: abphi-coding-applications-developer-tools-cli-apps
+  title: CLI Apps
+  path: Coding/Applications/Developer-Tools/CLI-Apps.md
+  type: blueprint
+  domain: coding
+  layer: developer-tools
+  tags:
+  - cli-apps
+  - applications
+  - developer-tools
+  related: []
+- id: abphi-coding-applications-developer-tools-editor-plugins
+  title: Editor Plugins
+  path: Coding/Applications/Developer-Tools/Editor-Plugins.md
+  type: blueprint
+  domain: coding
+  layer: developer-tools
+  tags:
+  - editor-plugins
+  - applications
+  - developer-tools
+  related: []
+- id: abphi-coding-applications-developer-tools-libraries-packages
+  title: Libraries Packages
+  path: Coding/Applications/Developer-Tools/Libraries-Packages.md
+  type: blueprint
+  domain: coding
+  layer: developer-tools
+  tags:
+  - libraries-packages
+  - applications
+  - developer-tools
+  related: []
+- id: abphi-coding-applications-developer-tools-mcp-servers
+  title: MCP Servers
+  path: Coding/Applications/Developer-Tools/MCP-Servers.md
+  type: blueprint
+  domain: coding
+  layer: developer-tools
+  tags:
+  - mcp-servers
+  - applications
+  - developer-tools
+  related: []
+- id: abphi-coding-applications-game-dev-browser-games-canvas-vanilla
+  title: Canvas Vanilla
+  path: Coding/Applications/Game-Dev/Browser-Games/Canvas-Vanilla.md
+  type: blueprint
+  domain: coding
+  layer: browser-games
+  tags:
+  - canvas-vanilla
+  - game-dev
+  - browser-games
+  related: []
+- id: abphi-coding-applications-game-dev-browser-games-phaser
+  title: Phaser
+  path: Coding/Applications/Game-Dev/Browser-Games/Phaser.md
+  type: blueprint
+  domain: coding
+  layer: browser-games
+  tags:
+  - phaser
+  - game-dev
+  - browser-games
+  related: []
+- id: abphi-coding-applications-game-dev-browser-games-threejs
+  title: Threejs
+  path: Coding/Applications/Game-Dev/Browser-Games/Threejs.md
+  type: blueprint
+  domain: coding
+  layer: browser-games
+  tags:
+  - threejs
+  - game-dev
+  - browser-games
+  related: []
+- id: abphi-coding-applications-game-dev-engine-based-godot
+  title: Godot
+  path: Coding/Applications/Game-Dev/Engine-Based/Godot.md
+  type: blueprint
+  domain: coding
+  layer: engine-based
+  tags:
+  - godot
+  - game-dev
+  - engine-based
+  related: []
+- id: abphi-coding-applications-game-dev-engine-based-unity
+  title: Unity
+  path: Coding/Applications/Game-Dev/Engine-Based/Unity.md
+  type: blueprint
+  domain: coding
+  layer: engine-based
+  tags:
+  - unity
+  - game-dev
+  - engine-based
+  related: []
+- id: abphi-coding-applications-game-dev-engine-based-unreal
+  title: Unreal
+  path: Coding/Applications/Game-Dev/Engine-Based/Unreal.md
+  type: blueprint
+  domain: coding
+  layer: engine-based
+  tags:
+  - unreal
+  - game-dev
+  - engine-based
+  related: []
+- id: abphi-coding-applications-game-dev-library-based-libgdx
+  title: LibGDX
+  path: Coding/Applications/Game-Dev/Library-Based/LibGDX.md
+  type: blueprint
+  domain: coding
+  layer: library-based
+  tags:
+  - libgdx
+  - game-dev
+  - library-based
+  related: []
+- id: abphi-coding-applications-game-dev-library-based-love2d
+  title: Love2D
+  path: Coding/Applications/Game-Dev/Library-Based/Love2D.md
+  type: blueprint
+  domain: coding
+  layer: library-based
+  tags:
+  - love2d
+  - game-dev
+  - library-based
+  related: []
+- id: abphi-coding-applications-game-dev-library-based-pygame
+  title: Pygame
+  path: Coding/Applications/Game-Dev/Library-Based/Pygame.md
+  type: blueprint
+  domain: coding
+  layer: library-based
+  tags:
+  - pygame
+  - game-dev
+  - library-based
+  related: []
+- id: abphi-coding-applications-mobile-apps-cross-platform-flutter
+  title: Flutter
+  path: Coding/Applications/Mobile-Apps/Cross-Platform/Flutter.md
+  type: blueprint
+  domain: coding
+  layer: cross-platform
+  tags:
+  - flutter
+  - mobile-apps
+  - cross-platform
+  related: []
+- id: abphi-coding-applications-mobile-apps-cross-platform-kotlin-multiplatform
+  title: Kotlin Multiplatform
+  path: Coding/Applications/Mobile-Apps/Cross-Platform/Kotlin-Multiplatform.md
+  type: blueprint
+  domain: coding
+  layer: cross-platform
+  tags:
+  - kotlin-multiplatform
+  - mobile-apps
+  - cross-platform
+  related: []
+- id: abphi-coding-applications-mobile-apps-cross-platform-react-native
+  title: React Native
+  path: Coding/Applications/Mobile-Apps/Cross-Platform/React-Native.md
+  type: blueprint
+  domain: coding
+  layer: cross-platform
+  tags:
+  - react-native
+  - mobile-apps
+  - cross-platform
+  related: []
+- id: abphi-coding-applications-mobile-apps-hybrid-web-capacitor
+  title: Capacitor
+  path: Coding/Applications/Mobile-Apps/Hybrid-Web/Capacitor.md
+  type: blueprint
+  domain: coding
+  layer: hybrid-web
+  tags:
+  - capacitor
+  - mobile-apps
+  - hybrid-web
+  related: []
+- id: abphi-coding-applications-mobile-apps-hybrid-web-ionic
+  title: Ionic
+  path: Coding/Applications/Mobile-Apps/Hybrid-Web/Ionic.md
+  type: blueprint
+  domain: coding
+  layer: hybrid-web
+  tags:
+  - ionic
+  - mobile-apps
+  - hybrid-web
+  related: []
+- id: abphi-coding-applications-mobile-apps-hybrid-web-pwa
+  title: PWA
+  path: Coding/Applications/Mobile-Apps/Hybrid-Web/PWA.md
+  type: blueprint
+  domain: coding
+  layer: hybrid-web
+  tags:
+  - pwa
+  - mobile-apps
+  - hybrid-web
+  related: []
+- id: abphi-coding-applications-mobile-apps-native-android-java
+  title: Java
+  path: Coding/Applications/Mobile-Apps/Native/Android/Java.md
+  type: blueprint
+  domain: coding
+  layer: android
+  tags:
+  - java
+  - native
+  - android
+  related: []
+- id: abphi-coding-applications-mobile-apps-native-android-jetpack-compose
+  title: Jetpack Compose
+  path: Coding/Applications/Mobile-Apps/Native/Android/Jetpack-Compose.md
+  type: blueprint
+  domain: coding
+  layer: android
+  tags:
+  - jetpack-compose
+  - native
+  - android
+  related: []
+- id: abphi-coding-applications-mobile-apps-native-android-kotlin
+  title: Kotlin
+  path: Coding/Applications/Mobile-Apps/Native/Android/Kotlin.md
+  type: blueprint
+  domain: coding
+  layer: android
+  tags:
+  - kotlin
+  - native
+  - android
+  related: []
+- id: abphi-coding-applications-mobile-apps-native-ios-objective-c
+  title: Objective C
+  path: Coding/Applications/Mobile-Apps/Native/iOS/Objective-C.md
+  type: blueprint
+  domain: coding
+  layer: ios
+  tags:
+  - objective-c
+  - native
+  - ios
+  related: []
+- id: abphi-coding-applications-mobile-apps-native-ios-swift
+  title: Swift
+  path: Coding/Applications/Mobile-Apps/Native/iOS/Swift.md
+  type: blueprint
+  domain: coding
+  layer: ios
+  tags:
+  - swift
+  - native
+  - ios
+  related: []
+- id: abphi-coding-applications-mobile-apps-native-ios-swiftui
+  title: SwiftUI
+  path: Coding/Applications/Mobile-Apps/Native/iOS/SwiftUI.md
+  type: blueprint
+  domain: coding
+  layer: ios
+  tags:
+  - swiftui
+  - native
+  - ios
+  related: []
+- id: abphi-coding-applications-product-archetypes-booking-reservation
+  title: Booking Reservation
+  path: Coding/Applications/Product-Archetypes/Booking-Reservation.md
+  type: blueprint
+  domain: coding
+  layer: product-archetypes
+  tags:
+  - booking-reservation
+  - applications
+  - product-archetypes
+  related: []
+- id: abphi-coding-applications-product-archetypes-content-platform
+  title: Content Platform
+  path: Coding/Applications/Product-Archetypes/Content-Platform.md
+  type: blueprint
+  domain: coding
+  layer: product-archetypes
+  tags:
+  - content-platform
+  - applications
+  - product-archetypes
+  related: []
+- id: abphi-coding-applications-product-archetypes-dashboard-admin-portal
+  title: Dashboard Admin Portal
+  path: Coding/Applications/Product-Archetypes/Dashboard-Admin-Portal.md
+  type: blueprint
+  domain: coding
+  layer: product-archetypes
+  tags:
+  - dashboard-admin-portal
+  - applications
+  - product-archetypes
+  related: []
+- id: abphi-coding-applications-product-archetypes-e-commerce
+  title: E Commerce
+  path: Coding/Applications/Product-Archetypes/E-Commerce.md
+  type: blueprint
+  domain: coding
+  layer: product-archetypes
+  tags:
+  - e-commerce
+  - applications
+  - product-archetypes
+  related: []
+- id: abphi-coding-applications-product-archetypes-learning-management-system
+  title: Learning Management System
+  path: Coding/Applications/Product-Archetypes/Learning-Management-System.md
+  type: blueprint
+  domain: coding
+  layer: product-archetypes
+  tags:
+  - learning-management-system
+  - applications
+  - product-archetypes
+  related: []
+- id: abphi-coding-applications-product-archetypes-marketplace
+  title: Marketplace
+  path: Coding/Applications/Product-Archetypes/Marketplace.md
+  type: blueprint
+  domain: coding
+  layer: product-archetypes
+  tags:
+  - marketplace
+  - applications
+  - product-archetypes
+  related: []
+- id: abphi-coding-applications-product-archetypes-membership-subscription
+  title: Membership Subscription
+  path: Coding/Applications/Product-Archetypes/Membership-Subscription.md
+  type: blueprint
+  domain: coding
+  layer: product-archetypes
+  tags:
+  - membership-subscription
+  - applications
+  - product-archetypes
+  related: []
+- id: abphi-coding-applications-product-archetypes-saas
+  title: SaaS
+  path: Coding/Applications/Product-Archetypes/SaaS.md
+  type: blueprint
+  domain: coding
+  layer: product-archetypes
+  tags:
+  - saas
+  - applications
+  - product-archetypes
+  related: []
+- id: abphi-coding-applications-product-archetypes-social-community
+  title: Social Community
+  path: Coding/Applications/Product-Archetypes/Social-Community.md
+  type: blueprint
+  domain: coding
+  layer: product-archetypes
+  tags:
+  - social-community
+  - applications
+  - product-archetypes
+  related: []
+- id: abphi-coding-applications-selection-rules
+  title: 'Selection rules: Application blueprint selection'
+  path: Coding/Applications/SELECTION-RULES.md
+  type: workflow
+  domain: coding
+  layer: routing
+  tags:
+  - selection
+  - routing
+  related: []
+- id: abphi-coding-applications-web-apps-multi-file-project-frameworks-options-catalog
+  title: Options Catalog
+  path: Coding/Applications/Web-Apps/Multi-File-Project/Frameworks/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: frameworks
+  tags:
+  - options-catalog
+  - multi-file-project
+  - frameworks
+  related: []
+- id: abphi-coding-applications-web-apps-multi-file-project-fullstack-options-catalog
+  title: Options Catalog
+  path: Coding/Applications/Web-Apps/Multi-File-Project/Fullstack/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: fullstack
+  tags:
+  - options-catalog
+  - multi-file-project
+  - fullstack
+  related: []
+- id: abphi-coding-applications-web-apps-multi-file-project-vanilla-options-catalog
+  title: Options Catalog
+  path: Coding/Applications/Web-Apps/Multi-File-Project/Vanilla/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: vanilla
+  tags:
+  - options-catalog
+  - multi-file-project
+  - vanilla
+  related: []
+- id: abphi-coding-applications-web-apps-selection-rules
+  title: 'Selection rules: Web application blueprint selection'
+  path: Coding/Applications/Web-Apps/SELECTION-RULES.md
+  type: workflow
+  domain: coding
+  layer: routing
+  tags:
+  - selection
+  - routing
+  related: []
+- id: abphi-coding-applications-web-apps-single-file-app-component-based-options-catalog
+  title: Options Catalog
+  path: Coding/Applications/Web-Apps/Single-File-App/Component-Based/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: component-based
+  tags:
+  - options-catalog
+  - single-file-app
+  - component-based
+  related: []
+- id: abphi-coding-applications-web-apps-single-file-app-standalone-options-catalog
+  title: Options Catalog
+  path: Coding/Applications/Web-Apps/Single-File-App/Standalone/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: standalone
+  tags:
+  - options-catalog
+  - single-file-app
+  - standalone
+  related: []
+- id: abphi-coding-frameworks-backend-api-aspnet-core
+  title: ASPNET Core
+  path: Coding/Frameworks/Backend-API/ASPNET-Core.md
+  type: reference
+  domain: coding
+  layer: backend-api
+  tags:
+  - aspnet-core
+  - frameworks
+  - backend-api
+  related: []
+- id: abphi-coding-frameworks-backend-api-axum
+  title: Axum
+  path: Coding/Frameworks/Backend-API/Axum.md
+  type: reference
+  domain: coding
+  layer: backend-api
+  tags:
+  - axum
+  - frameworks
+  - backend-api
+  related: []
+- id: abphi-coding-frameworks-backend-api-django
+  title: Django
+  path: Coding/Frameworks/Backend-API/Django.md
+  type: reference
+  domain: coding
+  layer: backend-api
+  tags:
+  - django
+  - frameworks
+  - backend-api
+  related: []
+- id: abphi-coding-frameworks-backend-api-express
+  title: Express
+  path: Coding/Frameworks/Backend-API/Express.md
+  type: reference
+  domain: coding
+  layer: backend-api
+  tags:
+  - express
+  - frameworks
+  - backend-api
+  related: []
+- id: abphi-coding-frameworks-backend-api-fastapi
+  title: FastAPI
+  path: Coding/Frameworks/Backend-API/FastAPI.md
+  type: reference
+  domain: coding
+  layer: backend-api
+  tags:
+  - fastapi
+  - frameworks
+  - backend-api
+  related: []
+- id: abphi-coding-frameworks-backend-api-fastify
+  title: Fastify
+  path: Coding/Frameworks/Backend-API/Fastify.md
+  type: reference
+  domain: coding
+  layer: backend-api
+  tags:
+  - fastify
+  - frameworks
+  - backend-api
+  related: []
+- id: abphi-coding-frameworks-backend-api-fiber
+  title: Fiber
+  path: Coding/Frameworks/Backend-API/Fiber.md
+  type: reference
+  domain: coding
+  layer: backend-api
+  tags:
+  - fiber
+  - frameworks
+  - backend-api
+  related: []
+- id: abphi-coding-frameworks-backend-api-flask
+  title: Flask
+  path: Coding/Frameworks/Backend-API/Flask.md
+  type: reference
+  domain: coding
+  layer: backend-api
+  tags:
+  - flask
+  - frameworks
+  - backend-api
+  related: []
+- id: abphi-coding-frameworks-backend-api-gin
+  title: Gin
+  path: Coding/Frameworks/Backend-API/Gin.md
+  type: reference
+  domain: coding
+  layer: backend-api
+  tags:
+  - gin
+  - frameworks
+  - backend-api
+  related: []
+- id: abphi-coding-frameworks-backend-api-hono
+  title: Hono
+  path: Coding/Frameworks/Backend-API/Hono.md
+  type: reference
+  domain: coding
+  layer: backend-api
+  tags:
+  - hono
+  - frameworks
+  - backend-api
+  related: []
+- id: abphi-coding-frameworks-backend-api-laravel
+  title: Laravel
+  path: Coding/Frameworks/Backend-API/Laravel.md
+  type: reference
+  domain: coding
+  layer: backend-api
+  tags:
+  - laravel
+  - frameworks
+  - backend-api
+  related: []
+- id: abphi-coding-frameworks-backend-api-nestjs
+  title: NestJS
+  path: Coding/Frameworks/Backend-API/NestJS.md
+  type: reference
+  domain: coding
+  layer: backend-api
+  tags:
+  - nestjs
+  - frameworks
+  - backend-api
+  related: []
+- id: abphi-coding-frameworks-backend-api-rails
+  title: Rails
+  path: Coding/Frameworks/Backend-API/Rails.md
+  type: reference
+  domain: coding
+  layer: backend-api
+  tags:
+  - rails
+  - frameworks
+  - backend-api
+  related: []
+- id: abphi-coding-frameworks-backend-api-spring-boot
+  title: Spring Boot
+  path: Coding/Frameworks/Backend-API/Spring-Boot.md
+  type: reference
+  domain: coding
+  layer: backend-api
+  tags:
+  - spring-boot
+  - frameworks
+  - backend-api
+  related: []
+- id: abphi-coding-frameworks-data-and-ai-hf-transformers
+  title: HF Transformers
+  path: Coding/Frameworks/Data-and-AI/HF-Transformers.md
+  type: reference
+  domain: coding
+  layer: data-and-ai
+  tags:
+  - hf-transformers
+  - frameworks
+  - data-and-ai
+  related: []
+- id: abphi-coding-frameworks-data-and-ai-langchain
+  title: LangChain
+  path: Coding/Frameworks/Data-and-AI/LangChain.md
+  type: reference
+  domain: coding
+  layer: data-and-ai
+  tags:
+  - langchain
+  - frameworks
+  - data-and-ai
+  related: []
+- id: abphi-coding-frameworks-data-and-ai-llamaindex
+  title: LlamaIndex
+  path: Coding/Frameworks/Data-and-AI/LlamaIndex.md
+  type: reference
+  domain: coding
+  layer: data-and-ai
+  tags:
+  - llamaindex
+  - frameworks
+  - data-and-ai
+  related: []
+- id: abphi-coding-frameworks-data-and-ai-pandas
+  title: Pandas
+  path: Coding/Frameworks/Data-and-AI/Pandas.md
+  type: reference
+  domain: coding
+  layer: data-and-ai
+  tags:
+  - pandas
+  - frameworks
+  - data-and-ai
+  related: []
+- id: abphi-coding-frameworks-data-and-ai-polars
+  title: Polars
+  path: Coding/Frameworks/Data-and-AI/Polars.md
+  type: reference
+  domain: coding
+  layer: data-and-ai
+  tags:
+  - polars
+  - frameworks
+  - data-and-ai
+  related: []
+- id: abphi-coding-frameworks-data-and-ai-pytorch
+  title: PyTorch
+  path: Coding/Frameworks/Data-and-AI/PyTorch.md
+  type: reference
+  domain: coding
+  layer: data-and-ai
+  tags:
+  - pytorch
+  - frameworks
+  - data-and-ai
+  related: []
+- id: abphi-coding-frameworks-data-and-ai-scikit-learn
+  title: Scikit Learn
+  path: Coding/Frameworks/Data-and-AI/Scikit-Learn.md
+  type: reference
+  domain: coding
+  layer: data-and-ai
+  tags:
+  - scikit-learn
+  - frameworks
+  - data-and-ai
+  related: []
+- id: abphi-coding-frameworks-data-and-ai-tensorflow
+  title: TensorFlow
+  path: Coding/Frameworks/Data-and-AI/TensorFlow.md
+  type: reference
+  domain: coding
+  layer: data-and-ai
+  tags:
+  - tensorflow
+  - frameworks
+  - data-and-ai
+  related: []
+- id: abphi-coding-frameworks-frontend-web-angular
+  title: Angular
+  path: Coding/Frameworks/Frontend-Web/Angular.md
+  type: reference
+  domain: coding
+  layer: frontend-web
+  tags:
+  - angular
+  - frameworks
+  - frontend-web
+  related: []
+- id: abphi-coding-frameworks-frontend-web-astro
+  title: Astro
+  path: Coding/Frameworks/Frontend-Web/Astro.md
+  type: reference
+  domain: coding
+  layer: frontend-web
+  tags:
+  - astro
+  - frameworks
+  - frontend-web
+  related: []
+- id: abphi-coding-frameworks-frontend-web-htmx
+  title: HTMX
+  path: Coding/Frameworks/Frontend-Web/HTMX.md
+  type: reference
+  domain: coding
+  layer: frontend-web
+  tags:
+  - htmx
+  - frameworks
+  - frontend-web
+  related: []
+- id: abphi-coding-frameworks-frontend-web-nextjs
+  title: Nextjs
+  path: Coding/Frameworks/Frontend-Web/Nextjs.md
+  type: reference
+  domain: coding
+  layer: frontend-web
+  tags:
+  - nextjs
+  - frameworks
+  - frontend-web
+  related: []
+- id: abphi-coding-frameworks-frontend-web-nuxt
+  title: Nuxt
+  path: Coding/Frameworks/Frontend-Web/Nuxt.md
+  type: reference
+  domain: coding
+  layer: frontend-web
+  tags:
+  - nuxt
+  - frameworks
+  - frontend-web
+  related: []
+- id: abphi-coding-frameworks-frontend-web-react
+  title: React
+  path: Coding/Frameworks/Frontend-Web/React.md
+  type: reference
+  domain: coding
+  layer: frontend-web
+  tags:
+  - react
+  - frameworks
+  - frontend-web
+  related: []
+- id: abphi-coding-frameworks-frontend-web-solid
+  title: Solid
+  path: Coding/Frameworks/Frontend-Web/Solid.md
+  type: reference
+  domain: coding
+  layer: frontend-web
+  tags:
+  - solid
+  - frameworks
+  - frontend-web
+  related: []
+- id: abphi-coding-frameworks-frontend-web-svelte
+  title: Svelte
+  path: Coding/Frameworks/Frontend-Web/Svelte.md
+  type: reference
+  domain: coding
+  layer: frontend-web
+  tags:
+  - svelte
+  - frameworks
+  - frontend-web
+  related: []
+- id: abphi-coding-frameworks-frontend-web-sveltekit
+  title: SvelteKit
+  path: Coding/Frameworks/Frontend-Web/SvelteKit.md
+  type: reference
+  domain: coding
+  layer: frontend-web
+  tags:
+  - sveltekit
+  - frameworks
+  - frontend-web
+  related: []
+- id: abphi-coding-frameworks-frontend-web-tailwind-css
+  title: Tailwind CSS
+  path: Coding/Frameworks/Frontend-Web/Tailwind-CSS.md
+  type: reference
+  domain: coding
+  layer: frontend-web
+  tags:
+  - tailwind-css
+  - frameworks
+  - frontend-web
+  related: []
+- id: abphi-coding-frameworks-frontend-web-vue
+  title: Vue
+  path: Coding/Frameworks/Frontend-Web/Vue.md
+  type: reference
+  domain: coding
+  layer: frontend-web
+  tags:
+  - vue
+  - frameworks
+  - frontend-web
+  related: []
+- id: abphi-coding-frameworks-mobile-and-desktop-electron
+  title: Electron
+  path: Coding/Frameworks/Mobile-and-Desktop/Electron.md
+  type: reference
+  domain: coding
+  layer: mobile-and-desktop
+  tags:
+  - electron
+  - frameworks
+  - mobile-and-desktop
+  related: []
+- id: abphi-coding-frameworks-mobile-and-desktop-expo
+  title: Expo
+  path: Coding/Frameworks/Mobile-and-Desktop/Expo.md
+  type: reference
+  domain: coding
+  layer: mobile-and-desktop
+  tags:
+  - expo
+  - frameworks
+  - mobile-and-desktop
+  related: []
+- id: abphi-coding-frameworks-mobile-and-desktop-flutter
+  title: Flutter
+  path: Coding/Frameworks/Mobile-and-Desktop/Flutter.md
+  type: reference
+  domain: coding
+  layer: mobile-and-desktop
+  tags:
+  - flutter
+  - frameworks
+  - mobile-and-desktop
+  related: []
+- id: abphi-coding-frameworks-mobile-and-desktop-jetpack-compose
+  title: Jetpack Compose
+  path: Coding/Frameworks/Mobile-and-Desktop/Jetpack-Compose.md
+  type: reference
+  domain: coding
+  layer: mobile-and-desktop
+  tags:
+  - jetpack-compose
+  - frameworks
+  - mobile-and-desktop
+  related: []
+- id: abphi-coding-frameworks-mobile-and-desktop-kotlin-multiplatform
+  title: Kotlin Multiplatform
+  path: Coding/Frameworks/Mobile-and-Desktop/Kotlin-Multiplatform.md
+  type: reference
+  domain: coding
+  layer: mobile-and-desktop
+  tags:
+  - kotlin-multiplatform
+  - frameworks
+  - mobile-and-desktop
+  related: []
+- id: abphi-coding-frameworks-mobile-and-desktop-react-native
+  title: React Native
+  path: Coding/Frameworks/Mobile-and-Desktop/React-Native.md
+  type: reference
+  domain: coding
+  layer: mobile-and-desktop
+  tags:
+  - react-native
+  - frameworks
+  - mobile-and-desktop
+  related: []
+- id: abphi-coding-frameworks-mobile-and-desktop-swiftui
+  title: SwiftUI
+  path: Coding/Frameworks/Mobile-and-Desktop/SwiftUI.md
+  type: reference
+  domain: coding
+  layer: mobile-and-desktop
+  tags:
+  - swiftui
+  - frameworks
+  - mobile-and-desktop
+  related: []
+- id: abphi-coding-frameworks-mobile-and-desktop-tauri
+  title: Tauri
+  path: Coding/Frameworks/Mobile-and-Desktop/Tauri.md
+  type: reference
+  domain: coding
+  layer: mobile-and-desktop
+  tags:
+  - tauri
+  - frameworks
+  - mobile-and-desktop
+  related: []
+- id: abphi-coding-frameworks-selection-rules
+  title: 'Selection rules: Framework and ecosystem selection'
+  path: Coding/Frameworks/SELECTION-RULES.md
+  type: workflow
+  domain: coding
+  layer: routing
+  tags:
+  - selection
+  - routing
+  related: []
+- id: abphi-coding-general-api-design
+  title: API Design
+  path: Coding/General/API-Design.md
+  type: skill
+  domain: coding
+  layer: general
+  tags:
+  - api-design
+  - general
+  related: []
+- id: abphi-coding-general-code-completion
+  title: Code Completion
+  path: Coding/General/Code-Completion.md
+  type: skill
+  domain: coding
+  layer: general
+  tags:
+  - code-completion
+  - general
+  related: []
+- id: abphi-coding-general-code-documentation
+  title: Code Documentation
+  path: Coding/General/Code-Documentation.md
+  type: skill
+  domain: coding
+  layer: general
+  tags:
+  - code-documentation
+  - general
+  related: []
+- id: abphi-coding-general-code-explanation
+  title: Code Explanation
+  path: Coding/General/Code-Explanation.md
+  type: skill
+  domain: coding
+  layer: general
+  tags:
+  - code-explanation
+  - general
+  related: []
+- id: abphi-coding-general-code-generation
+  title: Code Generation
+  path: Coding/General/Code-Generation.md
+  type: skill
+  domain: coding
+  layer: general
+  tags:
+  - code-generation
+  - general
+  related: []
+- id: abphi-coding-general-code-porting
+  title: Code Porting
+  path: Coding/General/Code-Porting.md
+  type: skill
+  domain: coding
+  layer: general
+  tags:
+  - code-porting
+  - general
+  related: []
+- id: abphi-coding-general-code-review
+  title: Code Review
+  path: Coding/General/Code-Review.md
+  type: skill
+  domain: coding
+  layer: general
+  tags:
+  - code-review
+  - general
+  related: []
+- id: abphi-coding-general-codebase-analysis
+  title: Codebase Analysis
+  path: Coding/General/Codebase-Analysis.md
+  type: skill
+  domain: coding
+  layer: general
+  tags:
+  - codebase-analysis
+  - general
+  related: []
+- id: abphi-coding-general-data-modeling
+  title: Data Modeling
+  path: Coding/General/Data-Modeling.md
+  type: skill
+  domain: coding
+  layer: general
+  tags:
+  - data-modeling
+  - general
+  related: []
+- id: abphi-coding-general-debugging
+  title: Debugging
+  path: Coding/General/Debugging.md
+  type: skill
+  domain: coding
+  layer: general
+  tags:
+  - debugging
+  - general
+  related: []
+- id: abphi-coding-general-git-workflow
+  title: Git Workflow
+  path: Coding/General/Git-Workflow.md
+  type: skill
+  domain: coding
+  layer: general
+  tags:
+  - git-workflow
+  - general
+  related: []
+- id: abphi-coding-general-migration-upgrade
+  title: Migration Upgrade
+  path: Coding/General/Migration-Upgrade.md
+  type: skill
+  domain: coding
+  layer: general
+  tags:
+  - migration-upgrade
+  - general
+  related: []
+- id: abphi-coding-general-minimal-implementation
+  title: Minimal Implementation
+  path: Coding/General/Minimal-Implementation.md
+  type: skill
+  domain: coding
+  layer: general
+  tags:
+  - minimal-implementation
+  - general
+  related: []
+- id: abphi-coding-general-performance-optimization
+  title: Performance Optimization
+  path: Coding/General/Performance-Optimization.md
+  type: skill
+  domain: coding
+  layer: general
+  tags:
+  - performance-optimization
+  - general
+  related: []
+- id: abphi-coding-general-refactoring
+  title: Refactoring
+  path: Coding/General/Refactoring.md
+  type: skill
+  domain: coding
+  layer: general
+  tags:
+  - refactoring
+  - general
+  related: []
+- id: abphi-coding-general-security-audit
+  title: Security Audit
+  path: Coding/General/Security-Audit.md
+  type: skill
+  domain: coding
+  layer: general
+  tags:
+  - security-audit
+  - general
+  related: []
+- id: abphi-coding-general-test-generation
+  title: Test Generation
+  path: Coding/General/Test-Generation.md
+  type: skill
+  domain: coding
+  layer: general
+  tags:
+  - test-generation
+  - general
+  related: []
+- id: abphi-coding-languages-data-and-stats-r
+  title: R
+  path: Coding/Languages/Data-and-Stats/r.md
+  type: reference
+  domain: coding
+  layer: data-and-stats
+  tags:
+  - r
+  - languages
+  - data-and-stats
+  related: []
+- id: abphi-coding-languages-embedded-scripting-gdscript
+  title: Gdscript
+  path: Coding/Languages/Embedded-Scripting/gdscript.md
+  type: reference
+  domain: coding
+  layer: embedded-scripting
+  tags:
+  - gdscript
+  - languages
+  - embedded-scripting
+  related: []
+- id: abphi-coding-languages-embedded-scripting-lua
+  title: Lua
+  path: Coding/Languages/Embedded-Scripting/lua.md
+  type: reference
+  domain: coding
+  layer: embedded-scripting
+  tags:
+  - lua
+  - languages
+  - embedded-scripting
+  related: []
+- id: abphi-coding-languages-formats-and-patterns-config-formats
+  title: Config Formats
+  path: Coding/Languages/Formats-and-Patterns/config-formats.md
+  type: reference
+  domain: coding
+  layer: formats-and-patterns
+  tags:
+  - config-formats
+  - languages
+  - formats-and-patterns
+  related: []
+- id: abphi-coding-languages-formats-and-patterns-regex
+  title: Regex
+  path: Coding/Languages/Formats-and-Patterns/regex.md
+  type: reference
+  domain: coding
+  layer: formats-and-patterns
+  tags:
+  - regex
+  - languages
+  - formats-and-patterns
+  related: []
+- id: abphi-coding-languages-general-purpose-c
+  title: C
+  path: Coding/Languages/General-Purpose/c.md
+  type: reference
+  domain: coding
+  layer: general-purpose
+  tags:
+  - c
+  - languages
+  - general-purpose
+  related: []
+- id: abphi-coding-languages-general-purpose-cpp
+  title: Cpp
+  path: Coding/Languages/General-Purpose/cpp.md
+  type: reference
+  domain: coding
+  layer: general-purpose
+  tags:
+  - cpp
+  - languages
+  - general-purpose
+  related: []
+- id: abphi-coding-languages-general-purpose-csharp
+  title: Csharp
+  path: Coding/Languages/General-Purpose/csharp.md
+  type: reference
+  domain: coding
+  layer: general-purpose
+  tags:
+  - csharp
+  - languages
+  - general-purpose
+  related: []
+- id: abphi-coding-languages-general-purpose-go
+  title: Go
+  path: Coding/Languages/General-Purpose/go.md
+  type: reference
+  domain: coding
+  layer: general-purpose
+  tags:
+  - go
+  - languages
+  - general-purpose
+  related: []
+- id: abphi-coding-languages-general-purpose-java
+  title: Java
+  path: Coding/Languages/General-Purpose/java.md
+  type: reference
+  domain: coding
+  layer: general-purpose
+  tags:
+  - java
+  - languages
+  - general-purpose
+  related: []
+- id: abphi-coding-languages-general-purpose-python
+  title: Python
+  path: Coding/Languages/General-Purpose/python.md
+  type: reference
+  domain: coding
+  layer: general-purpose
+  tags:
+  - python
+  - languages
+  - general-purpose
+  related: []
+- id: abphi-coding-languages-general-purpose-ruby
+  title: Ruby
+  path: Coding/Languages/General-Purpose/ruby.md
+  type: reference
+  domain: coding
+  layer: general-purpose
+  tags:
+  - ruby
+  - languages
+  - general-purpose
+  related: []
+- id: abphi-coding-languages-general-purpose-rust
+  title: Rust
+  path: Coding/Languages/General-Purpose/rust.md
+  type: reference
+  domain: coding
+  layer: general-purpose
+  tags:
+  - rust
+  - languages
+  - general-purpose
+  related: []
+- id: abphi-coding-languages-mobile-specific-dart
+  title: Dart
+  path: Coding/Languages/Mobile-Specific/dart.md
+  type: reference
+  domain: coding
+  layer: mobile-specific
+  tags:
+  - dart
+  - languages
+  - mobile-specific
+  related: []
+- id: abphi-coding-languages-mobile-specific-kotlin
+  title: Kotlin
+  path: Coding/Languages/Mobile-Specific/kotlin.md
+  type: reference
+  domain: coding
+  layer: mobile-specific
+  tags:
+  - kotlin
+  - languages
+  - mobile-specific
+  related: []
+- id: abphi-coding-languages-mobile-specific-swift
+  title: Swift
+  path: Coding/Languages/Mobile-Specific/swift.md
+  type: reference
+  domain: coding
+  layer: mobile-specific
+  tags:
+  - swift
+  - languages
+  - mobile-specific
+  related: []
+- id: abphi-coding-languages-query-and-shell-bash
+  title: Bash
+  path: Coding/Languages/Query-and-Shell/bash.md
+  type: reference
+  domain: coding
+  layer: query-and-shell
+  tags:
+  - bash
+  - languages
+  - query-and-shell
+  related: []
+- id: abphi-coding-languages-query-and-shell-powershell
+  title: Powershell
+  path: Coding/Languages/Query-and-Shell/powershell.md
+  type: reference
+  domain: coding
+  layer: query-and-shell
+  tags:
+  - powershell
+  - languages
+  - query-and-shell
+  related: []
+- id: abphi-coding-languages-query-and-shell-sql
+  title: SQL
+  path: Coding/Languages/Query-and-Shell/sql.md
+  type: reference
+  domain: coding
+  layer: query-and-shell
+  tags:
+  - sql
+  - languages
+  - query-and-shell
+  related: []
+- id: abphi-coding-languages-selection-rules
+  title: 'Selection rules: Programming language and format selection'
+  path: Coding/Languages/SELECTION-RULES.md
+  type: workflow
+  domain: coding
+  layer: routing
+  tags:
+  - selection
+  - routing
+  related: []
+- id: abphi-coding-languages-web-backend-php
+  title: Php
+  path: Coding/Languages/Web-Backend/php.md
+  type: reference
+  domain: coding
+  layer: web-backend
+  tags:
+  - php
+  - languages
+  - web-backend
+  related: []
+- id: abphi-coding-languages-web-core-css
+  title: CSS
+  path: Coding/Languages/Web-Core/css.md
+  type: reference
+  domain: coding
+  layer: web-core
+  tags:
+  - css
+  - languages
+  - web-core
+  related: []
+- id: abphi-coding-languages-web-core-html
+  title: HTML
+  path: Coding/Languages/Web-Core/html.md
+  type: reference
+  domain: coding
+  layer: web-core
+  tags:
+  - html
+  - languages
+  - web-core
+  related: []
+- id: abphi-coding-languages-web-core-javascript
+  title: JavaScript
+  path: Coding/Languages/Web-Core/javascript.md
+  type: reference
+  domain: coding
+  layer: web-core
+  tags:
+  - javascript
+  - languages
+  - web-core
+  related: []
+- id: abphi-coding-languages-web-core-typescript
+  title: TypeScript
+  path: Coding/Languages/Web-Core/typescript.md
+  type: reference
+  domain: coding
+  layer: web-core
+  tags:
+  - typescript
+  - languages
+  - web-core
+  related: []
+- id: abphi-coding-planning-specs-design-api-contract
+  title: API Contract
+  path: Coding/Planning-Specs/DESIGN/API-Contract.md
+  type: blueprint
+  domain: coding
+  layer: design
+  tags:
+  - api-contract
+  - planning-specs
+  - design
+  related: []
+- id: abphi-coding-planning-specs-design-architecture-architecture-overview
+  title: Architecture Overview
+  path: Coding/Planning-Specs/DESIGN/Architecture/Architecture-Overview.md
+  type: blueprint
+  domain: coding
+  layer: architecture
+  tags:
+  - architecture-overview
+  - design
+  - architecture
+  related: []
+- id: abphi-coding-planning-specs-design-architecture-architecture-stack
+  title: Architecture Stack
+  path: Coding/Planning-Specs/DESIGN/Architecture/Architecture-Stack.md
+  type: blueprint
+  domain: coding
+  layer: architecture
+  tags:
+  - architecture-stack
+  - design
+  - architecture
+  related: []
+- id: abphi-coding-planning-specs-design-architecture-deployment-architecture
+  title: Deployment Architecture
+  path: Coding/Planning-Specs/DESIGN/Architecture/Deployment-Architecture.md
+  type: blueprint
+  domain: coding
+  layer: architecture
+  tags:
+  - deployment-architecture
+  - design
+  - architecture
+  related: []
+- id: abphi-coding-planning-specs-design-architecture-integration-architecture
+  title: Integration Architecture
+  path: Coding/Planning-Specs/DESIGN/Architecture/Integration-Architecture.md
+  type: blueprint
+  domain: coding
+  layer: architecture
+  tags:
+  - integration-architecture
+  - design
+  - architecture
+  related: []
+- id: abphi-coding-planning-specs-design-data-model
+  title: Data Model
+  path: Coding/Planning-Specs/DESIGN/Data-Model.md
+  type: blueprint
+  domain: coding
+  layer: design
+  tags:
+  - data-model
+  - planning-specs
+  - design
+  related: []
+- id: abphi-coding-planning-specs-design-decision-records
+  title: Decision Records
+  path: Coding/Planning-Specs/DESIGN/Decision-Records.md
+  type: blueprint
+  domain: coding
+  layer: design
+  tags:
+  - decision-records
+  - planning-specs
+  - design
+  related: []
+- id: abphi-coding-planning-specs-design-ui-design-system
+  title: UI Design System
+  path: Coding/Planning-Specs/DESIGN/UI-Design-System.md
+  type: blueprint
+  domain: coding
+  layer: design
+  tags:
+  - ui-design-system
+  - planning-specs
+  - design
+  related: []
+- id: abphi-coding-planning-specs-design-user-flows
+  title: User Flows
+  path: Coding/Planning-Specs/DESIGN/User-Flows.md
+  type: blueprint
+  domain: coding
+  layer: design
+  tags:
+  - user-flows
+  - planning-specs
+  - design
+  related: []
+- id: abphi-coding-planning-specs-prd-assumptions-dependencies-assumptions-dependencies
+  title: Assumptions Dependencies
+  path: Coding/Planning-Specs/PRD/Assumptions-Dependencies/Assumptions-Dependencies.md
+  type: prd
+  domain: coding
+  layer: assumptions-dependencies
+  tags:
+  - assumptions-dependencies
+  - prd
+  related: []
+- id: abphi-coding-planning-specs-prd-functional-requirements-ai-features
+  title: AI Features
+  path: Coding/Planning-Specs/PRD/Functional-Requirements/AI-Features.md
+  type: prd
+  domain: coding
+  layer: functional-requirements
+  tags:
+  - ai-features
+  - prd
+  - functional-requirements
+  related: []
+- id: abphi-coding-planning-specs-prd-functional-requirements-admin-moderation
+  title: Admin Moderation
+  path: Coding/Planning-Specs/PRD/Functional-Requirements/Admin-Moderation.md
+  type: prd
+  domain: coding
+  layer: functional-requirements
+  tags:
+  - admin-moderation
+  - prd
+  - functional-requirements
+  related: []
+- id: abphi-coding-planning-specs-prd-functional-requirements-business-flows
+  title: Business Flows
+  path: Coding/Planning-Specs/PRD/Functional-Requirements/Business-Flows.md
+  type: prd
+  domain: coding
+  layer: functional-requirements
+  tags:
+  - business-flows
+  - prd
+  - functional-requirements
+  related: []
+- id: abphi-coding-planning-specs-prd-functional-requirements-data-crud
+  title: Data CRUD
+  path: Coding/Planning-Specs/PRD/Functional-Requirements/Data-CRUD.md
+  type: prd
+  domain: coding
+  layer: functional-requirements
+  tags:
+  - data-crud
+  - prd
+  - functional-requirements
+  related: []
+- id: abphi-coding-planning-specs-prd-functional-requirements-data-import-export
+  title: Data Import Export
+  path: Coding/Planning-Specs/PRD/Functional-Requirements/Data-Import-Export.md
+  type: prd
+  domain: coding
+  layer: functional-requirements
+  tags:
+  - data-import-export
+  - prd
+  - functional-requirements
+  related: []
+- id: abphi-coding-planning-specs-prd-functional-requirements-integrations
+  title: Integrations
+  path: Coding/Planning-Specs/PRD/Functional-Requirements/Integrations.md
+  type: prd
+  domain: coding
+  layer: functional-requirements
+  tags:
+  - integrations
+  - prd
+  - functional-requirements
+  related: []
+- id: abphi-coding-planning-specs-prd-functional-requirements-notifications
+  title: Notifications
+  path: Coding/Planning-Specs/PRD/Functional-Requirements/Notifications.md
+  type: prd
+  domain: coding
+  layer: functional-requirements
+  tags:
+  - notifications
+  - prd
+  - functional-requirements
+  related: []
+- id: abphi-coding-planning-specs-prd-functional-requirements-payments-billing
+  title: Payments Billing
+  path: Coding/Planning-Specs/PRD/Functional-Requirements/Payments-Billing.md
+  type: prd
+  domain: coding
+  layer: functional-requirements
+  tags:
+  - payments-billing
+  - prd
+  - functional-requirements
+  related: []
+- id: abphi-coding-planning-specs-prd-functional-requirements-realtime-collaboration
+  title: Realtime Collaboration
+  path: Coding/Planning-Specs/PRD/Functional-Requirements/Realtime-Collaboration.md
+  type: prd
+  domain: coding
+  layer: functional-requirements
+  tags:
+  - realtime-collaboration
+  - prd
+  - functional-requirements
+  related: []
+- id: abphi-coding-planning-specs-prd-functional-requirements-reports-export
+  title: Reports Export
+  path: Coding/Planning-Specs/PRD/Functional-Requirements/Reports-Export.md
+  type: prd
+  domain: coding
+  layer: functional-requirements
+  tags:
+  - reports-export
+  - prd
+  - functional-requirements
+  related: []
+- id: abphi-coding-planning-specs-prd-functional-requirements-search-navigation
+  title: Search Navigation
+  path: Coding/Planning-Specs/PRD/Functional-Requirements/Search-Navigation.md
+  type: prd
+  domain: coding
+  layer: functional-requirements
+  tags:
+  - search-navigation
+  - prd
+  - functional-requirements
+  related: []
+- id: abphi-coding-planning-specs-prd-functional-requirements-teams-multitenancy
+  title: Teams Multitenancy
+  path: Coding/Planning-Specs/PRD/Functional-Requirements/Teams-Multitenancy.md
+  type: prd
+  domain: coding
+  layer: functional-requirements
+  tags:
+  - teams-multitenancy
+  - prd
+  - functional-requirements
+  related: []
+- id: abphi-coding-planning-specs-prd-functional-requirements-user-access
+  title: User Access
+  path: Coding/Planning-Specs/PRD/Functional-Requirements/User-Access.md
+  type: prd
+  domain: coding
+  layer: functional-requirements
+  tags:
+  - user-access
+  - prd
+  - functional-requirements
+  related: []
+- id: abphi-coding-planning-specs-prd-goals-and-users-goals-kpi
+  title: Goals KPI
+  path: Coding/Planning-Specs/PRD/Goals-and-Users/Goals-KPI.md
+  type: prd
+  domain: coding
+  layer: goals-and-users
+  tags:
+  - goals-kpi
+  - prd
+  - goals-and-users
+  related: []
+- id: abphi-coding-planning-specs-prd-goals-and-users-target-users
+  title: Target Users
+  path: Coding/Planning-Specs/PRD/Goals-and-Users/Target-Users.md
+  type: prd
+  domain: coding
+  layer: goals-and-users
+  tags:
+  - target-users
+  - prd
+  - goals-and-users
+  related: []
+- id: abphi-coding-planning-specs-prd-nfr-compatibility-browser-os-device
+  title: Browser OS Device
+  path: Coding/Planning-Specs/PRD/NFR/Compatibility/Browser-OS-Device.md
+  type: prd
+  domain: coding
+  layer: compatibility
+  tags:
+  - browser-os-device
+  - nfr
+  - compatibility
+  related: []
+- id: abphi-coding-planning-specs-prd-nfr-compatibility-progressive-web-app
+  title: Progressive Web App
+  path: Coding/Planning-Specs/PRD/NFR/Compatibility/Progressive-Web-App.md
+  type: prd
+  domain: coding
+  layer: compatibility
+  tags:
+  - progressive-web-app
+  - nfr
+  - compatibility
+  related: []
+- id: abphi-coding-planning-specs-prd-nfr-compliance-legal-licenses
+  title: Legal Licenses
+  path: Coding/Planning-Specs/PRD/NFR/Compliance/Legal-Licenses.md
+  type: prd
+  domain: coding
+  layer: compliance
+  tags:
+  - legal-licenses
+  - nfr
+  - compliance
+  related: []
+- id: abphi-coding-planning-specs-prd-nfr-cost-efficiency-resource-cost
+  title: Resource Cost
+  path: Coding/Planning-Specs/PRD/NFR/Cost-Efficiency/Resource-Cost.md
+  type: prd
+  domain: coding
+  layer: cost-efficiency
+  tags:
+  - resource-cost
+  - nfr
+  - cost-efficiency
+  related: []
+- id: abphi-coding-planning-specs-prd-nfr-discoverability-seo-discoverability
+  title: SEO Discoverability
+  path: Coding/Planning-Specs/PRD/NFR/Discoverability/SEO-Discoverability.md
+  type: prd
+  domain: coding
+  layer: discoverability
+  tags:
+  - seo-discoverability
+  - nfr
+  - discoverability
+  related: []
+- id: abphi-coding-planning-specs-prd-nfr-maintainability-code-quality
+  title: Code Quality
+  path: Coding/Planning-Specs/PRD/NFR/Maintainability/Code-Quality.md
+  type: prd
+  domain: coding
+  layer: maintainability
+  tags:
+  - code-quality
+  - nfr
+  - maintainability
+  related: []
+- id: abphi-coding-planning-specs-prd-nfr-observability-ops-telemetry
+  title: Ops Telemetry
+  path: Coding/Planning-Specs/PRD/NFR/Observability/Ops-Telemetry.md
+  type: prd
+  domain: coding
+  layer: observability
+  tags:
+  - ops-telemetry
+  - nfr
+  - observability
+  related: []
+- id: abphi-coding-planning-specs-prd-nfr-performance-latency-throughput
+  title: Latency Throughput
+  path: Coding/Planning-Specs/PRD/NFR/Performance/Latency-Throughput.md
+  type: prd
+  domain: coding
+  layer: performance
+  tags:
+  - latency-throughput
+  - nfr
+  - performance
+  related: []
+- id: abphi-coding-planning-specs-prd-nfr-performance-perceived-performance
+  title: Perceived Performance
+  path: Coding/Planning-Specs/PRD/NFR/Performance/Perceived-Performance.md
+  type: prd
+  domain: coding
+  layer: performance
+  tags:
+  - perceived-performance
+  - nfr
+  - performance
+  related: []
+- id: abphi-coding-planning-specs-prd-nfr-portability-interoperability-api-versioning-data-portability
+  title: API Versioning Data Portability
+  path: Coding/Planning-Specs/PRD/NFR/Portability-Interoperability/API-Versioning-Data-Portability.md
+  type: prd
+  domain: coding
+  layer: portability-interoperability
+  tags:
+  - api-versioning-data-portability
+  - nfr
+  - portability-interoperability
+  related: []
+- id: abphi-coding-planning-specs-prd-nfr-privacy-data-privacy
+  title: Data Privacy
+  path: Coding/Planning-Specs/PRD/NFR/Privacy/Data-Privacy.md
+  type: prd
+  domain: coding
+  layer: privacy
+  tags:
+  - data-privacy
+  - nfr
+  - privacy
+  related: []
+- id: abphi-coding-planning-specs-prd-nfr-reliability-availability-slo
+  title: Availability SLO
+  path: Coding/Planning-Specs/PRD/NFR/Reliability/Availability-SLO.md
+  type: prd
+  domain: coding
+  layer: reliability
+  tags:
+  - availability-slo
+  - nfr
+  - reliability
+  related: []
+- id: abphi-coding-planning-specs-prd-nfr-reliability-backup-recovery
+  title: Backup Recovery
+  path: Coding/Planning-Specs/PRD/NFR/Reliability/Backup-Recovery.md
+  type: prd
+  domain: coding
+  layer: reliability
+  tags:
+  - backup-recovery
+  - nfr
+  - reliability
+  related: []
+- id: abphi-coding-planning-specs-prd-nfr-reliability-data-integrity-idempotency
+  title: Data Integrity Idempotency
+  path: Coding/Planning-Specs/PRD/NFR/Reliability/Data-Integrity-Idempotency.md
+  type: prd
+  domain: coding
+  layer: reliability
+  tags:
+  - data-integrity-idempotency
+  - nfr
+  - reliability
+  related: []
+- id: abphi-coding-planning-specs-prd-nfr-reliability-resilience-recovery
+  title: Resilience Recovery
+  path: Coding/Planning-Specs/PRD/NFR/Reliability/Resilience-Recovery.md
+  type: prd
+  domain: coding
+  layer: reliability
+  tags:
+  - resilience-recovery
+  - nfr
+  - reliability
+  related: []
+- id: abphi-coding-planning-specs-prd-nfr-scalability-scaling-elasticity
+  title: Scaling Elasticity
+  path: Coding/Planning-Specs/PRD/NFR/Scalability/Scaling-Elasticity.md
+  type: prd
+  domain: coding
+  layer: scalability
+  tags:
+  - scaling-elasticity
+  - nfr
+  - scalability
+  related: []
+- id: abphi-coding-planning-specs-prd-nfr-security-audit-logging
+  title: Audit Logging
+  path: Coding/Planning-Specs/PRD/NFR/Security/Audit-Logging.md
+  type: policy
+  domain: coding
+  layer: security
+  tags:
+  - audit-logging
+  - nfr
+  - security
+  related: []
+- id: abphi-coding-planning-specs-prd-nfr-security-auth-access
+  title: Auth Access
+  path: Coding/Planning-Specs/PRD/NFR/Security/Auth-Access.md
+  type: policy
+  domain: coding
+  layer: security
+  tags:
+  - auth-access
+  - nfr
+  - security
+  related: []
+- id: abphi-coding-planning-specs-prd-nfr-security-encryption-secrets
+  title: Encryption Secrets
+  path: Coding/Planning-Specs/PRD/NFR/Security/Encryption-Secrets.md
+  type: policy
+  domain: coding
+  layer: security
+  tags:
+  - encryption-secrets
+  - nfr
+  - security
+  related: []
+- id: abphi-coding-planning-specs-prd-nfr-security-session-security
+  title: Session Security
+  path: Coding/Planning-Specs/PRD/NFR/Security/Session-Security.md
+  type: policy
+  domain: coding
+  layer: security
+  tags:
+  - session-security
+  - nfr
+  - security
+  related: []
+- id: abphi-coding-planning-specs-prd-nfr-security-supply-chain-security
+  title: Supply Chain Security
+  path: Coding/Planning-Specs/PRD/NFR/Security/Supply-Chain-Security.md
+  type: policy
+  domain: coding
+  layer: security
+  tags:
+  - supply-chain-security
+  - nfr
+  - security
+  related: []
+- id: abphi-coding-planning-specs-prd-nfr-security-threat-prevention
+  title: Threat Prevention
+  path: Coding/Planning-Specs/PRD/NFR/Security/Threat-Prevention.md
+  type: policy
+  domain: coding
+  layer: security
+  tags:
+  - threat-prevention
+  - nfr
+  - security
+  related: []
+- id: abphi-coding-planning-specs-prd-nfr-testability-testing-strategy
+  title: Testing Strategy
+  path: Coding/Planning-Specs/PRD/NFR/Testability/Testing-Strategy.md
+  type: prd
+  domain: coding
+  layer: testability
+  tags:
+  - testing-strategy
+  - nfr
+  - testability
+  related: []
+- id: abphi-coding-planning-specs-prd-nfr-usability-ux-accessibility-a11y
+  title: Accessibility A11y
+  path: Coding/Planning-Specs/PRD/NFR/Usability-UX/Accessibility-a11y.md
+  type: prd
+  domain: coding
+  layer: usability-ux
+  tags:
+  - accessibility-a11y
+  - nfr
+  - usability-ux
+  related: []
+- id: abphi-coding-planning-specs-prd-nfr-usability-ux-adaptive-design
+  title: Adaptive Design
+  path: Coding/Planning-Specs/PRD/NFR/Usability-UX/Adaptive-Design.md
+  type: prd
+  domain: coding
+  layer: usability-ux
+  tags:
+  - adaptive-design
+  - nfr
+  - usability-ux
+  related: []
+- id: abphi-coding-planning-specs-prd-nfr-usability-ux-desktop-first
+  title: Desktop First
+  path: Coding/Planning-Specs/PRD/NFR/Usability-UX/Desktop-First.md
+  type: prd
+  domain: coding
+  layer: usability-ux
+  tags:
+  - desktop-first
+  - nfr
+  - usability-ux
+  related: []
+- id: abphi-coding-planning-specs-prd-nfr-usability-ux-internationalization-i18n
+  title: Internationalization I18n
+  path: Coding/Planning-Specs/PRD/NFR/Usability-UX/Internationalization-i18n.md
+  type: prd
+  domain: coding
+  layer: usability-ux
+  tags:
+  - internationalization-i18n
+  - nfr
+  - usability-ux
+  related: []
+- id: abphi-coding-planning-specs-prd-nfr-usability-ux-mobile-first
+  title: Mobile First
+  path: Coding/Planning-Specs/PRD/NFR/Usability-UX/Mobile-First.md
+  type: prd
+  domain: coding
+  layer: usability-ux
+  tags:
+  - mobile-first
+  - nfr
+  - usability-ux
+  related: []
+- id: abphi-coding-planning-specs-prd-nfr-usability-ux-responsive-design
+  title: Responsive Design
+  path: Coding/Planning-Specs/PRD/NFR/Usability-UX/Responsive-Design.md
+  type: prd
+  domain: coding
+  layer: usability-ux
+  tags:
+  - responsive-design
+  - nfr
+  - usability-ux
+  related: []
+- id: abphi-coding-planning-specs-prd-nfr-usability-ux-ux-core
+  title: UX Core
+  path: Coding/Planning-Specs/PRD/NFR/Usability-UX/UX-Core.md
+  type: prd
+  domain: coding
+  layer: usability-ux
+  tags:
+  - ux-core
+  - nfr
+  - usability-ux
+  related: []
+- id: abphi-coding-planning-specs-prd-problem-statement-overview
+  title: Overview
+  path: Coding/Planning-Specs/PRD/Problem-Statement/Overview.md
+  type: prd
+  domain: coding
+  layer: problem-statement
+  tags:
+  - overview
+  - prd
+  - problem-statement
+  related: []
+- id: abphi-coding-planning-specs-prd-release-plan-milestones
+  title: Milestones
+  path: Coding/Planning-Specs/PRD/Release-Plan/Milestones.md
+  type: prd
+  domain: coding
+  layer: release-plan
+  tags:
+  - milestones
+  - prd
+  - release-plan
+  related: []
+- id: abphi-coding-planning-specs-prd-risks-constraints-risks-open-questions
+  title: Risks Open Questions
+  path: Coding/Planning-Specs/PRD/Risks-Constraints/Risks-Open-Questions.md
+  type: prd
+  domain: coding
+  layer: risks-constraints
+  tags:
+  - risks-open-questions
+  - prd
+  - risks-constraints
+  related: []
+- id: abphi-coding-planning-specs-prd-selection-rules
+  title: 'Selection rules: PRD component selection'
+  path: Coding/Planning-Specs/PRD/SELECTION-RULES.md
+  type: workflow
+  domain: coding
+  layer: routing
+  tags:
+  - selection
+  - routing
+  related: []
+- id: abphi-coding-planning-specs-prd-scope-boundaries
+  title: Boundaries
+  path: Coding/Planning-Specs/PRD/Scope/Boundaries.md
+  type: prd
+  domain: coding
+  layer: scope
+  tags:
+  - boundaries
+  - prd
+  - scope
+  related: []
+- id: abphi-coding-planning-specs-prd-user-stories-stories
+  title: Stories
+  path: Coding/Planning-Specs/PRD/User-Stories/Stories.md
+  type: prd
+  domain: coding
+  layer: user-stories
+  tags:
+  - stories
+  - prd
+  - user-stories
+  related: []
+- id: abphi-coding-planning-specs-selection-rules
+  title: 'Selection rules: Planning artifact selection'
+  path: Coding/Planning-Specs/SELECTION-RULES.md
+  type: workflow
+  domain: coding
+  layer: routing
+  tags:
+  - selection
+  - routing
+  related: []
+- id: abphi-coding-tech-stack-backend-api-protocols-and-styles-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Backend/API-Protocols-and-Styles/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: api-protocols-and-styles
+  tags:
+  - options-catalog
+  - backend
+  - api-protocols-and-styles
+  related: []
+- id: abphi-coding-tech-stack-backend-authentication-auth-protocols-and-tokens-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Backend/Authentication/Auth-Protocols-and-Tokens/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: auth-protocols-and-tokens
+  tags:
+  - options-catalog
+  - authentication
+  - auth-protocols-and-tokens
+  related: []
+- id: abphi-coding-tech-stack-backend-authentication-auth-providers-and-sso-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Backend/Authentication/Auth-Providers-and-SSO/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: auth-providers-and-sso
+  tags:
+  - options-catalog
+  - authentication
+  - auth-providers-and-sso
+  related: []
+- id: abphi-coding-tech-stack-backend-baas-platforms-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Backend/BaaS-Platforms/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: baas-platforms
+  tags:
+  - options-catalog
+  - backend
+  - baas-platforms
+  related: []
+- id: abphi-coding-tech-stack-backend-document-generation-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Backend/Document-Generation/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: document-generation
+  tags:
+  - options-catalog
+  - backend
+  - document-generation
+  related: []
+- id: abphi-coding-tech-stack-backend-orm-and-validation-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Backend/ORM-and-Validation/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: orm-and-validation
+  tags:
+  - options-catalog
+  - backend
+  - orm-and-validation
+  related: []
+- id: abphi-coding-tech-stack-backend-queues-and-workflows-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Backend/Queues-and-Workflows/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: queues-and-workflows
+  tags:
+  - options-catalog
+  - backend
+  - queues-and-workflows
+  related: []
+- id: abphi-coding-tech-stack-backend-realtime-communication-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Backend/Realtime-Communication/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: realtime-communication
+  tags:
+  - options-catalog
+  - backend
+  - realtime-communication
+  related: []
+- id: abphi-coding-tech-stack-backend-runtimes-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Backend/Runtimes/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: runtimes
+  tags:
+  - options-catalog
+  - backend
+  - runtimes
+  related: []
+- id: abphi-coding-tech-stack-backend-selection-rules
+  title: 'Selection rules: Backend technology selection'
+  path: Coding/Tech-Stack/Backend/SELECTION-RULES.md
+  type: workflow
+  domain: coding
+  layer: routing
+  tags:
+  - selection
+  - routing
+  related: []
+- id: abphi-coding-tech-stack-backend-server-frameworks-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Backend/Server-Frameworks/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: server-frameworks
+  tags:
+  - options-catalog
+  - backend
+  - server-frameworks
+  related: []
+- id: abphi-coding-tech-stack-backend-system-architecture-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Backend/System-Architecture/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: system-architecture
+  tags:
+  - options-catalog
+  - backend
+  - system-architecture
+  related: []
+- id: abphi-coding-tech-stack-database-cache-in-memory-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Database/Cache-In-Memory/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: cache-in-memory
+  tags:
+  - options-catalog
+  - database
+  - cache-in-memory
+  related: []
+- id: abphi-coding-tech-stack-database-document-nosql-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Database/Document-NoSQL/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: document-nosql
+  tags:
+  - options-catalog
+  - database
+  - document-nosql
+  related: []
+- id: abphi-coding-tech-stack-database-graph-databases-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Database/Graph-Databases/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: graph-databases
+  tags:
+  - options-catalog
+  - database
+  - graph-databases
+  related: []
+- id: abphi-coding-tech-stack-database-object-storage-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Database/Object-Storage/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: object-storage
+  tags:
+  - options-catalog
+  - database
+  - object-storage
+  related: []
+- id: abphi-coding-tech-stack-database-relational-sql-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Database/Relational-SQL/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: relational-sql
+  tags:
+  - options-catalog
+  - database
+  - relational-sql
+  related: []
+- id: abphi-coding-tech-stack-database-selection-rules
+  title: 'Selection rules: Database and storage selection'
+  path: Coding/Tech-Stack/Database/SELECTION-RULES.md
+  type: workflow
+  domain: coding
+  layer: routing
+  tags:
+  - selection
+  - routing
+  related: []
+- id: abphi-coding-tech-stack-database-search-engines-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Database/Search-Engines/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: search-engines
+  tags:
+  - options-catalog
+  - database
+  - search-engines
+  related: []
+- id: abphi-coding-tech-stack-database-time-series-databases-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Database/Time-Series-Databases/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: time-series-databases
+  tags:
+  - options-catalog
+  - database
+  - time-series-databases
+  related: []
+- id: abphi-coding-tech-stack-database-vector-db-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Database/Vector-DB/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: vector-db
+  tags:
+  - options-catalog
+  - database
+  - vector-db
+  related: []
+- id: abphi-coding-tech-stack-developer-tooling-agent-engineering-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Developer-Tooling/Agent-Engineering/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: agent-engineering
+  tags:
+  - options-catalog
+  - developer-tooling
+  - agent-engineering
+  related: []
+- id: abphi-coding-tech-stack-developer-tooling-agent-skills-and-plugins-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Developer-Tooling/Agent-Skills-and-Plugins/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: agent-skills-and-plugins
+  tags:
+  - options-catalog
+  - developer-tooling
+  - agent-skills-and-plugins
+  related: []
+- id: abphi-coding-tech-stack-frontend-build-and-bundlers-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Frontend/Build-and-Bundlers/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: build-and-bundlers
+  tags:
+  - options-catalog
+  - frontend
+  - build-and-bundlers
+  related: []
+- id: abphi-coding-tech-stack-frontend-forms-and-validation-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Frontend/Forms-and-Validation/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: forms-and-validation
+  tags:
+  - options-catalog
+  - frontend
+  - forms-and-validation
+  related: []
+- id: abphi-coding-tech-stack-frontend-selection-rules
+  title: 'Selection rules: Frontend technology selection'
+  path: Coding/Tech-Stack/Frontend/SELECTION-RULES.md
+  type: workflow
+  domain: coding
+  layer: routing
+  tags:
+  - selection
+  - routing
+  related: []
+- id: abphi-coding-tech-stack-frontend-styling-and-components-component-libraries-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Frontend/Styling-and-Components/Component-Libraries/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: component-libraries
+  tags:
+  - options-catalog
+  - styling-and-components
+  - component-libraries
+  related: []
+- id: abphi-coding-tech-stack-frontend-styling-and-components-styling-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Frontend/Styling-and-Components/Styling/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: styling
+  tags:
+  - options-catalog
+  - styling-and-components
+  - styling
+  related: []
+- id: abphi-coding-tech-stack-frontend-ui-frameworks-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Frontend/UI-Frameworks/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: ui-frameworks
+  tags:
+  - options-catalog
+  - frontend
+  - ui-frameworks
+  related: []
+- id: abphi-coding-tech-stack-frontend-ui-ux-design-design-quality-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Frontend/UI-UX-Design/Design-Quality/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: design-quality
+  tags:
+  - options-catalog
+  - ui-ux-design
+  - design-quality
+  related: []
+- id: abphi-coding-tech-stack-frontend-ui-ux-design-design-tokens-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Frontend/UI-UX-Design/Design-Tokens/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: design-tokens
+  tags:
+  - options-catalog
+  - ui-ux-design
+  - design-tokens
+  related: []
+- id: abphi-coding-tech-stack-frontend-ui-ux-design-design-tools-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Frontend/UI-UX-Design/Design-Tools/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: design-tools
+  tags:
+  - options-catalog
+  - ui-ux-design
+  - design-tools
+  related: []
+- id: abphi-coding-tech-stack-frontend-ui-ux-design-prototyping-and-wireframing-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Frontend/UI-UX-Design/Prototyping-and-Wireframing/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: prototyping-and-wireframing
+  tags:
+  - options-catalog
+  - ui-ux-design
+  - prototyping-and-wireframing
+  related: []
+- id: abphi-coding-tech-stack-infrastructure-compute-and-hosting-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Infrastructure/Compute-and-Hosting/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: compute-and-hosting
+  tags:
+  - options-catalog
+  - infrastructure
+  - compute-and-hosting
+  related: []
+- id: abphi-coding-tech-stack-infrastructure-configuration-and-secrets-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Infrastructure/Configuration-and-Secrets/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: configuration-and-secrets
+  tags:
+  - options-catalog
+  - infrastructure
+  - configuration-and-secrets
+  related: []
+- id: abphi-coding-tech-stack-infrastructure-containers-and-orchestration-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Infrastructure/Containers-and-Orchestration/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: containers-and-orchestration
+  tags:
+  - options-catalog
+  - infrastructure
+  - containers-and-orchestration
+  related: []
+- id: abphi-coding-tech-stack-infrastructure-devops-and-cicd-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Infrastructure/DevOps-and-CICD/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: devops-and-cicd
+  tags:
+  - options-catalog
+  - infrastructure
+  - devops-and-cicd
+  related: []
+- id: abphi-coding-tech-stack-infrastructure-edge-cdn-and-dns-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Infrastructure/Edge-CDN-and-DNS/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: edge-cdn-and-dns
+  tags:
+  - options-catalog
+  - infrastructure
+  - edge-cdn-and-dns
+  related: []
+- id: abphi-coding-tech-stack-infrastructure-infrastructure-security-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Infrastructure/Infrastructure-Security/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: infrastructure-security
+  tags:
+  - options-catalog
+  - infrastructure
+  - infrastructure-security
+  related: []
+- id: abphi-coding-tech-stack-infrastructure-infrastructure-as-code-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Infrastructure/Infrastructure-as-Code/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: infrastructure-as-code
+  tags:
+  - options-catalog
+  - infrastructure
+  - infrastructure-as-code
+  related: []
+- id: abphi-coding-tech-stack-infrastructure-monitoring-and-observability-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Infrastructure/Monitoring-and-Observability/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: monitoring-and-observability
+  tags:
+  - options-catalog
+  - infrastructure
+  - monitoring-and-observability
+  related: []
+- id: abphi-coding-tech-stack-infrastructure-networking-options-catalog
+  title: Infrastructure networking options
+  path: Coding/Tech-Stack/Infrastructure/Networking/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: tech-stack
+  tags:
+  - technology-options
+  - tradeoffs
+  related: []
+- id: abphi-coding-tech-stack-infrastructure-selection-rules
+  title: 'Selection rules: Infrastructure selection'
+  path: Coding/Tech-Stack/Infrastructure/SELECTION-RULES.md
+  type: workflow
+  domain: coding
+  layer: routing
+  tags:
+  - selection
+  - routing
+  related: []
+- id: abphi-coding-tech-stack-observability-incident-tooling-options-catalog
+  title: Incident response tooling options
+  path: Coding/Tech-Stack/Observability/Incident-Tooling/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: tech-stack
+  tags:
+  - technology-options
+  - tradeoffs
+  related: []
+- id: abphi-coding-tech-stack-observability-logging-options-catalog
+  title: Logging tooling options
+  path: Coding/Tech-Stack/Observability/Logging/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: tech-stack
+  tags:
+  - technology-options
+  - tradeoffs
+  related: []
+- id: abphi-coding-tech-stack-observability-metrics-options-catalog
+  title: Metrics tooling options
+  path: Coding/Tech-Stack/Observability/Metrics/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: tech-stack
+  tags:
+  - technology-options
+  - tradeoffs
+  related: []
+- id: abphi-coding-tech-stack-observability-selection-rules
+  title: 'Selection rules: Observability selection'
+  path: Coding/Tech-Stack/Observability/SELECTION-RULES.md
+  type: workflow
+  domain: coding
+  layer: routing
+  tags:
+  - selection
+  - routing
+  related: []
+- id: abphi-coding-tech-stack-observability-tracing-options-catalog
+  title: Distributed tracing options
+  path: Coding/Tech-Stack/Observability/Tracing/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: tech-stack
+  tags:
+  - technology-options
+  - tradeoffs
+  related: []
+- id: abphi-coding-tech-stack-quality-engineering-ci-test-orchestration-options-catalog
+  title: CI test orchestration options
+  path: Coding/Tech-Stack/Quality-Engineering/CI-Test-Orchestration/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: tech-stack
+  tags:
+  - technology-options
+  - tradeoffs
+  related: []
+- id: abphi-coding-tech-stack-quality-engineering-code-quality-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Quality-Engineering/Code-Quality/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: code-quality
+  tags:
+  - options-catalog
+  - quality-engineering
+  - code-quality
+  related: []
+- id: abphi-coding-tech-stack-quality-engineering-package-and-monorepo-management-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Quality-Engineering/Package-and-Monorepo-Management/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: package-and-monorepo-management
+  tags:
+  - options-catalog
+  - quality-engineering
+  - package-and-monorepo-management
+  related: []
+- id: abphi-coding-tech-stack-quality-engineering-selection-rules
+  title: 'Selection rules: Quality engineering selection'
+  path: Coding/Tech-Stack/Quality-Engineering/SELECTION-RULES.md
+  type: workflow
+  domain: coding
+  layer: routing
+  tags:
+  - selection
+  - routing
+  related: []
+- id: abphi-coding-tech-stack-quality-engineering-test-data-management-options-catalog
+  title: Test data management options
+  path: Coding/Tech-Stack/Quality-Engineering/Test-Data-Management/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: tech-stack
+  tags:
+  - technology-options
+  - tradeoffs
+  related: []
+- id: abphi-coding-tech-stack-quality-engineering-test-strategy-options-catalog
+  title: Test strategy methods
+  path: Coding/Tech-Stack/Quality-Engineering/Test-Strategy/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: tech-stack
+  tags:
+  - technology-options
+  - tradeoffs
+  related: []
+- id: abphi-coding-tech-stack-quality-engineering-testing-api-testing-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Quality-Engineering/Testing/API-Testing/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: api-testing
+  tags:
+  - options-catalog
+  - testing
+  - api-testing
+  related: []
+- id: abphi-coding-tech-stack-quality-engineering-testing-end-to-end-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Quality-Engineering/Testing/End-to-End/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: end-to-end
+  tags:
+  - options-catalog
+  - testing
+  - end-to-end
+  related: []
+- id: abphi-coding-tech-stack-quality-engineering-testing-load-and-performance-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Quality-Engineering/Testing/Load-and-Performance/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: load-and-performance
+  tags:
+  - options-catalog
+  - testing
+  - load-and-performance
+  related: []
+- id: abphi-coding-tech-stack-quality-engineering-testing-unit-and-integration-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Quality-Engineering/Testing/Unit-and-Integration/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: unit-and-integration
+  tags:
+  - options-catalog
+  - testing
+  - unit-and-integration
+  related: []
+- id: abphi-coding-tech-stack-selection-rules
+  title: 'Selection rules: Technology stack selection'
+  path: Coding/Tech-Stack/SELECTION-RULES.md
+  type: workflow
+  domain: coding
+  layer: routing
+  tags:
+  - selection
+  - routing
+  related: []
+- id: abphi-coding-tech-stack-security-application-security-options-catalog
+  title: Application security tooling options
+  path: Coding/Tech-Stack/Security/Application-Security/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: tech-stack
+  tags:
+  - technology-options
+  - tradeoffs
+  related: []
+- id: abphi-coding-tech-stack-security-compliance-options-catalog
+  title: Security and privacy compliance references
+  path: Coding/Tech-Stack/Security/Compliance/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: tech-stack
+  tags:
+  - technology-options
+  - tradeoffs
+  related: []
+- id: abphi-coding-tech-stack-security-dependency-audit-options-catalog
+  title: Dependency and supply-chain audit options
+  path: Coding/Tech-Stack/Security/Dependency-Audit/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: tech-stack
+  tags:
+  - technology-options
+  - tradeoffs
+  related: []
+- id: abphi-coding-tech-stack-security-selection-rules
+  title: 'Selection rules: Security tooling selection'
+  path: Coding/Tech-Stack/Security/SELECTION-RULES.md
+  type: workflow
+  domain: coding
+  layer: routing
+  tags:
+  - selection
+  - routing
+  related: []
+- id: abphi-coding-tech-stack-security-secrets-management-options-catalog
+  title: Secrets management options
+  path: Coding/Tech-Stack/Security/Secrets-Management/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: tech-stack
+  tags:
+  - technology-options
+  - tradeoffs
+  related: []
+- id: abphi-coding-tech-stack-security-threat-modeling-options-catalog
+  title: Threat modeling methods and tools
+  path: Coding/Tech-Stack/Security/Threat-Modeling/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: tech-stack
+  tags:
+  - technology-options
+  - tradeoffs
+  related: []
+- id: abphi-coding-tech-stack-services-ai-and-llm-providers-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Services/AI-and-LLM-Providers/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: ai-and-llm-providers
+  tags:
+  - options-catalog
+  - services
+  - ai-and-llm-providers
+  related: []
+- id: abphi-coding-tech-stack-services-analytics-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Services/Analytics/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: analytics
+  tags:
+  - options-catalog
+  - services
+  - analytics
+  related: []
+- id: abphi-coding-tech-stack-services-cms-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Services/CMS/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: cms
+  tags:
+  - options-catalog
+  - services
+  - cms
+  related: []
+- id: abphi-coding-tech-stack-services-communications-email-delivery-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Services/Communications/Email-Delivery/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: email-delivery
+  tags:
+  - options-catalog
+  - communications
+  - email-delivery
+  related: []
+- id: abphi-coding-tech-stack-services-communications-push-notifications-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Services/Communications/Push-Notifications/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: push-notifications
+  tags:
+  - options-catalog
+  - communications
+  - push-notifications
+  related: []
+- id: abphi-coding-tech-stack-services-communications-sms-and-whatsapp-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Services/Communications/SMS-and-WhatsApp/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: sms-and-whatsapp
+  tags:
+  - options-catalog
+  - communications
+  - sms-and-whatsapp
+  related: []
+- id: abphi-coding-tech-stack-services-customer-support-and-crm-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Services/Customer-Support-and-CRM/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: customer-support-and-crm
+  tags:
+  - options-catalog
+  - services
+  - customer-support-and-crm
+  related: []
+- id: abphi-coding-tech-stack-services-identity-verification-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Services/Identity-Verification/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: identity-verification
+  tags:
+  - options-catalog
+  - services
+  - identity-verification
+  related: []
+- id: abphi-coding-tech-stack-services-maps-and-geolocation-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Services/Maps-and-Geolocation/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: maps-and-geolocation
+  tags:
+  - options-catalog
+  - services
+  - maps-and-geolocation
+  related: []
+- id: abphi-coding-tech-stack-services-media-and-cdn-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Services/Media-and-CDN/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: media-and-cdn
+  tags:
+  - options-catalog
+  - services
+  - media-and-cdn
+  related: []
+- id: abphi-coding-tech-stack-services-payments-merchant-of-record-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Services/Payments/Merchant-of-Record/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: merchant-of-record
+  tags:
+  - options-catalog
+  - payments
+  - merchant-of-record
+  related: []
+- id: abphi-coding-tech-stack-services-payments-payment-gateways-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Services/Payments/Payment-Gateways/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: payment-gateways
+  tags:
+  - options-catalog
+  - payments
+  - payment-gateways
+  related: []
+- id: abphi-coding-tech-stack-services-payments-subscription-billing-options-catalog
+  title: Options Catalog
+  path: Coding/Tech-Stack/Services/Payments/Subscription-Billing/options-catalog.md
+  type: catalog
+  domain: coding
+  layer: subscription-billing
+  tags:
+  - options-catalog
+  - payments
+  - subscription-billing
+  related: []
+- id: abphi-coding-tech-stack-services-selection-rules
+  title: 'Selection rules: External service selection'
+  path: Coding/Tech-Stack/Services/SELECTION-RULES.md
+  type: workflow
+  domain: coding
+  layer: routing
+  tags:
+  - selection
+  - routing
+  related: []
+- id: abphi-data-data-analysis-exploratory-data-analysis
+  title: Exploratory Data Analysis
+  path: Data/Data-Analysis/Exploratory-Data-Analysis.md
+  type: skill
+  domain: data
+  layer: data-analysis
+  tags:
+  - exploratory-data-analysis
+  - data-analysis
+  related: []
+- id: abphi-data-data-analysis-quantitative-analysis
+  title: Quantitative Analysis
+  path: Data/Data-Analysis/Quantitative-Analysis.md
+  type: skill
+  domain: data
+  layer: data-analysis
+  tags:
+  - quantitative-analysis
+  - data-analysis
+  related: []
+- id: abphi-data-data-analysis-statistical-analysis
+  title: Statistical Analysis
+  path: Data/Data-Analysis/Statistical-Analysis.md
+  type: skill
+  domain: data
+  layer: data-analysis
+  tags:
+  - statistical-analysis
+  - data-analysis
+  related: []
+- id: abphi-data-data-analysis-trend-forecasting
+  title: Trend Forecasting
+  path: Data/Data-Analysis/Trend-Forecasting.md
+  type: skill
+  domain: data
+  layer: data-analysis
+  tags:
+  - trend-forecasting
+  - data-analysis
+  related: []
+- id: abphi-data-data-engineering-data-lake
+  title: Data Lake
+  path: Data/Data-Engineering/Data-Lake.md
+  type: skill
+  domain: data
+  layer: data-engineering
+  tags:
+  - data-lake
+  - data-engineering
+  related: []
+- id: abphi-data-data-engineering-data-quality-governance
+  title: Data Quality Governance
+  path: Data/Data-Engineering/Data-Quality-Governance.md
+  type: skill
+  domain: data
+  layer: data-engineering
+  tags:
+  - data-quality-governance
+  - data-engineering
+  related: []
+- id: abphi-data-data-engineering-data-warehousing
+  title: Data Warehousing
+  path: Data/Data-Engineering/Data-Warehousing.md
+  type: skill
+  domain: data
+  layer: data-engineering
+  tags:
+  - data-warehousing
+  - data-engineering
+  related: []
+- id: abphi-data-data-engineering-etl-elt
+  title: ETL ELT
+  path: Data/Data-Engineering/ETL-ELT.md
+  type: skill
+  domain: data
+  layer: data-engineering
+  tags:
+  - etl-elt
+  - data-engineering
+  related: []
+- id: abphi-data-data-processing-data-cleaning
+  title: Data Cleaning
+  path: Data/Data-Processing/Data-Cleaning.md
+  type: skill
+  domain: data
+  layer: data-processing
+  tags:
+  - data-cleaning
+  - data-processing
+  related: []
+- id: abphi-data-data-processing-data-extraction
+  title: Data Extraction
+  path: Data/Data-Processing/Data-Extraction.md
+  type: skill
+  domain: data
+  layer: data-processing
+  tags:
+  - data-extraction
+  - data-processing
+  related: []
+- id: abphi-data-data-processing-data-merging
+  title: Data Merging
+  path: Data/Data-Processing/Data-Merging.md
+  type: skill
+  domain: data
+  layer: data-processing
+  tags:
+  - data-merging
+  - data-processing
+  related: []
+- id: abphi-data-data-processing-data-transformation
+  title: Data Transformation
+  path: Data/Data-Processing/Data-Transformation.md
+  type: skill
+  domain: data
+  layer: data-processing
+  tags:
+  - data-transformation
+  - data-processing
+  related: []
+- id: abphi-data-data-processing-structured-data
+  title: Structured Data
+  path: Data/Data-Processing/Structured-Data.md
+  type: skill
+  domain: data
+  layer: data-processing
+  tags:
+  - structured-data
+  - data-processing
+  related: []
+- id: abphi-data-data-visualization-charts-and-graphs
+  title: Charts And Graphs
+  path: Data/Data-Visualization/Charts-and-Graphs.md
+  type: skill
+  domain: data
+  layer: data-visualization
+  tags:
+  - charts-and-graphs
+  - data-visualization
+  related: []
+- id: abphi-data-data-visualization-dashboards
+  title: Dashboards
+  path: Data/Data-Visualization/Dashboards.md
+  type: skill
+  domain: data
+  layer: data-visualization
+  tags:
+  - dashboards
+  - data-visualization
+  related: []
+- id: abphi-data-data-visualization-infographics
+  title: Infographics
+  path: Data/Data-Visualization/Infographics.md
+  type: skill
+  domain: data
+  layer: data-visualization
+  tags:
+  - infographics
+  - data-visualization
+  related: []
+- id: abphi-data-data-visualization-visual-reporting
+  title: Visual Reporting
+  path: Data/Data-Visualization/Visual-Reporting.md
+  type: skill
+  domain: data
+  layer: data-visualization
+  tags:
+  - visual-reporting
+  - data-visualization
+  related: []
+- id: abphi-data-selection-rules
+  title: 'Selection rules: Data workflow selection'
+  path: Data/SELECTION-RULES.md
+  type: workflow
+  domain: data
+  layer: routing
+  tags:
+  - selection
+  - routing
+  related: []
+- id: abphi-diagrams-architecture-diagrams
+  title: Architecture Diagrams
+  path: Diagrams/Architecture-Diagrams.md
+  type: blueprint
+  domain: diagrams
+  layer: general
+  tags:
+  - architecture-diagrams
+  related: []
+- id: abphi-diagrams-diagram-as-code
+  title: Diagram As Code
+  path: Diagrams/Diagram-as-Code.md
+  type: skill
+  domain: diagrams
+  layer: general
+  tags:
+  - diagram-as-code
+  related: []
+- id: abphi-diagrams-erd-data-modeling
+  title: ERD Data Modeling
+  path: Diagrams/ERD-Data-Modeling.md
+  type: skill
+  domain: diagrams
+  layer: general
+  tags:
+  - erd-data-modeling
+  related: []
+- id: abphi-diagrams-flowcharts
+  title: Flowcharts
+  path: Diagrams/Flowcharts.md
+  type: skill
+  domain: diagrams
+  layer: general
+  tags:
+  - flowcharts
+  related: []
+- id: abphi-diagrams-mind-maps
+  title: Mind Maps
+  path: Diagrams/Mind-Maps.md
+  type: skill
+  domain: diagrams
+  layer: general
+  tags:
+  - mind-maps
+  related: []
+- id: abphi-diagrams-network-diagrams
+  title: Network Diagrams
+  path: Diagrams/Network-Diagrams.md
+  type: skill
+  domain: diagrams
+  layer: general
+  tags:
+  - network-diagrams
+  related: []
+- id: abphi-diagrams-selection-rules
+  title: 'Selection rules: Diagram workflow selection'
+  path: Diagrams/SELECTION-RULES.md
+  type: workflow
+  domain: diagrams
+  layer: routing
+  tags:
+  - selection
+  - routing
+  related: []
+- id: abphi-diagrams-uml-diagrams
+  title: UML Diagrams
+  path: Diagrams/UML-Diagrams.md
+  type: skill
+  domain: diagrams
+  layer: general
+  tags:
+  - uml-diagrams
+  related: []
+- id: abphi-documents-pdf-pdf-conversion
+  title: PDF Conversion
+  path: Documents/PDF/PDF-Conversion.md
+  type: skill
+  domain: documents
+  layer: pdf
+  tags:
+  - pdf-conversion
+  - pdf
+  related: []
+- id: abphi-documents-pdf-pdf-editing
+  title: PDF Editing
+  path: Documents/PDF/PDF-Editing.md
+  type: skill
+  domain: documents
+  layer: pdf
+  tags:
+  - pdf-editing
+  - pdf
+  related: []
+- id: abphi-documents-pdf-pdf-extraction
+  title: PDF Extraction
+  path: Documents/PDF/PDF-Extraction.md
+  type: skill
+  domain: documents
+  layer: pdf
+  tags:
+  - pdf-extraction
+  - pdf
+  related: []
+- id: abphi-documents-pdf-pdf-forms
+  title: PDF Forms
+  path: Documents/PDF/PDF-Forms.md
+  type: skill
+  domain: documents
+  layer: pdf
+  tags:
+  - pdf-forms
+  - pdf
+  related: []
+- id: abphi-documents-pdf-pdf-generation
+  title: PDF Generation
+  path: Documents/PDF/PDF-Generation.md
+  type: skill
+  domain: documents
+  layer: pdf
+  tags:
+  - pdf-generation
+  - pdf
+  related: []
+- id: abphi-documents-selection-rules
+  title: 'Selection rules: Document workflow selection'
+  path: Documents/SELECTION-RULES.md
+  type: workflow
+  domain: documents
+  layer: routing
+  tags:
+  - selection
+  - routing
+  related: []
+- id: abphi-documents-slides-presentations-presentation-authoring
+  title: Presentation Authoring
+  path: Documents/Slides-Presentations/Presentation-Authoring.md
+  type: skill
+  domain: documents
+  layer: slides-presentations
+  tags:
+  - presentation-authoring
+  - slides-presentations
+  related: []
+- id: abphi-documents-slides-presentations-presentation-editing
+  title: Presentation Editing
+  path: Documents/Slides-Presentations/Presentation-Editing.md
+  type: skill
+  domain: documents
+  layer: slides-presentations
+  tags:
+  - presentation-editing
+  - slides-presentations
+  related: []
+- id: abphi-documents-slides-presentations-slide-design
+  title: Slide Design
+  path: Documents/Slides-Presentations/Slide-Design.md
+  type: skill
+  domain: documents
+  layer: slides-presentations
+  tags:
+  - slide-design
+  - slides-presentations
+  related: []
+- id: abphi-documents-slides-presentations-speaker-notes
+  title: Speaker Notes
+  path: Documents/Slides-Presentations/Speaker-Notes.md
+  type: skill
+  domain: documents
+  layer: slides-presentations
+  tags:
+  - speaker-notes
+  - slides-presentations
+  related: []
+- id: abphi-documents-spreadsheets-charts-and-dashboards
+  title: Charts And Dashboards
+  path: Documents/Spreadsheets/Charts-and-Dashboards.md
+  type: skill
+  domain: documents
+  layer: spreadsheets
+  tags:
+  - charts-and-dashboards
+  - spreadsheets
+  related: []
+- id: abphi-documents-spreadsheets-data-analysis
+  title: Data Analysis
+  path: Documents/Spreadsheets/Data-Analysis.md
+  type: skill
+  domain: documents
+  layer: spreadsheets
+  tags:
+  - data-analysis
+  - spreadsheets
+  related: []
+- id: abphi-documents-spreadsheets-formulas-and-functions
+  title: Formulas And Functions
+  path: Documents/Spreadsheets/Formulas-and-Functions.md
+  type: skill
+  domain: documents
+  layer: spreadsheets
+  tags:
+  - formulas-and-functions
+  - spreadsheets
+  related: []
+- id: abphi-documents-spreadsheets-spreadsheet-authoring
+  title: Spreadsheet Authoring
+  path: Documents/Spreadsheets/Spreadsheet-Authoring.md
+  type: skill
+  domain: documents
+  layer: spreadsheets
+  tags:
+  - spreadsheet-authoring
+  - spreadsheets
+  related: []
+- id: abphi-documents-spreadsheets-spreadsheet-automation
+  title: Spreadsheet Automation
+  path: Documents/Spreadsheets/Spreadsheet-Automation.md
+  type: skill
+  domain: documents
+  layer: spreadsheets
+  tags:
+  - spreadsheet-automation
+  - spreadsheets
+  related: []
+- id: abphi-documents-word-documents-document-authoring
+  title: Document Authoring
+  path: Documents/Word-Documents/Document-Authoring.md
+  type: skill
+  domain: documents
+  layer: word-documents
+  tags:
+  - document-authoring
+  - word-documents
+  related: []
+- id: abphi-documents-word-documents-document-conversion
+  title: Document Conversion
+  path: Documents/Word-Documents/Document-Conversion.md
+  type: skill
+  domain: documents
+  layer: word-documents
+  tags:
+  - document-conversion
+  - word-documents
+  related: []
+- id: abphi-documents-word-documents-document-editing
+  title: Document Editing
+  path: Documents/Word-Documents/Document-Editing.md
+  type: skill
+  domain: documents
+  layer: word-documents
+  tags:
+  - document-editing
+  - word-documents
+  related: []
+- id: abphi-image-editing-manipulation-background-removal
+  title: Background Removal
+  path: Image/Editing-Manipulation/Background-Removal.md
+  type: skill
+  domain: image
+  layer: editing-manipulation
+  tags:
+  - background-removal
+  - editing-manipulation
+  related: []
+- id: abphi-image-editing-manipulation-image-editing
+  title: Image Editing
+  path: Image/Editing-Manipulation/Image-Editing.md
+  type: skill
+  domain: image
+  layer: editing-manipulation
+  tags:
+  - image-editing
+  - editing-manipulation
+  related: []
+- id: abphi-image-editing-manipulation-image-restoration
+  title: Image Restoration
+  path: Image/Editing-Manipulation/Image-Restoration.md
+  type: skill
+  domain: image
+  layer: editing-manipulation
+  tags:
+  - image-restoration
+  - editing-manipulation
+  related: []
+- id: abphi-image-editing-manipulation-inpainting-outpainting
+  title: Inpainting Outpainting
+  path: Image/Editing-Manipulation/Inpainting-Outpainting.md
+  type: skill
+  domain: image
+  layer: editing-manipulation
+  tags:
+  - inpainting-outpainting
+  - editing-manipulation
+  related: []
+- id: abphi-image-editing-manipulation-style-transfer
+  title: Style Transfer
+  path: Image/Editing-Manipulation/Style-Transfer.md
+  type: skill
+  domain: image
+  layer: editing-manipulation
+  tags:
+  - style-transfer
+  - editing-manipulation
+  related: []
+- id: abphi-image-editing-manipulation-upscaling
+  title: Upscaling
+  path: Image/Editing-Manipulation/Upscaling.md
+  type: skill
+  domain: image
+  layer: editing-manipulation
+  tags:
+  - upscaling
+  - editing-manipulation
+  related: []
+- id: abphi-image-image-understanding-image-analysis
+  title: Image Analysis
+  path: Image/Image-Understanding/Image-Analysis.md
+  type: skill
+  domain: image
+  layer: image-understanding
+  tags:
+  - image-analysis
+  - image-understanding
+  related: []
+- id: abphi-image-image-understanding-image-captioning
+  title: Image Captioning
+  path: Image/Image-Understanding/Image-Captioning.md
+  type: skill
+  domain: image
+  layer: image-understanding
+  tags:
+  - image-captioning
+  - image-understanding
+  related: []
+- id: abphi-image-image-understanding-ocr-and-text-recognition
+  title: OCR And Text Recognition
+  path: Image/Image-Understanding/OCR-and-Text-Recognition.md
+  type: skill
+  domain: image
+  layer: image-understanding
+  tags:
+  - ocr-and-text-recognition
+  - image-understanding
+  related: []
+- id: abphi-image-image-understanding-object-detection-segmentation
+  title: Object Detection Segmentation
+  path: Image/Image-Understanding/Object-Detection-Segmentation.md
+  type: skill
+  domain: image
+  layer: image-understanding
+  tags:
+  - object-detection-segmentation
+  - image-understanding
+  related: []
+- id: abphi-image-image-understanding-visual-qna
+  title: Visual QnA
+  path: Image/Image-Understanding/Visual-QnA.md
+  type: skill
+  domain: image
+  layer: image-understanding
+  tags:
+  - visual-qna
+  - image-understanding
+  related: []
+- id: abphi-image-selection-rules
+  title: 'Selection rules: Image workflow selection'
+  path: Image/SELECTION-RULES.md
+  type: workflow
+  domain: image
+  layer: routing
+  tags:
+  - selection
+  - routing
+  related: []
+- id: abphi-image-text-to-image-digital-art
+  title: Digital Art
+  path: Image/Text-to-Image/Digital-Art.md
+  type: skill
+  domain: image
+  layer: text-to-image
+  tags:
+  - digital-art
+  - text-to-image
+  related: []
+- id: abphi-image-text-to-image-icons-and-assets
+  title: Icons And Assets
+  path: Image/Text-to-Image/Icons-and-Assets.md
+  type: skill
+  domain: image
+  layer: text-to-image
+  tags:
+  - icons-and-assets
+  - text-to-image
+  related: []
+- id: abphi-image-text-to-image-illustrations
+  title: Illustrations
+  path: Image/Text-to-Image/Illustrations.md
+  type: skill
+  domain: image
+  layer: text-to-image
+  tags:
+  - illustrations
+  - text-to-image
+  related: []
+- id: abphi-image-text-to-image-photorealistic
+  title: Photorealistic
+  path: Image/Text-to-Image/Photorealistic.md
+  type: skill
+  domain: image
+  layer: text-to-image
+  tags:
+  - photorealistic
+  - text-to-image
+  related: []
+- id: abphi-image-text-to-image-product-photography
+  title: Product Photography
+  path: Image/Text-to-Image/Product-Photography.md
+  type: skill
+  domain: image
+  layer: text-to-image
+  tags:
+  - product-photography
+  - text-to-image
+  related: []
+- id: abphi-image-ui-ux-design-design-assets
+  title: Design Assets
+  path: Image/UI-UX-Design/Design-Assets.md
+  type: skill
+  domain: image
+  layer: ui-ux-design
+  tags:
+  - design-assets
+  - ui-ux-design
+  related: []
+- id: abphi-image-ui-ux-design-design-quality-audit
+  title: Design Quality Audit
+  path: Image/UI-UX-Design/Design-Quality-Audit.md
+  type: skill
+  domain: image
+  layer: ui-ux-design
+  tags:
+  - design-quality-audit
+  - ui-ux-design
+  related: []
+- id: abphi-image-ui-ux-design-mockups
+  title: Mockups
+  path: Image/UI-UX-Design/Mockups.md
+  type: skill
+  domain: image
+  layer: ui-ux-design
+  tags:
+  - mockups
+  - ui-ux-design
+  related: []
+- id: abphi-image-ui-ux-design-wireframes
+  title: Wireframes
+  path: Image/UI-UX-Design/Wireframes.md
+  type: skill
+  domain: image
+  layer: ui-ux-design
+  tags:
+  - wireframes
+  - ui-ux-design
+  related: []
+- id: abphi-reasoning-decision-analysis-decision-making
+  title: Decision Making
+  path: Reasoning/Decision-Analysis/Decision-Making.md
+  type: skill
+  domain: reasoning
+  layer: decision-analysis
+  tags:
+  - decision-making
+  - decision-analysis
+  related: []
+- id: abphi-reasoning-decision-analysis-risk-assessment
+  title: Risk Assessment
+  path: Reasoning/Decision-Analysis/Risk-Assessment.md
+  type: skill
+  domain: reasoning
+  layer: decision-analysis
+  tags:
+  - risk-assessment
+  - decision-analysis
+  related: []
+- id: abphi-reasoning-decision-analysis-root-cause-analysis
+  title: Root Cause Analysis
+  path: Reasoning/Decision-Analysis/Root-Cause-Analysis.md
+  type: skill
+  domain: reasoning
+  layer: decision-analysis
+  tags:
+  - root-cause-analysis
+  - decision-analysis
+  related: []
+- id: abphi-reasoning-education-learning-pathways
+  title: Learning Pathways
+  path: Reasoning/Education/Learning-Pathways.md
+  type: skill
+  domain: reasoning
+  layer: education
+  tags:
+  - learning-pathways
+  - education
+  related: []
+- id: abphi-reasoning-education-lesson-planning
+  title: Lesson Planning
+  path: Reasoning/Education/Lesson-Planning.md
+  type: skill
+  domain: reasoning
+  layer: education
+  tags:
+  - lesson-planning
+  - education
+  related: []
+- id: abphi-reasoning-education-quiz-and-assessment
+  title: Quiz And Assessment
+  path: Reasoning/Education/Quiz-and-Assessment.md
+  type: skill
+  domain: reasoning
+  layer: education
+  tags:
+  - quiz-and-assessment
+  - education
+  related: []
+- id: abphi-reasoning-education-tutoring
+  title: Tutoring
+  path: Reasoning/Education/Tutoring.md
+  type: skill
+  domain: reasoning
+  layer: education
+  tags:
+  - tutoring
+  - education
+  related: []
+- id: abphi-reasoning-math-and-logic-constraint-solving
+  title: Constraint Solving
+  path: Reasoning/Math-and-Logic/Constraint-Solving.md
+  type: skill
+  domain: reasoning
+  layer: math-and-logic
+  tags:
+  - constraint-solving
+  - math-and-logic
+  related: []
+- id: abphi-reasoning-math-and-logic-logic-and-deduction
+  title: Logic And Deduction
+  path: Reasoning/Math-and-Logic/Logic-and-Deduction.md
+  type: skill
+  domain: reasoning
+  layer: math-and-logic
+  tags:
+  - logic-and-deduction
+  - math-and-logic
+  related: []
+- id: abphi-reasoning-math-and-logic-math-problem-solving
+  title: Math Problem Solving
+  path: Reasoning/Math-and-Logic/Math-Problem-Solving.md
+  type: skill
+  domain: reasoning
+  layer: math-and-logic
+  tags:
+  - math-problem-solving
+  - math-and-logic
+  related: []
+- id: abphi-reasoning-math-and-logic-symbolic-reasoning
+  title: Symbolic Reasoning
+  path: Reasoning/Math-and-Logic/Symbolic-Reasoning.md
+  type: skill
+  domain: reasoning
+  layer: math-and-logic
+  tags:
+  - symbolic-reasoning
+  - math-and-logic
+  related: []
+- id: abphi-reasoning-research-academic-research
+  title: Academic Research
+  path: Reasoning/Research/Academic-Research.md
+  type: skill
+  domain: reasoning
+  layer: research
+  tags:
+  - academic-research
+  - research
+  related: []
+- id: abphi-reasoning-research-comparative-analysis
+  title: Comparative Analysis
+  path: Reasoning/Research/Comparative-Analysis.md
+  type: skill
+  domain: reasoning
+  layer: research
+  tags:
+  - comparative-analysis
+  - research
+  related: []
+- id: abphi-reasoning-research-evidence-evaluation
+  title: Evidence Evaluation
+  path: Reasoning/Research/Evidence-Evaluation.md
+  type: skill
+  domain: reasoning
+  layer: research
+  tags:
+  - evidence-evaluation
+  - research
+  related: []
+- id: abphi-reasoning-research-literature-review
+  title: Literature Review
+  path: Reasoning/Research/Literature-Review.md
+  type: skill
+  domain: reasoning
+  layer: research
+  tags:
+  - literature-review
+  - research
+  related: []
+- id: abphi-reasoning-selection-rules
+  title: 'Selection rules: Reasoning and research selection'
+  path: Reasoning/SELECTION-RULES.md
+  type: workflow
+  domain: reasoning
+  layer: routing
+  tags:
+  - selection
+  - routing
+  related: []
+- id: abphi-shared-output-contracts-formatting-rules
+  title: Formatting Rules
+  path: Shared/Output-Contracts/Formatting-Rules.md
+  type: skill
+  domain: shared
+  layer: output-contracts
+  tags:
+  - formatting-rules
+  - output-contracts
+  related: []
+- id: abphi-shared-output-contracts-schema-validation
+  title: Schema Validation
+  path: Shared/Output-Contracts/Schema-Validation.md
+  type: skill
+  domain: shared
+  layer: output-contracts
+  tags:
+  - schema-validation
+  - output-contracts
+  related: []
+- id: abphi-shared-output-contracts-structured-output
+  title: Structured Output
+  path: Shared/Output-Contracts/Structured-Output.md
+  type: skill
+  domain: shared
+  layer: output-contracts
+  tags:
+  - structured-output
+  - output-contracts
+  related: []
+- id: abphi-shared-prompt-patterns-context-management
+  title: Context Management
+  path: Shared/Prompt-Patterns/Context-Management.md
+  type: skill
+  domain: shared
+  layer: prompt-patterns
+  tags:
+  - context-management
+  - prompt-patterns
+  related: []
+- id: abphi-shared-prompt-patterns-few-shot-patterns
+  title: Few Shot Patterns
+  path: Shared/Prompt-Patterns/Few-Shot-Patterns.md
+  type: skill
+  domain: shared
+  layer: prompt-patterns
+  tags:
+  - few-shot-patterns
+  - prompt-patterns
+  related: []
+- id: abphi-shared-prompt-patterns-prompt-engineering
+  title: Prompt Engineering
+  path: Shared/Prompt-Patterns/Prompt-Engineering.md
+  type: skill
+  domain: shared
+  layer: prompt-patterns
+  tags:
+  - prompt-engineering
+  - prompt-patterns
+  related: []
+- id: abphi-shared-prompt-patterns-role-and-persona
+  title: Role And Persona
+  path: Shared/Prompt-Patterns/Role-and-Persona.md
+  type: skill
+  domain: shared
+  layer: prompt-patterns
+  tags:
+  - role-and-persona
+  - prompt-patterns
+  related: []
+- id: abphi-shared-prompt-patterns-task-decomposition
+  title: Task Decomposition
+  path: Shared/Prompt-Patterns/Task-Decomposition.md
+  type: skill
+  domain: shared
+  layer: prompt-patterns
+  tags:
+  - task-decomposition
+  - prompt-patterns
+  related: []
+- id: abphi-shared-quality-assurance-evaluation-rubrics
+  title: Evaluation Rubrics
+  path: Shared/Quality-Assurance/Evaluation-Rubrics.md
+  type: skill
+  domain: shared
+  layer: quality-assurance
+  tags:
+  - evaluation-rubrics
+  - quality-assurance
+  related: []
+- id: abphi-shared-quality-assurance-self-verification
+  title: Self Verification
+  path: Shared/Quality-Assurance/Self-Verification.md
+  type: skill
+  domain: shared
+  layer: quality-assurance
+  tags:
+  - self-verification
+  - quality-assurance
+  related: []
+- id: abphi-shared-quality-assurance-source-validation
+  title: Source Validation
+  path: Shared/Quality-Assurance/Source-Validation.md
+  type: skill
+  domain: shared
+  layer: quality-assurance
+  tags:
+  - source-validation
+  - quality-assurance
+  related: []
+- id: abphi-shared-selection-rules
+  title: 'Selection rules: Shared policy and reusable contract selection'
+  path: Shared/SELECTION-RULES.md
+  type: workflow
+  domain: shared
+  layer: routing
+  tags:
+  - selection
+  - routing
+  related: []
+- id: abphi-shared-safety-and-compliance-copyright-and-licensing
+  title: Copyright And Licensing
+  path: Shared/Safety-and-Compliance/Copyright-and-Licensing.md
+  type: policy
+  domain: shared
+  layer: safety-and-compliance
+  tags:
+  - copyright-and-licensing
+  - safety-and-compliance
+  related: []
+- id: abphi-shared-safety-and-compliance-human-oversight
+  title: Human Oversight
+  path: Shared/Safety-and-Compliance/Human-Oversight.md
+  type: policy
+  domain: shared
+  layer: safety-and-compliance
+  tags:
+  - human-oversight
+  - safety-and-compliance
+  related: []
+- id: abphi-shared-safety-and-compliance-privacy-protection
+  title: Privacy Protection
+  path: Shared/Safety-and-Compliance/Privacy-Protection.md
+  type: policy
+  domain: shared
+  layer: safety-and-compliance
+  tags:
+  - privacy-protection
+  - safety-and-compliance
+  related: []
+- id: abphi-shared-safety-and-compliance-safety-ethics
+  title: Safety Ethics
+  path: Shared/Safety-and-Compliance/Safety-Ethics.md
+  type: policy
+  domain: shared
+  layer: safety-and-compliance
+  tags:
+  - safety-ethics
+  - safety-and-compliance
+  related: []
+- id: abphi-text-chat-brainstorming-debate-argumentation
+  title: Debate Argumentation
+  path: Text/Chat-Brainstorming/Debate-Argumentation.md
+  type: skill
+  domain: text
+  layer: chat-brainstorming
+  tags:
+  - debate-argumentation
+  - chat-brainstorming
+  related: []
+- id: abphi-text-chat-brainstorming-general-qna
+  title: General QnA
+  path: Text/Chat-Brainstorming/General-QnA.md
+  type: skill
+  domain: text
+  layer: chat-brainstorming
+  tags:
+  - general-qna
+  - chat-brainstorming
+  related: []
+- id: abphi-text-chat-brainstorming-ideation
+  title: Ideation
+  path: Text/Chat-Brainstorming/Ideation.md
+  type: skill
+  domain: text
+  layer: chat-brainstorming
+  tags:
+  - ideation
+  - chat-brainstorming
+  related: []
+- id: abphi-text-chat-brainstorming-interview-questioning
+  title: Interview Questioning
+  path: Text/Chat-Brainstorming/Interview-Questioning.md
+  type: skill
+  domain: text
+  layer: chat-brainstorming
+  tags:
+  - interview-questioning
+  - chat-brainstorming
+  related: []
+- id: abphi-text-chat-brainstorming-roleplay-persona
+  title: Roleplay Persona
+  path: Text/Chat-Brainstorming/Roleplay-Persona.md
+  type: skill
+  domain: text
+  layer: chat-brainstorming
+  tags:
+  - roleplay-persona
+  - chat-brainstorming
+  related: []
+- id: abphi-text-editing-translation-grammar-proofreading
+  title: Grammar Proofreading
+  path: Text/Editing-Translation/Grammar-Proofreading.md
+  type: skill
+  domain: text
+  layer: editing-translation
+  tags:
+  - grammar-proofreading
+  - editing-translation
+  related: []
+- id: abphi-text-editing-translation-natural-voice-editing
+  title: Natural Voice Editing
+  path: Text/Editing-Translation/Natural-Voice-Editing.md
+  type: skill
+  domain: text
+  layer: editing-translation
+  tags:
+  - natural-voice-editing
+  - editing-translation
+  related: []
+- id: abphi-text-editing-translation-rewriting-paraphrasing
+  title: Rewriting Paraphrasing
+  path: Text/Editing-Translation/Rewriting-Paraphrasing.md
+  type: skill
+  domain: text
+  layer: editing-translation
+  tags:
+  - rewriting-paraphrasing
+  - editing-translation
+  related: []
+- id: abphi-text-editing-translation-tone-adjustment
+  title: Tone Adjustment
+  path: Text/Editing-Translation/Tone-Adjustment.md
+  type: skill
+  domain: text
+  layer: editing-translation
+  tags:
+  - tone-adjustment
+  - editing-translation
+  related: []
+- id: abphi-text-editing-translation-translation-localization
+  title: Translation Localization
+  path: Text/Editing-Translation/Translation-Localization.md
+  type: skill
+  domain: text
+  layer: editing-translation
+  tags:
+  - translation-localization
+  - editing-translation
+  related: []
+- id: abphi-text-selection-rules
+  title: 'Selection rules: Text domain routing'
+  path: Text/SELECTION-RULES.md
+  type: workflow
+  domain: text
+  layer: routing
+  tags:
+  - selection
+  - routing
+  related: []
+- id: abphi-text-summarization-document-summary
+  title: Document Summary
+  path: Text/Summarization/Document-Summary.md
+  type: skill
+  domain: text
+  layer: summarization
+  tags:
+  - document-summary
+  - summarization
+  related: []
+- id: abphi-text-summarization-key-points-extraction
+  title: Key Points Extraction
+  path: Text/Summarization/Key-Points-Extraction.md
+  type: skill
+  domain: text
+  layer: summarization
+  tags:
+  - key-points-extraction
+  - summarization
+  related: []
+- id: abphi-text-summarization-multi-source-synthesis
+  title: Multi Source Synthesis
+  path: Text/Summarization/Multi-Source-Synthesis.md
+  type: skill
+  domain: text
+  layer: summarization
+  tags:
+  - multi-source-synthesis
+  - summarization
+  related: []
+- id: abphi-text-writing-creative-poetry
+  title: Poetry
+  path: Text/Writing/Creative/Poetry.md
+  type: skill
+  domain: text
+  layer: creative
+  tags:
+  - poetry
+  - writing
+  - creative
+  related: []
+- id: abphi-text-writing-creative-screenplay-scripts
+  title: Screenplay Scripts
+  path: Text/Writing/Creative/Screenplay-Scripts.md
+  type: skill
+  domain: text
+  layer: creative
+  tags:
+  - screenplay-scripts
+  - writing
+  - creative
+  related: []
+- id: abphi-text-writing-creative-stories
+  title: Stories
+  path: Text/Writing/Creative/Stories.md
+  type: skill
+  domain: text
+  layer: creative
+  tags:
+  - stories
+  - writing
+  - creative
+  related: []
+- id: abphi-text-writing-formal-articles
+  title: Articles
+  path: Text/Writing/Formal/Articles.md
+  type: skill
+  domain: text
+  layer: formal
+  tags:
+  - articles
+  - writing
+  - formal
+  related: []
+- id: abphi-text-writing-formal-business-documents
+  title: Business Documents
+  path: Text/Writing/Formal/Business-Documents.md
+  type: skill
+  domain: text
+  layer: formal
+  tags:
+  - business-documents
+  - writing
+  - formal
+  related: []
+- id: abphi-text-writing-formal-emails
+  title: Emails
+  path: Text/Writing/Formal/Emails.md
+  type: skill
+  domain: text
+  layer: formal
+  tags:
+  - emails
+  - writing
+  - formal
+  related: []
+- id: abphi-text-writing-formal-presentations
+  title: Presentations
+  path: Text/Writing/Formal/Presentations.md
+  type: skill
+  domain: text
+  layer: formal
+  tags:
+  - presentations
+  - writing
+  - formal
+  related: []
+- id: abphi-text-writing-formal-proposals
+  title: Proposals
+  path: Text/Writing/Formal/Proposals.md
+  type: skill
+  domain: text
+  layer: formal
+  tags:
+  - proposals
+  - writing
+  - formal
+  related: []
+- id: abphi-text-writing-formal-reports
+  title: Reports
+  path: Text/Writing/Formal/Reports.md
+  type: skill
+  domain: text
+  layer: formal
+  tags:
+  - reports
+  - writing
+  - formal
+  related: []
+- id: abphi-text-writing-formal-resume-cover-letters
+  title: Resume Cover Letters
+  path: Text/Writing/Formal/Resume-Cover-Letters.md
+  type: skill
+  domain: text
+  layer: formal
+  tags:
+  - resume-cover-letters
+  - writing
+  - formal
+  related: []
+- id: abphi-text-writing-marketing-copywriting
+  title: Copywriting
+  path: Text/Writing/Marketing/Copywriting.md
+  type: skill
+  domain: text
+  layer: marketing
+  tags:
+  - copywriting
+  - writing
+  - marketing
+  related: []
+- id: abphi-text-writing-marketing-product-descriptions
+  title: Product Descriptions
+  path: Text/Writing/Marketing/Product-Descriptions.md
+  type: skill
+  domain: text
+  layer: marketing
+  tags:
+  - product-descriptions
+  - writing
+  - marketing
+  related: []
+- id: abphi-text-writing-marketing-seo-content
+  title: SEO Content
+  path: Text/Writing/Marketing/SEO-Content.md
+  type: skill
+  domain: text
+  layer: marketing
+  tags:
+  - seo-content
+  - writing
+  - marketing
+  related: []
+- id: abphi-text-writing-marketing-social-media
+  title: Social Media
+  path: Text/Writing/Marketing/Social-Media.md
+  type: skill
+  domain: text
+  layer: marketing
+  tags:
+  - social-media
+  - writing
+  - marketing
+  related: []
+- id: abphi-text-writing-selection-rules
+  title: 'Selection rules: Writing workflow selection'
+  path: Text/Writing/SELECTION-RULES.md
+  type: workflow
+  domain: text
+  layer: routing
+  tags:
+  - selection
+  - routing
+  related: []
+- id: abphi-video-digital-avatar-ai-presenters
+  title: AI Presenters
+  path: Video/Digital-Avatar/AI-Presenters.md
+  type: skill
+  domain: video
+  layer: digital-avatar
+  tags:
+  - ai-presenters
+  - digital-avatar
+  related: []
+- id: abphi-video-digital-avatar-talking-avatars
+  title: Talking Avatars
+  path: Video/Digital-Avatar/Talking-Avatars.md
+  type: skill
+  domain: video
+  layer: digital-avatar
+  tags:
+  - talking-avatars
+  - digital-avatar
+  related: []
+- id: abphi-video-image-to-video-image-animation
+  title: Image Animation
+  path: Video/Image-to-Video/Image-Animation.md
+  type: skill
+  domain: video
+  layer: image-to-video
+  tags:
+  - image-animation
+  - image-to-video
+  related: []
+- id: abphi-video-image-to-video-reference-video-generation
+  title: Reference Video Generation
+  path: Video/Image-to-Video/Reference-Video-Generation.md
+  type: skill
+  domain: video
+  layer: image-to-video
+  tags:
+  - reference-video-generation
+  - image-to-video
+  related: []
+- id: abphi-video-programmatic-video-ffmpeg
+  title: FFmpeg
+  path: Video/Programmatic-Video/FFmpeg.md
+  type: skill
+  domain: video
+  layer: programmatic-video
+  tags:
+  - ffmpeg
+  - programmatic-video
+  related: []
+- id: abphi-video-programmatic-video-remotion
+  title: Remotion
+  path: Video/Programmatic-Video/Remotion.md
+  type: skill
+  domain: video
+  layer: programmatic-video
+  tags:
+  - remotion
+  - programmatic-video
+  related: []
+- id: abphi-video-selection-rules
+  title: 'Selection rules: Video workflow selection'
+  path: Video/SELECTION-RULES.md
+  type: workflow
+  domain: video
+  layer: routing
+  tags:
+  - selection
+  - routing
+  related: []
+- id: abphi-video-text-to-video-cinematics
+  title: Cinematics
+  path: Video/Text-to-Video/Cinematics.md
+  type: skill
+  domain: video
+  layer: text-to-video
+  tags:
+  - cinematics
+  - text-to-video
+  related: []
+- id: abphi-video-text-to-video-scene-generation
+  title: Scene Generation
+  path: Video/Text-to-Video/Scene-Generation.md
+  type: skill
+  domain: video
+  layer: text-to-video
+  tags:
+  - scene-generation
+  - text-to-video
+  related: []
+- id: abphi-video-text-to-video-short-clips
+  title: Short Clips
+  path: Video/Text-to-Video/Short-Clips.md
+  type: skill
+  domain: video
+  layer: text-to-video
+  tags:
+  - short-clips
+  - text-to-video
+  related: []
+- id: abphi-video-video-editing-audio-synchronization
+  title: Audio Synchronization
+  path: Video/Video-Editing/Audio-Synchronization.md
+  type: skill
+  domain: video
+  layer: video-editing
+  tags:
+  - audio-synchronization
+  - video-editing
+  related: []
+- id: abphi-video-video-editing-auto-cut
+  title: Auto Cut
+  path: Video/Video-Editing/Auto-Cut.md
+  type: skill
+  domain: video
+  layer: video-editing
+  tags:
+  - auto-cut
+  - video-editing
+  related: []
+- id: abphi-video-video-editing-color-enhancement
+  title: Color Enhancement
+  path: Video/Video-Editing/Color-Enhancement.md
+  type: skill
+  domain: video
+  layer: video-editing
+  tags:
+  - color-enhancement
+  - video-editing
+  related: []
+- id: abphi-video-video-editing-effects-captions
+  title: Effects Captions
+  path: Video/Video-Editing/Effects-Captions.md
+  type: skill
+  domain: video
+  layer: video-editing
+  tags:
+  - effects-captions
+  - video-editing
+  related: []
+- id: abphi-video-video-understanding-scene-analysis
+  title: Scene Analysis
+  path: Video/Video-Understanding/Scene-Analysis.md
+  type: skill
+  domain: video
+  layer: video-understanding
+  tags:
+  - scene-analysis
+  - video-understanding
+  related: []
+- id: abphi-video-video-understanding-video-qna
+  title: Video QnA
+  path: Video/Video-Understanding/Video-QnA.md
+  type: skill
+  domain: video
+  layer: video-understanding
+  tags:
+  - video-qna
+  - video-understanding
+  related: []
+- id: abphi-video-video-understanding-video-summarization
+  title: Video Summarization
+  path: Video/Video-Understanding/Video-Summarization.md
+  type: skill
+  domain: video
+  layer: video-understanding
+  tags:
+  - video-summarization
+  - video-understanding
+  related: []
+- id: abphi-video-video-understanding-video-transcription
+  title: Video Transcription
+  path: Video/Video-Understanding/Video-Transcription.md
+  type: skill
+  domain: video
+  layer: video-understanding
+  tags:
+  - video-transcription
+  - video-understanding
+  related: []
