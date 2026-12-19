@@ -1,4 +1,4 @@
-# ABPHI
+# 𝛂βφ
 
 **A universal, modular knowledge base and agent-workflow framework for building, operating, and improving AI-assisted work.**
 
