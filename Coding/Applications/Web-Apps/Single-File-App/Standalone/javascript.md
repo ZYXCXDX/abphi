@@ -1,0 +1,1 @@
+../../../../Languages/Web-Core/javascript.md
