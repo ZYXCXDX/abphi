@@ -1,6 +1,6 @@
 # ░A░B░Phi░ “𝛂βφ”
 
-[![Repository Map](https://img.shields.io/badge/Repository_Map-Open_Interactive_Map-2563eb?style=for-the-badge&logo=github)](https://htmlpreview.github.io/?https://raw.githubusercontent.com/ZYXCXDX/abphi/main/docs/RepoMap.html) [![Bahasa Indonesia](https://img.shields.io/badge/Language-Bahasa_Indonesia-16a34a?style=for-the-badge&logo=googletranslate&logoColor=white)](README.id.md)
+[![Repository Map](https://img.shields.io/badge/Repository_Map-Open_Interactive_Map-2563eb?style=for-the-badge&logo=github)](https://htmlpreview.github.io/?https://raw.githubusercontent.com/ZYXCXDX/abphi/main/docs/RepoMap.html) [🇮🇩](README.id.md)
 
 **A universal, modular knowledge base and agent-workflow framework for building, operating, and improving AI-assisted work.**
 
