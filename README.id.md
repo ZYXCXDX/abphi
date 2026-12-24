@@ -1,6 +1,6 @@
 # ░A░B░Phi░ “𝛂βφ”
 
-[![Peta Repositori](https://img.shields.io/badge/Peta_Repositori-Buka_Peta_Interaktif-2563eb?style=for-the-badge&logo=github)](https://htmlpreview.github.io/?https://raw.githubusercontent.com/ZYXCXDX/abphi/main/docs/RepoMap.html) ![Bahasa](https://img.shields.io/badge/Bahasa--555?style=for-the-badge&logo=googletranslate&logoColor=white) [![🇬🇧](https://img.shields.io/badge/-%F0%9F%87%AC%F0%9F%87%A7-f8f8ff?style=for-the-badge)](README.md)
+[![Peta Repositori](https://img.shields.io/badge/Peta_Repositori-Buka_Peta_Interaktif-2563eb?style=for-the-badge&logo=github)](https://htmlpreview.github.io/?https://raw.githubusercontent.com/ZYXCXDX/abphi/main/docs/RepoMap.html) ![Bahasa](https://img.shields.io/badge/Bahasa--555?style=for-the-badge&logo=googletranslate&logoColor=white) [![🇬🇧](https://img.shields.io/badge/-%F0%9F%87%AC%F0%9F%87%A7-555?style=for-the-badge)](README.md)
 
 **Basis pengetahuan modular universal dan kerangka kerja alur kerja agen untuk membangun, menjalankan, dan meningkatkan pekerjaan berbantuan AI.**
 
