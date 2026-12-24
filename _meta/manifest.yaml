@@ -1789,6 +1789,39 @@ documents:
   - single-file-app
   - component-based
   related: []
+- id: abphi-coding-languages-web-core-css
+  title: CSS
+  path: Coding/Applications/Web-Apps/Single-File-App/Standalone/css.md
+  type: reference
+  domain: coding
+  layer: web-core
+  tags:
+  - css
+  - languages
+  - web-core
+  related: []
+- id: abphi-coding-languages-web-core-html
+  title: HTML
+  path: Coding/Applications/Web-Apps/Single-File-App/Standalone/html.md
+  type: reference
+  domain: coding
+  layer: web-core
+  tags:
+  - html
+  - languages
+  - web-core
+  related: []
+- id: abphi-coding-languages-web-core-javascript
+  title: JavaScript
+  path: Coding/Applications/Web-Apps/Single-File-App/Standalone/javascript.md
+  type: reference
+  domain: coding
+  layer: web-core
+  tags:
+  - javascript
+  - languages
+  - web-core
+  related: []
 - id: abphi-coding-applications-web-apps-single-file-app-standalone-options-catalog
   title: Options Catalog
   path: Coding/Applications/Web-Apps/Single-File-App/Standalone/options-catalog.md
